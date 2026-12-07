@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+
+    <!-- Emerald rounded badge -->
+    <path
+        android:fillColor="@color/emerald"
+        android:pathData="M28,0 H92 A28,28 0 0 1 120,28 V92 A28,28 0 0 1 92,120 H28 A28,28 0 0 1 0,92 V28 A28,28 0 0 1 28,0 Z" />
+
+    <!-- Fine gold ring -->
+    <path
+        android:pathData="M30,6 H90 A24,24 0 0 1 114,30 V90 A24,24 0 0 1 90,114 H30 A24,24 0 0 1 6,90 V30 A24,24 0 0 1 30,6 Z"
+        android:strokeColor="@color/gold"
+        android:strokeWidth="1.5" />
+
+    <!-- Eight-pointed star (two overlapping squares) -->
+    <path
+        android:fillColor="@color/gold"
+        android:pathData="M50,30 H70 V50 H50 Z" />
+    <path
+        android:fillColor="@color/gold"
+        android:pathData="M60,25.86 L74.14,40 L60,54.14 L45.86,40 Z" />
+
+    <!-- Star centre dot -->
+    <path
+        android:fillColor="@color/emerald"
+        android:pathData="M60,36 A4,4 0 1 1 60,44 A4,4 0 1 1 60,36 Z" />
+
+    <!-- Open book: left page -->
+    <path
+        android:fillColor="@color/white"
+        android:pathData="M59,98 C52,92 40,90 30,92 V64 C40,62 52,64 59,70 Z" />
+
+    <!-- Open book: right page -->
+    <path
+        android:fillColor="@color/white"
+        android:pathData="M61,98 C68,92 80,90 90,92 V64 C80,62 68,64 61,70 Z" />
+</vector>

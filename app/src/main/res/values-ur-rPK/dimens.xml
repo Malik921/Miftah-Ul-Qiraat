@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="body_line_spacing" type="dimen" format="float">1.8</item>
+    <dimen name="body_text_size">19sp</dimen>
+    <dimen name="pill_text_size">21sp</dimen>
+</resources>

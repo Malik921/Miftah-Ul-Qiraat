@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="roadmap_progress">%1$d of %2$d done</string>
+
+    <!-- Quiz -->
+    <string name="mem_quiz_title">Memorization quiz</string>
+    <string name="mem_quiz_instruction">Choose the missing word</string>
+    <string name="mem_quiz_meaning_label">Meaning</string>
+    <string name="mem_quiz_wrong_line">Good try! The correct word is now in the ayah above.</string>
+
+    <string-array name="mem_correct_lines">
+        <item>Masha Allah, well done!</item>
+        <item>Excellent memory!</item>
+        <item>Great job, keep going!</item>
+    </string-array>
+
+    <!-- Result -->
+    <string name="mem_result_pass_title">You did it!</string>
+    <string name="mem_result_fail_title">Keep going!</string>
+    <string name="mem_dua_arabic">بَارَكَ اللَّهُ فِيكَ</string>
+    <string name="mem_dua_translit">Barakallahu feek</string>
+    <string name="mem_dua_meaning">May Allah bless you</string>
+    <string name="mem_need_line">You need %1$d%% to unlock the next surah.</string>
+    <string name="mem_unlocked_next">New surah unlocked: %1$s</string>
+    <string name="mem_all_done">You finished every surah on the map! May Allah accept it from you.</string>
+    <string name="mem_result_continue">Continue the journey</string>
+    <string name="mem_result_read_again">Read the surah again</string>
+    <string name="mem_stars_description">%1$d stars</string>
+
+    <string-array name="mem_pass_lines">
+        <item>Masha Allah! You are becoming a wonderful reader of the Quran.</item>
+        <item>Well done! Every word you remember is a gift in your heart.</item>
+        <item>Great job! Keep going, you are doing something amazing.</item>
+        <item>Alhamdulillah! Your hard work is shining.</item>
+    </string-array>
+
+    <string-array name="mem_fail_lines">
+        <item>Don’t worry! Practice makes your memory stronger. Read the surah once more and try again.</item>
+        <item>You are very close! Every try helps your heart remember.</item>
+        <item>Be patient, you are learning the words of Allah. Try again, you can do it!</item>
+    </string-array>
+</resources>

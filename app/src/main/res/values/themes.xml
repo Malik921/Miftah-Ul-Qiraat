@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Base.Theme.MiftahUlQiraat" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/emerald</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/gold</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="colorSecondaryContainer">@color/emerald_light</item>
+        <item name="colorOnSecondaryContainer">@color/emerald</item>
+        <item name="colorOutline">@color/emerald</item>
+        <item name="android:colorBackground">@color/ivory</item>
+        <item name="colorSurface">@color/white</item>
+        <item name="colorOnSurface">@color/charcoal</item>
+        <item name="android:statusBarColor">@color/ivory</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+
+    <style name="Theme.MiftahUlQiraat" parent="Base.Theme.MiftahUlQiraat" />
+</resources>

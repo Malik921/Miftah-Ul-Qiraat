@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="roadmap_progress">%2$d میں سے %1$d مکمل</string>
+
+    <string name="mem_quiz_title">حفظ کا کوئز</string>
+    <string name="mem_quiz_instruction">غائب لفظ منتخب کریں</string>
+    <string name="mem_quiz_meaning_label">ترجمہ</string>
+    <string name="mem_quiz_wrong_line">اچھی کوشش! درست لفظ اوپر آیت میں آ گیا ہے۔</string>
+
+    <string-array name="mem_correct_lines">
+        <item>ماشاء اللہ، شاباش!</item>
+        <item>کیا کمال حافظہ ہے!</item>
+        <item>بہت خوب، آگے بڑھتے رہیں!</item>
+    </string-array>
+
+    <string name="mem_result_pass_title">آپ نے کر دکھایا!</string>
+    <string name="mem_result_fail_title">ہمت نہ ہاریں!</string>
+    <string name="mem_dua_translit">بارک اللہ فیک</string>
+    <string name="mem_dua_meaning">اللہ آپ کو برکت دے</string>
+    <string name="mem_need_line">اگلی سورت کھولنے کے لیے %1$d%% درکار ہیں۔</string>
+    <string name="mem_unlocked_next">نئی سورت کھل گئی: %1$s</string>
+    <string name="mem_all_done">آپ نے نقشے کی تمام سورتیں مکمل کر لیں! اللہ آپ سے قبول فرمائے۔</string>
+    <string name="mem_result_continue">سفر جاری رکھیں</string>
+    <string name="mem_result_read_again">سورت دوبارہ پڑھیں</string>
+    <string name="mem_stars_description">%1$d ستارے</string>
+
+    <string-array name="mem_pass_lines">
+        <item>ماشاء اللہ! آپ قرآن کے بہت اچھے قاری بن رہے ہیں۔</item>
+        <item>شاباش! آپ کو یاد ہونے والا ہر لفظ آپ کے دل کا تحفہ ہے۔</item>
+        <item>بہت خوب! ہمت رکھیں، آپ کمال کر رہے ہیں۔</item>
+        <item>الحمدللہ! آپ کی محنت رنگ لا رہی ہے۔</item>
+    </string-array>
+
+    <string-array name="mem_fail_lines">
+        <item>فکر نہ کریں! مشق سے آپ کا حافظہ مضبوط ہوتا ہے۔ سورت ایک بار پھر پڑھیں اور دوبارہ کوشش کریں۔</item>
+        <item>آپ بہت قریب ہیں! ہر کوشش آپ کے دل کو یاد کرنے میں مدد دیتی ہے۔</item>
+        <item>صبر کریں، آپ اللہ کا کلام سیکھ رہے ہیں۔ دوبارہ کوشش کریں، آپ کر سکتے ہیں!</item>
+    </string-array>
+</resources>

@@ -1,0 +1,206 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/welcomeFragment">
+
+    <fragment
+        android:id="@+id/welcomeFragment"
+        android:name="com.miftahulqiraat.app.ui.welcome.WelcomeFragment"
+        android:label="Welcome"
+        tools:layout="@layout/fragment_welcome">
+        <action
+            android:id="@+id/action_welcomeFragment_to_introFragment"
+            app:destination="@id/introFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/introFragment"
+        android:name="com.miftahulqiraat.app.ui.onboarding.IntroFragment"
+        android:label="Introduction"
+        tools:layout="@layout/fragment_intro">
+        <action
+            android:id="@+id/action_introFragment_to_dashboardFragment"
+            app:destination="@id/dashboardFragment"
+            app:popUpTo="@id/welcomeFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/dashboardFragment"
+        android:name="com.miftahulqiraat.app.ui.dashboard.DashboardFragment"
+        android:label="Dashboard"
+        tools:layout="@layout/fragment_dashboard">
+        <action
+            android:id="@+id/action_dashboardFragment_to_surahListFragment"
+            app:destination="@id/surahListFragment" />
+        <action
+            android:id="@+id/action_dashboardFragment_to_makharijUnitsFragment"
+            app:destination="@id/makharijUnitsFragment" />
+        <action
+            android:id="@+id/action_dashboardFragment_to_memorizationListFragment"
+            app:destination="@id/memorizationListFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/surahListFragment"
+        android:name="com.miftahulqiraat.app.ui.surahinfo.SurahListFragment"
+        android:label="Surah Information"
+        tools:layout="@layout/fragment_surah_list">
+        <action
+            android:id="@+id/action_surahListFragment_to_surahDetailFragment"
+            app:destination="@id/surahDetailFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/surahDetailFragment"
+        android:name="com.miftahulqiraat.app.ui.surahinfo.SurahDetailFragment"
+        android:label="Surah Detail"
+        tools:layout="@layout/fragment_surah_detail">
+        <argument
+            android:name="surahNumber"
+            app:argType="integer" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/makharijUnitsFragment"
+        android:name="com.miftahulqiraat.app.ui.makharij.MakharijUnitsFragment"
+        android:label="Makharij"
+        tools:layout="@layout/fragment_makharij_units">
+        <action
+            android:id="@+id/action_makharijUnitsFragment_to_lessonsFragment"
+            app:destination="@id/lessonsFragment" />
+        <action
+            android:id="@+id/action_makharijUnitsFragment_to_quizFragment"
+            app:destination="@id/quizFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/lessonsFragment"
+        android:name="com.miftahulqiraat.app.ui.makharij.LessonsFragment"
+        android:label="Lessons"
+        tools:layout="@layout/fragment_lessons">
+        <argument
+            android:name="unitId"
+            app:argType="integer" />
+        <action
+            android:id="@+id/action_lessonsFragment_to_quizFragment"
+            app:destination="@id/quizFragment"
+            app:popUpTo="@id/lessonsFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/quizFragment"
+        android:name="com.miftahulqiraat.app.ui.makharij.QuizFragment"
+        android:label="Quiz"
+        tools:layout="@layout/fragment_quiz">
+        <argument
+            android:name="unitId"
+            app:argType="integer" />
+        <action
+            android:id="@+id/action_quizFragment_to_quizResultFragment"
+            app:destination="@id/quizResultFragment"
+            app:popUpTo="@id/quizFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/quizResultFragment"
+        android:name="com.miftahulqiraat.app.ui.makharij.QuizResultFragment"
+        android:label="Quiz Result"
+        tools:layout="@layout/fragment_quiz_result">
+        <argument
+            android:name="unitId"
+            app:argType="integer" />
+        <argument
+            android:name="correct"
+            app:argType="integer" />
+        <argument
+            android:name="total"
+            app:argType="integer" />
+        <argument
+            android:name="missedIds"
+            android:defaultValue=""
+            app:argType="string" />
+        <action
+            android:id="@+id/action_quizResultFragment_to_quizFragment"
+            app:destination="@id/quizFragment"
+            app:popUpTo="@id/quizResultFragment"
+            app:popUpToInclusive="true" />
+        <action
+            android:id="@+id/action_quizResultFragment_to_lessonsFragment"
+            app:destination="@id/lessonsFragment"
+            app:popUpTo="@id/quizResultFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/memorizationListFragment"
+        android:name="com.miftahulqiraat.app.ui.memorization.MemorizationListFragment"
+        android:label="Surah Memorization"
+        tools:layout="@layout/fragment_memorization_list">
+        <action
+            android:id="@+id/action_memorizationListFragment_to_readerFragment"
+            app:destination="@id/readerFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/readerFragment"
+        android:name="com.miftahulqiraat.app.ui.memorization.ReaderFragment"
+        android:label="Reader"
+        tools:layout="@layout/fragment_reader">
+        <argument
+            android:name="surahNumber"
+            app:argType="integer" />
+        <action
+            android:id="@+id/action_readerFragment_to_memQuizFragment"
+            app:destination="@id/memQuizFragment"
+            app:popUpTo="@id/readerFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/memQuizFragment"
+        android:name="com.miftahulqiraat.app.ui.memorization.MemQuizFragment"
+        android:label="Memorization Quiz"
+        tools:layout="@layout/fragment_mem_quiz">
+        <argument
+            android:name="surahNumber"
+            app:argType="integer" />
+        <action
+            android:id="@+id/action_memQuizFragment_to_memQuizResultFragment"
+            app:destination="@id/memQuizResultFragment"
+            app:popUpTo="@id/memQuizFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/memQuizResultFragment"
+        android:name="com.miftahulqiraat.app.ui.memorization.MemQuizResultFragment"
+        android:label="Memorization Result"
+        tools:layout="@layout/fragment_mem_quiz_result">
+        <argument
+            android:name="surahNumber"
+            app:argType="integer" />
+        <argument
+            android:name="correct"
+            app:argType="integer" />
+        <argument
+            android:name="total"
+            app:argType="integer" />
+        <action
+            android:id="@+id/action_memQuizResultFragment_to_memQuizFragment"
+            app:destination="@id/memQuizFragment"
+            app:popUpTo="@id/memQuizResultFragment"
+            app:popUpToInclusive="true" />
+        <action
+            android:id="@+id/action_memQuizResultFragment_to_readerFragment"
+            app:destination="@id/readerFragment"
+            app:popUpTo="@id/memQuizResultFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+</navigation>

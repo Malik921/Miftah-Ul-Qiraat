@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="emerald">#176B55</color>
+    <color name="emerald_light">#E1EFE9</color>
+    <color name="sage">#8FAF9D</color>
+    <color name="ivory">#F8F7F2</color>
+    <color name="white">#FFFFFF</color>
+    <color name="white_20">#33FFFFFF</color>
+    <color name="gold">#C6A15B</color>
+    <color name="gold_dark">#9A7424</color>
+    <color name="gold_light">#F5ECD6</color>
+    <color name="charcoal">#26332F</color>
+    <color name="muted_grey">#77827C</color>
+    <color name="card_stroke">#E3E6DF</color>
+    <color name="wrong">#B3261E</color>
+    <color name="wrong_light">#FBE4E1</color>
+    <color name="black">#FF000000</color>
+</resources>

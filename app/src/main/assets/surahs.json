@@ -1,0 +1,2168 @@
+[
+  {
+    "surah_number": 1,
+    "arabic_name": "الفاتحة",
+    "english_name": "Al-Fatihah",
+    "urdu_name": "الفاتحہ",
+    "revelation_type": "makki",
+    "revelation_place": {
+      "english": "Makki",
+      "urdu": "مکی"
+    },
+    "name_meaning": {
+      "english": "Opening",
+      "urdu": "آغاز"
+    },
+    "theme": {
+      "english": "Praise and glorification of Allah, His mercy and sovereignty, worshipping Him alone, seeking His help, and asking for guidance to the straight path.",
+      "urdu": "اللہ تعالیٰ کی حمد و ثنا، اس کی رحمت اور بادشاہی، صرف اسی کی عبادت، اسی سے مدد مانگنے اور سیدھے راستے کی ہدایت طلب کرنے کی تعلیم۔"
+    }
+  },
+  {
+    "surah_number": 2,
+    "arabic_name": "البقرة",
+    "english_name": "Al-Baqarah",
+    "urdu_name": "البقرہ",
+    "revelation_type": "madani",
+    "revelation_place": {
+      "english": "Madani",
+      "urdu": "مدنی"
+    },
+    "name_meaning": {
+      "english": "Cow",
+      "urdu": "گائے"
+    },
+    "theme": {
+      "english": "Faith in Allah, Quranic guidance, worship, prayer, fasting, charity, family and social laws, patience and obedience. Revealed in Madinah during the formation of the Muslim community. It addresses Muslims, the Children of Israel, hypocrites and the challenges of establishing a society based on faith.",
+      "urdu": "اللہ پر ایمان، قرآن کے ذریعے ہدایت، عبادات، نماز، روزہ، صدقہ، خاندانی اور معاشرتی احکام، صبر اور اللہ کی اطاعت۔ یہ سورت مدینہ منورہ میں اسلامی معاشرے کی تشکیل کے دور میں نازل ہوئی۔ اس میں مسلمانوں، بنی اسرائیل، منافقین اور ایمان کی بنیاد پر معاشرہ قائم کرنے کے مسائل کا ذکر ہے۔"
+    }
+  },
+  {
+    "surah_number": 3,
+    "arabic_name": "آل عمران",
+    "english_name": "Aal-Imran",
+    "urdu_name": "آل عمران",
+    "revelation_type": "madani",
+    "revelation_place": {
+      "english": "Madani",
+      "urdu": "مدنی"
+    },
+    "name_meaning": {
+      "english": "Family of Imran",
+      "urdu": "عمران کا خاندان"
+    },
+    "theme": {
+      "english": "Faith in Allah, the story of Maryam and Isa, dialogue with the People of the Book, patience and steadfastness. Addresses the Muslim community in Madinah, the Battle of Uhud and dialogue with Christians, including the delegation from Najran.",
+      "urdu": "اللہ پر ایمان، حضرت مریم اور حضرت عیسیٰ علیہما السلام کا ذکر، اہلِ کتاب سے گفتگو، صبر اور دین پر ثابت قدمی۔ اس سورت میں مدینہ کے مسلمانوں، غزوۂ احد کے حالات اور عیسائیوں، خصوصاً وفدِ نجران سے متعلق گفتگو ہے۔"
+    }
+  },
+  {
+    "surah_number": 4,
+    "arabic_name": "النساء",
+    "english_name": "An-Nisa",
+    "urdu_name": "النساء",
+    "revelation_type": "madani",
+    "revelation_place": {
+      "english": "Madani",
+      "urdu": "مدنی"
+    },
+    "name_meaning": {
+      "english": "Women",
+      "urdu": "عورتیں"
+    },
+    "theme": {
+      "english": "Women's rights, marriage, inheritance, orphans, family responsibilities and social justice. Revealed in Madinah, providing guidance on family matters, inheritance, orphans and social justice.",
+      "urdu": "عورتوں کے حقوق، نکاح، وراثت، یتیموں کی حفاظت، خاندانی ذمہ داریاں اور معاشرتی انصاف۔ یہ سورت مدینہ منورہ میں نازل ہوئی اور خاندانی معاملات، وراثت، یتیموں کے تحفظ اور معاشرتی انصاف کے احکام بیان کرتی ہے۔"
+    }
+  },
+  {
+    "surah_number": 5,
+    "arabic_name": "المائدة",
+    "english_name": "Al-Maidah",
+    "urdu_name": "المائدہ",
+    "revelation_type": "madani",
+    "revelation_place": {
+      "english": "Madani",
+      "urdu": "مدنی"
+    },
+    "name_meaning": {
+      "english": "Table",
+      "urdu": "دسترخوان"
+    },
+    "theme": {
+      "english": "Keeping promises, fulfilling covenants, lawful and unlawful matters, food regulations, justice and religious responsibilities. Provides guidance for the Muslim community on religious and social obligations and discusses the People of the Book and the disciples of Isa.",
+      "urdu": "وعدوں اور معاہدوں کی پابندی، حلال و حرام، کھانے پینے کے احکام، انصاف اور دینی ذمہ داریاں۔ یہ سورت مسلمانوں کی دینی اور معاشرتی ذمہ داریوں کے بارے میں رہنمائی دیتی ہے اور اہلِ کتاب اور حضرت عیسیٰ علیہ السلام کے حواریوں کا ذکر کرتی ہے۔"
+    }
+  },
+  {
+    "surah_number": 6,
+    "arabic_name": "الأنعام",
+    "english_name": "Al-Anam",
+    "urdu_name": "الانعام",
+    "revelation_type": "makki",
+    "revelation_place": {
+      "english": "Makki",
+      "urdu": "مکی"
+    },
+    "name_meaning": {
+      "english": "Cattle",
+      "urdu": "مویشی"
+    },
+    "theme": {
+      "english": "The oneness of Allah, rejection of shirk, signs in creation, prophethood and resurrection. Revealed in Makkah during opposition from Quraysh. It challenges idolatry and false practices concerning animals and food.",
+      "urdu": "اللہ کی وحدانیت، شرک کی تردید، کائنات میں اللہ کی نشانیاں، نبوت اور قیامت۔ یہ سورت مکہ مکرمہ میں قریش کی مخالفت کے دور میں نازل ہوئی۔ اس میں بت پرستی اور جانوروں اور خوراک سے متعلق غلط رسم و رواج کی تردید کی گئی ہے۔"
+    }
+  },
+  {
+    "surah_number": 7,
+    "arabic_name": "الأعراف",
+    "english_name": "Al-Araf",
+    "urdu_name": "الاعراف",
+    "revelation_type": "makki",
+    "revelation_place": {
+      "english": "Makki",
+      "urdu": "مکی"
+    },
+    "name_meaning": {
+      "english": "Heights",
+      "urdu": "بلندیاں"
+    },
+    "theme": {
+      "english": "Adam and Iblis, earlier prophets and nations, accountability and the consequences of rejecting Allah's message. Revealed in Makkah, reminding people of the consequences faced by earlier nations that rejected their prophets.",
+      "urdu": "حضرت آدم اور ابلیس کا واقعہ، سابقہ انبیاء اور ان کی قوموں کے حالات، جواب دہی اور اللہ کے پیغام کو جھٹلانے کے نتائج۔ یہ سورت مکہ مکرمہ میں نازل ہوئی اور سابقہ قوموں کے انجام سے خبردار کرتی ہے جنہوں نے اپنے انبیاء کی دعوت کو جھٹلایا۔"
+    }
+  },
+  {
+    "surah_number": 8,
+    "arabic_name": "الأنفال",
+    "english_name": "Al-Anfal",
+    "urdu_name": "الانفال",
+    "revelation_type": "madani",
+    "revelation_place": {
+      "english": "Madani",
+      "urdu": "مدنی"
+    },
+    "name_meaning": {
+      "english": "Spoils",
+      "urdu": "غنائم"
+    },
+    "theme": {
+      "english": "The Battle of Badr, war spoils, obedience, Muslim unity, patience and preparation. Connected with the events of the Battle of Badr in 2 AH and questions concerning the distribution of war spoils.",
+      "urdu": "غزوۂ بدر، مالِ غنیمت کی تقسیم، اطاعت، مسلمانوں کا اتحاد، صبر اور تیاری۔ یہ سورت 2 ہجری میں غزوۂ بدر کے واقعات اور مالِ غنیمت کی تقسیم سے متعلق سوالات کے حوالے سے نازل ہوئی۔"
+    }
+  },
+  {
+    "surah_number": 9,
+    "arabic_name": "التوبة",
+    "english_name": "At-Tawbah",
+    "urdu_name": "التوبہ",
+    "revelation_type": "madani",
+    "revelation_place": {
+      "english": "Madani",
+      "urdu": "مدنی"
+    },
+    "name_meaning": {
+      "english": "Repentance",
+      "urdu": "توبہ"
+    },
+    "theme": {
+      "english": "Repentance, sincerity, treaties, community responsibilities, hypocrisy and the expedition of Tabuk. Much of the Surah addresses events around 9 AH, including Tabuk, relations with Arabian tribes and the conduct of hypocrites.",
+      "urdu": "توبہ، ایمان میں اخلاص، معاہدوں کی پابندی، مسلم معاشرے کی ذمہ داریاں، منافقت اور غزوۂ تبوک۔ اس سورت کا بڑا حصہ 9 ہجری کے حالات سے متعلق ہے، جن میں غزوۂ تبوک، عرب قبائل کے ساتھ تعلقات اور منافقین کا طرزِ عمل شامل ہیں۔"
+    }
+  },
+  {
+    "surah_number": 10,
+    "arabic_name": "يونس",
+    "english_name": "Yunus",
+    "urdu_name": "یونس",
+    "revelation_type": "makki",
+    "revelation_place": {
+      "english": "Makki",
+      "urdu": "مکی"
+    },
+    "name_meaning": {
+      "english": "Yunus",
+      "urdu": "یونس"
+    },
+    "theme": {
+      "english": "The oneness of Allah, revelation, truth of the Quran, resurrection, patience and lessons from earlier prophets. Revealed in Makkah during opposition to the Prophet's message. It responds to doubts about revelation and resurrection.",
+      "urdu": "اللہ کی وحدانیت، وحی، قرآن کی حقانیت، قیامت، صبر اور سابقہ انبیاء کے واقعات سے حاصل ہونے والے اسباق۔ یہ سورت مکہ مکرمہ میں رسول اللہ ﷺ کی دعوت کی مخالفت کے دور میں نازل ہوئی۔ اس میں وحی اور قیامت کے بارے میں شکوک کا جواب دیا گیا ہے۔"
+    }
+  },
+  {
+    "surah_number": 11,
+    "arabic_name": "هود",
+    "english_name": "Hud",
+    "urdu_name": "ھود",
+    "revelation_type": "makki",
+    "revelation_place": {
+      "english": "Makki",
+      "urdu": "مکی"
+    },
+    "name_meaning": {
+      "english": "Hud",
+      "urdu": "ہود"
+    },
+    "theme": {
+      "english": "Faith in Allah, steadfastness, repentance, accountability and the stories of earlier prophets. Revealed in Makkah during opposition and hardship. Earlier prophets' stories provide lessons in patience and perseverance.",
+      "urdu": "اللہ پر ایمان، ثابت قدمی، توبہ، جواب دہی اور سابقہ انبیاء کے واقعات۔ یہ سورت مکہ مکرمہ میں مخالفت اور مشکلات کے دور میں نازل ہوئی۔ سابقہ انبیاء کے واقعات صبر اور استقامت کی تعلیم دیتے ہیں۔"
+    }
+  },
+  {
+    "surah_number": 12,
+    "arabic_name": "يوسف",
+    "english_name": "Yusuf",
+    "urdu_name": "یوسف",
+    "revelation_type": "makki",
+    "revelation_place": {
+      "english": "Makki",
+      "urdu": "مکی"
+    },
+    "name_meaning": {
+      "english": "Yusuf",
+      "urdu": "یوسف"
+    },
+    "theme": {
+      "english": "The story of Prophet Yusuf, patience during hardship, trust in Allah, forgiveness, and the fulfilment of Allah's plan. Revealed in Makkah during a period of opposition and difficulty for the Muslims. The story offers comfort and encouragement through the experiences of Prophet Yusuf.",
+      "urdu": "حضرت یوسف علیہ السلام کا واقعہ، مشکلات میں صبر، اللہ پر بھروسہ، معافی اور اللہ کی تدبیر کا پورا ہونا۔ مکہ کے دور میں نازل ہوئی جب مسلمانوں کو مخالفت اور مشکلات کا سامنا تھا۔ حضرت یوسف علیہ السلام کا واقعہ صبر اور امید کا درس دیتا ہے۔"
+    }
+  },
+  {
+    "surah_number": 13,
+    "arabic_name": "الرعد",
+    "english_name": "Ar-Rad",
+    "urdu_name": "الرعد",
+    "revelation_type": "disputed",
+    "revelation_place": {
+      "english": "Difference of opinion (Makki or Madani)",
+      "urdu": "اختلافِ رائے (مکی یا مدنی)"
+    },
+    "name_meaning": {
+      "english": "Thunder",
+      "urdu": "گرج"
+    },
+    "theme": {
+      "english": "Allah's power, signs in nature, truth of revelation, accountability, and the contrast between truth and falsehood. Addresses rejection of the message and doubts about resurrection, directing attention to the signs of Allah in creation.",
+      "urdu": "اللہ کی قدرت، کائنات کی نشانیاں، وحی کی سچائی، جواب دہی اور حق و باطل کا فرق۔ اس میں اللہ کے پیغام کے انکار اور دوبارہ زندہ کیے جانے کے بارے میں شکوک کا جواب دیا گیا ہے اور کائنات میں اللہ کی نشانیوں کی طرف توجہ دلائی گئی ہے۔"
+    }
+  },
+  {
+    "surah_number": 14,
+    "arabic_name": "إبراهيم",
+    "english_name": "Ibrahim",
+    "urdu_name": "ابراہیم",
+    "revelation_type": "makki",
+    "revelation_place": {
+      "english": "Makki",
+      "urdu": "مکی"
+    },
+    "name_meaning": {
+      "english": "Ibrahim",
+      "urdu": "ابراہیم"
+    },
+    "theme": {
+      "english": "Tawheed, gratitude, the purpose of revelation, the consequences of disbelief, and Prophet Ibrahim's prayers. A Makki Surah that reminds people of earlier messengers and communities, and presents Prophet Ibrahim's prayers for Makkah and his descendants.",
+      "urdu": "توحید، شکر گزاری، وحی کا مقصد، کفر کے نتائج اور حضرت ابراہیم علیہ السلام کی دعائیں۔ یہ مکی سورت سابقہ رسولوں اور قوموں کے حالات یاد دلاتی ہے اور مکہ اور اپنی اولاد کے لیے حضرت ابراہیم علیہ السلام کی دعائیں بیان کرتی ہے۔"
+    }
+  },
+  {
+    "surah_number": 15,
+    "arabic_name": "الحجر",
+    "english_name": "Al-Hijr",
+    "urdu_name": "الحجر",
+    "revelation_type": "makki",
+    "revelation_place": {
+      "english": "Makki",
+      "urdu": "مکی"
+    },
+    "name_meaning": {
+      "english": "Rocky-Tract",
+      "urdu": "حجر"
+    },
+    "theme": {
+      "english": "Protection of the Quran, the creation of humanity, Iblis's refusal, and the fate of nations that rejected their messengers. Revealed during the Makkan period, when the Prophet faced rejection. It warns those who deny the message by recalling earlier destroyed communities.",
+      "urdu": "قرآن کی حفاظت، انسان کی تخلیق، ابلیس کا انکار اور رسولوں کو جھٹلانے والی قوموں کا انجام۔ مکی دور میں نازل ہوئی جب نبی کریم ﷺ کو مخالفت کا سامنا تھا۔ اس میں سابقہ ہلاک ہونے والی قوموں کے واقعات کے ذریعے انکار کرنے والوں کو تنبیہ کی گئی ہے۔"
+    }
+  },
+  {
+    "surah_number": 16,
+    "arabic_name": "النحل",
+    "english_name": "An-Nahl",
+    "urdu_name": "النحل",
+    "revelation_type": "makki",
+    "revelation_place": {
+      "english": "Makki",
+      "urdu": "مکی"
+    },
+    "name_meaning": {
+      "english": "Bee",
+      "urdu": "شہد کی مکھی"
+    },
+    "theme": {
+      "english": "Allah's blessings, signs in creation, gratitude, lawful and unlawful things, and the importance of patience and justice. A Makki Surah that responds to rejection of faith by pointing to the many blessings and signs of Allah in the world.",
+      "urdu": "اللہ کی نعمتیں، کائنات کی نشانیاں، شکر گزاری، حلال و حرام اور صبر و انصاف کی اہمیت۔ یہ مکی سورت ایمان کے انکار کا جواب دیتے ہوئے دنیا میں اللہ کی بے شمار نعمتوں اور نشانیوں کی طرف توجہ دلاتی ہے۔"
+    }
+  },
+  {
+    "surah_number": 17,
+    "arabic_name": "الإسراء",
+    "english_name": "Al-Isra",
+    "urdu_name": "بنی اسرائیل",
+    "revelation_type": "makki",
+    "revelation_place": {
+      "english": "Makki",
+      "urdu": "مکی"
+    },
+    "name_meaning": {
+      "english": "The Night Journey",
+      "urdu": "رات کا سفر (معراج)"
+    },
+    "theme": {
+      "english": "The Night Journey, the Quran, moral duties, respect for parents, accountability, and lessons from the Children of Israel. A Makki Surah that addresses the Prophet's mission, the Night Journey, and the opposition and moral challenges faced by the early Muslim community.",
+      "urdu": "واقعۂ اسراء، قرآن، اخلاقی ذمہ داریاں، والدین کے ساتھ حسنِ سلوک، جواب دہی اور بنی اسرائیل کے واقعات سے سبق۔ یہ مکی سورت نبی کریم ﷺ کی دعوت، واقعۂ اسراء اور ابتدائی مسلمانوں کو پیش آنے والی مخالفت اور اخلاقی آزمائشوں کا ذکر کرتی ہے۔"
+    }
+  },
+  {
+    "surah_number": 18,
+    "arabic_name": "الكهف",
+    "english_name": "Al-Kahf",
+    "urdu_name": "الکہف",
+    "revelation_type": "makki",
+    "revelation_place": {
+      "english": "Makki",
+      "urdu": "مکی"
+    },
+    "name_meaning": {
+      "english": "Cave",
+      "urdu": "غار"
+    },
+    "theme": {
+      "english": "Faith, trials, knowledge, wealth, power, humility, and trust in Allah, illustrated through several stories. Revealed in the Makkan period. Its stories provide guidance and reassurance in the face of challenges to faith.",
+      "urdu": "ایمان، آزمائشیں، علم، مال، اقتدار، عاجزی اور اللہ پر بھروسہ، جنہیں مختلف واقعات کے ذریعے سمجھایا گیا ہے۔ مکی دور میں نازل ہوئی۔ اس کے واقعات ایمان کی آزمائشوں اور مشکلات کے دوران رہنمائی اور تسلی فراہم کرتے ہیں۔"
+    }
+  },
+  {
+    "surah_number": 19,
+    "arabic_name": "مريم",
+    "english_name": "Maryam",
+    "urdu_name": "مریم",
+    "revelation_type": "makki",
+    "revelation_place": {
+      "english": "Makki",
+      "urdu": "مکی"
+    },
+    "name_meaning": {
+      "english": "Maryam",
+      "urdu": "مریم"
+    },
+    "theme": {
+      "english": "Allah's mercy, the miraculous birth of Isa, the stories of several prophets, and belief in resurrection. A Makki Surah that presents the stories of Maryam and earlier prophets as signs of Allah's mercy and power.",
+      "urdu": "اللہ کی رحمت، حضرت عیسیٰ علیہ السلام کی معجزانہ پیدائش، متعدد انبیاء کے واقعات اور قیامت پر ایمان۔ یہ مکی سورت حضرت مریم علیہا السلام اور سابقہ انبیاء کے واقعات کے ذریعے اللہ کی رحمت اور قدرت کی نشانیاں بیان کرتی ہے۔"
+    }
+  },
+  {
+    "surah_number": 20,
+    "arabic_name": "طه",
+    "english_name": "Ta-Ha",
+    "urdu_name": "طٰہٰ",
+    "revelation_type": "makki",
+    "revelation_place": {
+      "english": "Makki",
+      "urdu": "مکی"
+    },
+    "name_meaning": {
+      "english": "Ta-Ha",
+      "urdu": "طٰہٰ"
+    },
+    "theme": {
+      "english": "The Quran as guidance, the story of Musa, the call to worship Allah, and reminders of the Hereafter. A Makki Surah that consoles the Prophet and presents the story of Musa as encouragement for someone facing opposition.",
+      "urdu": "قرآن بطور ہدایت، حضرت موسیٰ علیہ السلام کا واقعہ، اللہ کی عبادت کی دعوت اور آخرت کی یاد دہانی۔ یہ مکی سورت نبی کریم ﷺ کو تسلی دیتی ہے اور حضرت موسیٰ علیہ السلام کا واقعہ بیان کرکے مخالفت کا سامنا کرنے والوں کے لیے حوصلہ فراہم کرتی ہے۔"
+    }
+  },
+  {
+    "surah_number": 21,
+    "arabic_name": "الأنبياء",
+    "english_name": "Al-Anbiya",
+    "urdu_name": "الانبیاء",
+    "revelation_type": "makki",
+    "revelation_place": {
+      "english": "Makki",
+      "urdu": "مکی"
+    },
+    "name_meaning": {
+      "english": "Prophets",
+      "urdu": "انبیاء"
+    },
+    "theme": {
+      "english": "The oneness of Allah, resurrection, accountability, and the lives and messages of earlier prophets. Revealed in Makkah amid rejection of the message. It reminds its audience that earlier prophets also faced opposition.",
+      "urdu": "اللہ کی وحدانیت، قیامت، جواب دہی اور سابقہ انبیاء کی زندگیاں اور ان کی دعوت۔ مکہ میں دعوت کے انکار کے ماحول میں نازل ہوئی۔ یہ یاد دلاتی ہے کہ پہلے انبیاء کو بھی مخالفت کا سامنا کرنا پڑا تھا۔"
+    }
+  },
+  {
+    "surah_number": 22,
+    "arabic_name": "الحج",
+    "english_name": "Al-Hajj",
+    "urdu_name": "الحج",
+    "revelation_type": "disputed",
+    "revelation_place": {
+      "english": "Difference of opinion (Makki or Madani)",
+      "urdu": "اختلافِ رائے (مکی یا مدنی)"
+    },
+    "name_meaning": {
+      "english": "Pilgrimage",
+      "urdu": "حج"
+    },
+    "theme": {
+      "english": "Resurrection, worship, Hajj, sacrifice, and the duty to stand for faith. Addresses worship and the pilgrimage, while also discussing permission to defend the oppressed. Its classification has Makki and Madani features.",
+      "urdu": "قیامت، عبادت، حج، قربانی اور دین کے لیے ثابت قدم رہنے کی ذمہ داری۔ اس میں عبادات، حج اور مظلوموں کے دفاع کی اجازت کا ذکر ہے۔ اس سورت میں مکی اور مدنی دونوں ادوار سے متعلق خصوصیات پائی جاتی ہیں۔"
+    }
+  },
+  {
+    "surah_number": 23,
+    "arabic_name": "المؤمنون",
+    "english_name": "Al-Muminun",
+    "urdu_name": "المؤمنون",
+    "revelation_type": "makki",
+    "revelation_place": {
+      "english": "Makki",
+      "urdu": "مکی"
+    },
+    "name_meaning": {
+      "english": "The Believers",
+      "urdu": "ایمان والے (مومن)"
+    },
+    "theme": {
+      "english": "Qualities of successful believers, prayer, moral conduct, creation, prophethood, and resurrection. A Makki Surah that describes the qualities of true believers and warns those who reject the message.",
+      "urdu": "کامیاب مومنوں کی صفات، نماز، اچھا کردار، تخلیق، نبوت اور قیامت۔ یہ مکی سورت سچے مومنوں کی صفات بیان کرتی ہے اور اللہ کے پیغام کو جھٹلانے والوں کو خبردار کرتی ہے۔"
+    }
+  },
+  {
+    "surah_number": 24,
+    "arabic_name": "النور",
+    "english_name": "An-Nur",
+    "urdu_name": "النور",
+    "revelation_type": "madani",
+    "revelation_place": {
+      "english": "Madani",
+      "urdu": "مدنی"
+    },
+    "name_meaning": {
+      "english": "The Light",
+      "urdu": "روشنی"
+    },
+    "theme": {
+      "english": "Modesty, family and social conduct, protection of reputation, rules concerning accusations, and spiritual guidance. A Madani Surah that gives guidance for a respectful and morally responsible Muslim society, including rules related to accusations and privacy.",
+      "urdu": "حیا، خاندانی اور معاشرتی آداب، عزت و آبرو کی حفاظت، تہمت کے احکام اور روحانی رہنمائی۔ یہ مدنی سورت ایک باوقار اور اخلاقی طور پر ذمہ دار مسلم معاشرے کے لیے رہنمائی دیتی ہے، جس میں تہمت اور پردے و نجی زندگی سے متعلق احکام بھی شامل ہیں۔"
+    }
+  },
+  {
+    "surah_number": 25,
+    "arabic_name": "الفرقان",
+    "english_name": "Al-Furqan",
+    "urdu_name": "الفرقان",
+    "revelation_type": "makki",
+    "revelation_place": {
+      "english": "Makki",
+      "urdu": "مکی"
+    },
+    "name_meaning": {
+      "english": "The Criterion",
+      "urdu": "کسوٹی (حق و باطل میں فرق کرنے والی)"
+    },
+    "theme": {
+      "english": "The Quran as a criterion between truth and falsehood, the signs of Allah, accountability, and the qualities of devoted servants of Allah. Revealed in Makkah when the Prophet's message was being challenged and rejected.",
+      "urdu": "قرآن بطور حق و باطل میں فرق کرنے والی کتاب، اللہ کی نشانیاں، جواب دہی اور اللہ کے نیک بندوں کی صفات۔ مکہ میں اس وقت نازل ہوئی جب نبی کریم ﷺ کی دعوت کو چیلنج کیا جا رہا تھا اور اس کا انکار کیا جا رہا تھا۔"
+    }
+  },
+  {
+    "surah_number": 26,
+    "arabic_name": "الشعراء",
+    "english_name": "Ash-Shuara",
+    "urdu_name": "الشعراء",
+    "revelation_type": "makki",
+    "revelation_place": {
+      "english": "Makki",
+      "urdu": "مکی"
+    },
+    "name_meaning": {
+      "english": "Poets",
+      "urdu": "شعراء"
+    },
+    "theme": {
+      "english": "Stories of earlier prophets, rejection of messengers, Allah's power, and the difference between true revelation and false speech. A Makki Surah that responds to accusations against the Prophet and recalls how earlier communities treated their messengers.",
+      "urdu": "سابقہ انبیاء کے واقعات، رسولوں کا انکار، اللہ کی قدرت اور سچی وحی اور جھوٹی باتوں میں فرق۔ یہ مکی سورت نبی کریم ﷺ پر لگائے گئے الزامات کا جواب دیتی ہے اور بتاتی ہے کہ سابقہ قوموں نے اپنے رسولوں کے ساتھ کیا سلوک کیا۔"
+    }
+  },
+  {
+    "surah_number": 27,
+    "arabic_name": "النمل",
+    "english_name": "An-Naml",
+    "urdu_name": "النمل",
+    "revelation_type": "makki",
+    "revelation_place": {
+      "english": "Makki",
+      "urdu": "مکی"
+    },
+    "name_meaning": {
+      "english": "Ant",
+      "urdu": "چیونٹی"
+    },
+    "theme": {
+      "english": "Allah's signs, the stories of Musa and Sulayman, gratitude, wisdom, and the truth of resurrection. A Makki Surah that presents the accounts of earlier prophets as evidence of Allah's power and the truth of His message.",
+      "urdu": "اللہ کی نشانیاں، حضرت موسیٰ اور حضرت سلیمان علیہما السلام کے واقعات، شکر گزاری، حکمت اور قیامت کی حقیقت۔ یہ مکی سورت سابقہ انبیاء کے واقعات کو اللہ کی قدرت اور اس کے پیغام کی سچائی کی دلیل کے طور پر بیان کرتی ہے۔"
+    }
+  },
+  {
+    "surah_number": 28,
+    "arabic_name": "القصص",
+    "english_name": "Al-Qasas",
+    "urdu_name": "القصص",
+    "revelation_type": "makki",
+    "revelation_place": {
+      "english": "Makki",
+      "urdu": "مکی"
+    },
+    "name_meaning": {
+      "english": "The Stories",
+      "urdu": "قصے (واقعات)"
+    },
+    "theme": {
+      "english": "The story of Musa, Allah's plan, justice, the contrast between arrogance and humility, and the temporary nature of worldly power. A Makki Surah that gives comfort through the story of Musa, who faced oppression before Allah granted him deliverance and authority.",
+      "urdu": "حضرت موسیٰ علیہ السلام کا واقعہ، اللہ کی تدبیر، انصاف، تکبر اور عاجزی کا فرق اور دنیاوی اقتدار کی عارضی حیثیت۔ یہ مکی سورت حضرت موسیٰ علیہ السلام کے واقعے کے ذریعے تسلی دیتی ہے، جنہوں نے نجات اور اقتدار ملنے سے پہلے ظلم کا سامنا کیا۔"
+    }
+  },
+  {
+    "surah_number": 29,
+    "arabic_name": "العنكبوت",
+    "english_name": "Al-Ankabut",
+    "urdu_name": "العنکبوت",
+    "revelation_type": "makki",
+    "revelation_place": {
+      "english": "Makki",
+      "urdu": "مکی"
+    },
+    "name_meaning": {
+      "english": "Spider",
+      "urdu": "مکڑی"
+    },
+    "theme": {
+      "english": "Tests of faith, patience, reliance on Allah, and the weakness of relying on anything besides Him. Revealed in the Makkan period, addressing the difficulties faced by believers and reminding them that faith is tested.",
+      "urdu": "ایمان کی آزمائشیں، صبر، اللہ پر بھروسہ اور اللہ کے سوا دوسروں پر بھروسے کی کمزوری۔ مکی دور میں نازل ہوئی۔ اس میں اہلِ ایمان کی مشکلات کا ذکر اور یہ یاد دہانی ہے کہ ایمان والوں کی آزمائش ہوتی ہے۔"
+    }
+  },
+  {
+    "surah_number": 30,
+    "arabic_name": "الروم",
+    "english_name": "Ar-Rum",
+    "urdu_name": "الروم",
+    "revelation_type": "makki",
+    "revelation_place": {
+      "english": "Makki",
+      "urdu": "مکی"
+    },
+    "name_meaning": {
+      "english": "Romans",
+      "urdu": "روم"
+    },
+    "theme": {
+      "english": "The rise and fall of nations, Allah's power, signs in creation, resurrection, and the promise of future events. Revealed around the period of conflict between the Byzantine Romans and Persians. It refers to the Romans' defeat and the prediction of their later victory.",
+      "urdu": "قوموں کا عروج و زوال، اللہ کی قدرت، کائنات کی نشانیاں، قیامت اور مستقبل کے واقعات کی خبر۔ رومیوں اور فارسیوں کے درمیان جنگ کے زمانے کے قریب نازل ہوئی۔ اس میں رومیوں کی شکست اور بعد میں ان کی فتح کی پیش گوئی کا ذکر ہے۔"
+    }
+  },
+  {
+    "surah_number": 31,
+    "arabic_name": "لقمان",
+    "english_name": "Luqman",
+    "urdu_name": "لقمان",
+    "revelation_type": "makki",
+    "revelation_place": {
+      "english": "Makki",
+      "urdu": "مکی"
+    },
+    "name_meaning": {
+      "english": "Luqman",
+      "urdu": "لقمان"
+    },
+    "theme": {
+      "english": "Wisdom, gratitude to Allah, the advice of Luqman to his son, good conduct, and awareness of Allah. A Makki Surah that teaches faith and good character through Luqman's advice and reminders of Allah's signs.",
+      "urdu": "حکمت، اللہ کا شکر، لقمان کی اپنے بیٹے کو نصیحت، اچھا کردار اور اللہ کی نگرانی کا احساس۔ یہ مکی سورت لقمان کی نصیحتوں اور اللہ کی نشانیوں کے ذریعے ایمان اور اچھے اخلاق کی تعلیم دیتی ہے۔"
+    }
+  },
+  {
+    "surah_number": 32,
+    "arabic_name": "السجدة",
+    "english_name": "As-Sajdah",
+    "urdu_name": "السجدہ",
+    "revelation_type": "makki",
+    "revelation_place": {
+      "english": "Makki",
+      "urdu": "مکی"
+    },
+    "name_meaning": {
+      "english": "Prostration",
+      "urdu": "سجدہ"
+    },
+    "theme": {
+      "english": "Faith in revelation, creation, resurrection and the reward of believers. Addresses rejection of resurrection and reminds people of the signs of Allah and the fate of earlier nations.",
+      "urdu": "وحی پر ایمان، تخلیق، دوبارہ زندہ ہونا اور مومنوں کا اجر۔ قیامت کے انکار کا جواب دیتی ہے اور اللہ کی نشانیوں اور سابقہ قوموں کے انجام کی یاد دہانی کراتی ہے۔"
+    }
+  },
+  {
+    "surah_number": 33,
+    "arabic_name": "الأحزاب",
+    "english_name": "Al-Ahzab",
+    "urdu_name": "الاحزاب",
+    "revelation_type": "madani",
+    "revelation_place": {
+      "english": "Madani",
+      "urdu": "مدنی"
+    },
+    "name_meaning": {
+      "english": "The Confederates",
+      "urdu": "لشکر (گروہ)"
+    },
+    "theme": {
+      "english": "Battle of the Trench, the Prophet's household, social conduct and obedience to Allah. Addresses the Battle of the Trench and important matters concerning the Muslim community in Madinah.",
+      "urdu": "غزوۂ احزاب، اہلِ بیت، معاشرتی آداب اور اللہ کی اطاعت۔ مدینہ میں مسلمانوں کو پیش آنے والے غزوۂ خندق اور اہم معاشرتی معاملات کا ذکر کرتی ہے۔"
+    }
+  },
+  {
+    "surah_number": 34,
+    "arabic_name": "سبأ",
+    "english_name": "Saba",
+    "urdu_name": "سبا",
+    "revelation_type": "makki",
+    "revelation_place": {
+      "english": "Makki",
+      "urdu": "مکی"
+    },
+    "name_meaning": {
+      "english": "Sheba",
+      "urdu": "قومِ سبا (یمن کا ایک شہر/قبیلہ)"
+    },
+    "theme": {
+      "english": "Gratitude, accountability, prophethood and the consequences of arrogance. Recalls the people of Sheba and the blessings they received and lost.",
+      "urdu": "شکر گزاری، جواب دہی، نبوت اور تکبر کے نتائج۔ قومِ سبا اور انہیں ملنے والی نعمتوں اور ان کے ضائع ہونے کا ذکر کرتی ہے۔"
+    }
+  },
+  {
+    "surah_number": 35,
+    "arabic_name": "فاطر",
+    "english_name": "Fatir",
+    "urdu_name": "فاطر",
+    "revelation_type": "makki",
+    "revelation_place": {
+      "english": "Makki",
+      "urdu": "مکی"
+    },
+    "name_meaning": {
+      "english": "The Originator",
+      "urdu": "پیدا کرنے والا (خالق)"
+    },
+    "theme": {
+      "english": "Allah as Creator, His mercy, the role of messengers and human accountability. Reminds the Makkan audience of Allah's creative power and the truth of resurrection.",
+      "urdu": "اللہ کی خالقیت، اس کی رحمت، رسولوں کی ذمہ داری اور انسان کی جواب دہی۔ مکی مخاطبین کو اللہ کی تخلیقی قدرت اور قیامت کی حقیقت یاد دلاتی ہے۔"
+    }
+  },
+  {
+    "surah_number": 36,
+    "arabic_name": "يس",
+    "english_name": "Ya-Sin",
+    "urdu_name": "یٰس",
+    "revelation_type": "makki",
+    "revelation_place": {
+      "english": "Makki",
+      "urdu": "مکی"
+    },
+    "name_meaning": {
+      "english": "Ya-Sin",
+      "urdu": "یٰسٓ"
+    },
+    "theme": {
+      "english": "Prophethood, resurrection, Allah's signs and the consequences of rejecting truth. A Makki reminder of the message of the messengers and the certainty of life after death.",
+      "urdu": "نبوت، قیامت، اللہ کی نشانیاں اور حق کو جھٹلانے کے نتائج۔ یہ مکی سورت رسولوں کی دعوت اور مرنے کے بعد زندگی کی حقیقت یاد دلاتی ہے۔"
+    }
+  },
+  {
+    "surah_number": 37,
+    "arabic_name": "الصافات",
+    "english_name": "As-Saffat",
+    "urdu_name": "الصافات",
+    "revelation_type": "makki",
+    "revelation_place": {
+      "english": "Makki",
+      "urdu": "مکی"
+    },
+    "name_meaning": {
+      "english": "Those Ranged in Rows",
+      "urdu": "صف باندھنے والے (فرشتے)"
+    },
+    "theme": {
+      "english": "Allah's oneness, angels, prophethood, sacrifice and the Hereafter. Reaffirms monotheism and recounts the experiences of earlier prophets.",
+      "urdu": "اللہ کی وحدانیت، فرشتے، نبوت، قربانی اور آخرت۔ توحید کی تاکید کرتی ہے اور سابقہ انبیاء کے واقعات بیان کرتی ہے۔"
+    }
+  },
+  {
+    "surah_number": 38,
+    "arabic_name": "ص",
+    "english_name": "Sad",
+    "urdu_name": "ص",
+    "revelation_type": "makki",
+    "revelation_place": {
+      "english": "Makki",
+      "urdu": "مکی"
+    },
+    "name_meaning": {
+      "english": "The Letter Sad",
+      "urdu": "حرف ص"
+    },
+    "theme": {
+      "english": "Prophethood, patience, repentance, justice and the consequences of arrogance. Discusses the trials of Dawud, Sulayman and Ayyub and the rejection faced by the Prophet.",
+      "urdu": "نبوت، صبر، توبہ، انصاف اور تکبر کے نتائج۔ حضرت داؤد، سلیمان اور ایوب علیہم السلام کی آزمائشوں اور نبی کریم ﷺ کی مخالفت کا ذکر کرتی ہے۔"
+    }
+  },
+  {
+    "surah_number": 39,
+    "arabic_name": "الزمر",
+    "english_name": "Az-Zumar",
+    "urdu_name": "الزمر",
+    "revelation_type": "makki",
+    "revelation_place": {
+      "english": "Makki",
+      "urdu": "مکی"
+    },
+    "name_meaning": {
+      "english": "The Troops",
+      "urdu": "گروہ"
+    },
+    "theme": {
+      "english": "Sincere worship, repentance, judgement and the final destinations of people. Calls people to worship Allah alone and warns of the Day of Judgement.",
+      "urdu": "خالص عبادت، توبہ، حساب اور لوگوں کے آخری ٹھکانے۔ لوگوں کو صرف اللہ کی عبادت کی دعوت دیتی اور قیامت کے دن سے خبردار کرتی ہے۔"
+    }
+  },
+  {
+    "surah_number": 40,
+    "arabic_name": "غافر",
+    "english_name": "Ghafir",
+    "urdu_name": "المؤمن",
+    "revelation_type": "makki",
+    "revelation_place": {
+      "english": "Makki",
+      "urdu": "مکی"
+    },
+    "name_meaning": {
+      "english": "The Forgiver",
+      "urdu": "بخشنے والا"
+    },
+    "theme": {
+      "english": "Allah's forgiveness, sincere faith, the story of Musa and the fate of deniers. Highlights the believer from Pharaoh's family who defended Musa's message.",
+      "urdu": "اللہ کی مغفرت، سچا ایمان، حضرت موسیٰ علیہ السلام کا واقعہ اور منکرین کا انجام۔ فرعون کے خاندان کے اس مومن کا ذکر کرتی ہے جس نے حضرت موسیٰ علیہ السلام کے پیغام کی حمایت کی۔"
+    }
+  },
+  {
+    "surah_number": 41,
+    "arabic_name": "فصلت",
+    "english_name": "Fussilat",
+    "urdu_name": "حم السجدہ",
+    "revelation_type": "makki",
+    "revelation_place": {
+      "english": "Makki",
+      "urdu": "مکی"
+    },
+    "name_meaning": {
+      "english": "Explained in Detail",
+      "urdu": "تفصیل سے بیان کی گئی"
+    },
+    "theme": {
+      "english": "The Quran, signs of Allah, creation and the response to revelation. Explains the Quran's message and recalls the destruction of communities that rejected their messengers.",
+      "urdu": "قرآن، اللہ کی نشانیاں، تخلیق اور وحی کے جواب کا بیان۔ قرآن کے پیغام کی وضاحت کرتی اور رسولوں کو جھٹلانے والی قوموں کی ہلاکت یاد دلاتی ہے۔"
+    }
+  },
+  {
+    "surah_number": 42,
+    "arabic_name": "الشورى",
+    "english_name": "Ash-Shura",
+    "urdu_name": "الشوریٰ",
+    "revelation_type": "makki",
+    "revelation_place": {
+      "english": "Makki",
+      "urdu": "مکی"
+    },
+    "name_meaning": {
+      "english": "The Consultation",
+      "urdu": "باہمی مشورہ"
+    },
+    "theme": {
+      "english": "Revelation, consultation, justice, forgiveness and Allah's sovereignty. Emphasises the continuity of divine revelation and consultation among believers.",
+      "urdu": "وحی، مشاورت، انصاف، معافی اور اللہ کی بادشاہی۔ اللہ کی وحی کے تسلسل اور اہلِ ایمان کے باہمی مشورے کی اہمیت بیان کرتی ہے۔"
+    }
+  },
+  {
+    "surah_number": 43,
+    "arabic_name": "الزخرف",
+    "english_name": "Az-Zukhruf",
+    "urdu_name": "الزخرف",
+    "revelation_type": "makki",
+    "revelation_place": {
+      "english": "Makki",
+      "urdu": "مکی"
+    },
+    "name_meaning": {
+      "english": "The Ornaments of Gold",
+      "urdu": "سونے کی آرائش / دنیا کی چمک دمک"
+    },
+    "theme": {
+      "english": "Rejection of false beliefs, the Hereafter, Allah's blessings and the example of Isa. Challenges material pride and false beliefs while affirming the truth of revelation.",
+      "urdu": "باطل عقائد کی تردید، آخرت، اللہ کی نعمتیں اور حضرت عیسیٰ علیہ السلام کی مثال۔ دنیاوی فخر اور غلط عقائد کی تردید کرتے ہوئے وحی کی سچائی بیان کرتی ہے۔"
+    }
+  },
+  {
+    "surah_number": 44,
+    "arabic_name": "الدخان",
+    "english_name": "Ad-Dukhan",
+    "urdu_name": "الدخان",
+    "revelation_type": "makki",
+    "revelation_place": {
+      "english": "Makki",
+      "urdu": "مکی"
+    },
+    "name_meaning": {
+      "english": "The Smoke",
+      "urdu": "دھواں"
+    },
+    "theme": {
+      "english": "Revelation, warning, the Day of Judgement and the fate of earlier people. Warns the rejecters and recalls the people of Pharaoh and the punishment of deniers.",
+      "urdu": "وحی، تنبیہ، قیامت اور سابقہ لوگوں کا انجام۔ منکرین کو خبردار کرتی اور قومِ فرعون اور جھٹلانے والوں کی سزا یاد دلاتی ہے۔"
+    }
+  },
+  {
+    "surah_number": 45,
+    "arabic_name": "الجاثية",
+    "english_name": "Al-Jathiyah",
+    "urdu_name": "الجاثیہ",
+    "revelation_type": "makki",
+    "revelation_place": {
+      "english": "Makki",
+      "urdu": "مکی"
+    },
+    "name_meaning": {
+      "english": "The Crouching / Kneeling",
+      "urdu": "گھٹنوں کے بل گرنا / جھکنا"
+    },
+    "theme": {
+      "english": "Allah's signs, accountability, revelation and the Day when nations kneel. Warns those who follow desires and deny Allah's signs and the Hereafter.",
+      "urdu": "اللہ کی نشانیاں، جواب دہی، وحی اور وہ دن جب قومیں گھٹنوں کے بل ہوں گی۔ خواہشات کی پیروی کرنے اور اللہ کی نشانیوں اور آخرت کا انکار کرنے والوں کو خبردار کرتی ہے۔"
+    }
+  },
+  {
+    "surah_number": 46,
+    "arabic_name": "الأحقاف",
+    "english_name": "Al-Ahqaf",
+    "urdu_name": "الاحقاف",
+    "revelation_type": "makki",
+    "revelation_place": {
+      "english": "Makki",
+      "urdu": "مکی"
+    },
+    "name_meaning": {
+      "english": "The Wind-Curved Sandhills",
+      "urdu": "ریت کے ٹیلے"
+    },
+    "theme": {
+      "english": "Revelation, respect for parents, the people of Ad and the jinn listening to the Quran. Calls people to faith and recalls the fate of Ad and the response of a group of jinn.",
+      "urdu": "وحی، والدین سے حسنِ سلوک، قومِ عاد اور قرآن سننے والے جنات۔ ایمان کی دعوت دیتی اور قومِ عاد کے انجام اور قرآن سننے والے جنات کے واقعے کا ذکر کرتی ہے۔"
+    }
+  },
+  {
+    "surah_number": 47,
+    "arabic_name": "محمد",
+    "english_name": "Muhammad",
+    "urdu_name": "محمد",
+    "revelation_type": "madani",
+    "revelation_place": {
+      "english": "Madani",
+      "urdu": "مدنی"
+    },
+    "name_meaning": {
+      "english": "Muhammad",
+      "urdu": "محمد"
+    },
+    "theme": {
+      "english": "Faith, obedience, struggle, charity and the distinction between believers and disbelievers. Addresses the Muslim community's struggle and conduct in the Madinan period.",
+      "urdu": "ایمان، اطاعت، جدوجہد، صدقہ اور مومنوں اور کافروں کے درمیان فرق۔ مدنی دور میں مسلمانوں کی جدوجہد اور طرزِ عمل سے متعلق رہنمائی دیتی ہے۔"
+    }
+  },
+  {
+    "surah_number": 48,
+    "arabic_name": "الفتح",
+    "english_name": "Al-Fath",
+    "urdu_name": "الفتح",
+    "revelation_type": "madani",
+    "revelation_place": {
+      "english": "Madani",
+      "urdu": "مدنی"
+    },
+    "name_meaning": {
+      "english": "Victory",
+      "urdu": "فتح"
+    },
+    "theme": {
+      "english": "The Treaty of Hudaybiyyah, victory, loyalty, faith and the pledge of allegiance. Connected with the events surrounding the Treaty of Hudaybiyyah and the promise of a great victory.",
+      "urdu": "صلح حدیبیہ، فتح، وفاداری، ایمان اور بیعت۔ صلح حدیبیہ کے واقعات اور ایک عظیم فتح کی بشارت سے متعلق ہے۔"
+    }
+  },
+  {
+    "surah_number": 49,
+    "arabic_name": "الحجرات",
+    "english_name": "Al-Hujurat",
+    "urdu_name": "الحجرات",
+    "revelation_type": "madani",
+    "revelation_place": {
+      "english": "Madani",
+      "urdu": "مدنی"
+    },
+    "name_meaning": {
+      "english": "The Rooms / Apartments",
+      "urdu": "حجرے / کمرے"
+    },
+    "theme": {
+      "english": "Respect, manners, brotherhood, avoiding suspicion and social responsibility. Provides guidance for the Muslim community about respect for the Prophet and proper social conduct.",
+      "urdu": "احترام، آداب، بھائی چارہ، بدگمانی سے بچنا اور معاشرتی ذمہ داری۔ نبی کریم ﷺ کے احترام اور درست معاشرتی طرزِ عمل کے بارے میں مسلمانوں کو رہنمائی دیتی ہے۔"
+    }
+  },
+  {
+    "surah_number": 50,
+    "arabic_name": "ق",
+    "english_name": "Qaf",
+    "urdu_name": "ق",
+    "revelation_type": "makki",
+    "revelation_place": {
+      "english": "Makki",
+      "urdu": "مکی"
+    },
+    "name_meaning": {
+      "english": "Qaf",
+      "urdu": "قٓ"
+    },
+    "theme": {
+      "english": "Resurrection, human accountability, death and Allah's knowledge. Responds to denial of resurrection and reminds people of Allah's knowledge and power.",
+      "urdu": "قیامت، انسان کی جواب دہی، موت اور اللہ کا علم۔ دوبارہ زندہ ہونے کے انکار کا جواب دیتی اور اللہ کے علم اور قدرت کی یاد دلاتی ہے۔"
+    }
+  },
+  {
+    "surah_number": 51,
+    "arabic_name": "الذاريات",
+    "english_name": "Adh-Dhariyat",
+    "urdu_name": "الذاریات",
+    "revelation_type": "makki",
+    "revelation_place": {
+      "english": "Makki",
+      "urdu": "مکی"
+    },
+    "name_meaning": {
+      "english": "The Winnowing Winds",
+      "urdu": "بکھیرنے والی ہوائیں"
+    },
+    "theme": {
+      "english": "Allah's provision, resurrection, hospitality and lessons from earlier nations. Calls attention to the signs of Allah and recalls the guests of Ibrahim and earlier peoples.",
+      "urdu": "اللہ کا رزق، قیامت، مہمان نوازی اور سابقہ قوموں سے سبق۔ اللہ کی نشانیوں کی طرف توجہ دلاتی اور حضرت ابراہیم علیہ السلام کے مہمانوں اور سابقہ قوموں کا ذکر کرتی ہے۔"
+    }
+  },
+  {
+    "surah_number": 52,
+    "arabic_name": "الطور",
+    "english_name": "At-Tur",
+    "urdu_name": "الطور",
+    "revelation_type": "makki",
+    "revelation_place": {
+      "english": "Makki",
+      "urdu": "مکی"
+    },
+    "name_meaning": {
+      "english": "The Mount",
+      "urdu": "پہاڑ (کوہِ طور)"
+    },
+    "theme": {
+      "english": "The Hereafter, accountability, the truth of revelation and Allah's protection. Warns the rejecters of the coming judgement and comforts the Prophet.",
+      "urdu": "آخرت، جواب دہی، وحی کی سچائی اور اللہ کی حفاظت۔ منکرین کو آنے والے حساب سے خبردار کرتی اور نبی کریم ﷺ کو تسلی دیتی ہے۔"
+    }
+  },
+  {
+    "surah_number": 53,
+    "arabic_name": "النجم",
+    "english_name": "An-Najm",
+    "urdu_name": "النجم",
+    "revelation_type": "makki",
+    "revelation_place": {
+      "english": "Makki",
+      "urdu": "مکی"
+    },
+    "name_meaning": {
+      "english": "The Star",
+      "urdu": "ستارہ"
+    },
+    "theme": {
+      "english": "Truth of revelation, the Prophet's vision, rejection of idols and accountability. Defends the truth of the Prophet's message and rejects the false claims of idol worshippers.",
+      "urdu": "وحی کی سچائی، نبی کریم ﷺ کا مشاہدہ، بتوں کی تردید اور جواب دہی۔ نبی کریم ﷺ کے پیغام کی سچائی بیان کرتی اور بت پرستوں کے باطل دعووں کی تردید کرتی ہے۔"
+    }
+  },
+  {
+    "surah_number": 54,
+    "arabic_name": "القمر",
+    "english_name": "Al-Qamar",
+    "urdu_name": "القمر",
+    "revelation_type": "makki",
+    "revelation_place": {
+      "english": "Makki",
+      "urdu": "مکی"
+    },
+    "name_meaning": {
+      "english": "The Moon",
+      "urdu": "چاند"
+    },
+    "theme": {
+      "english": "The Hour, warnings from earlier nations and the ease of remembering the Quran. Recalls the destruction of earlier nations and repeatedly invites people to take heed from the Quran.",
+      "urdu": "قیامت، سابقہ قوموں کی تنبیہات اور قرآن سے نصیحت حاصل کرنے کی آسانی۔ سابقہ قوموں کی ہلاکت یاد دلاتی اور بار بار قرآن سے نصیحت حاصل کرنے کی دعوت دیتی ہے۔"
+    }
+  },
+  {
+    "surah_number": 55,
+    "arabic_name": "الرحمن",
+    "english_name": "Ar-Rahman",
+    "urdu_name": "الرحمن",
+    "revelation_type": "madani",
+    "revelation_place": {
+      "english": "Madani",
+      "urdu": "مدنی"
+    },
+    "name_meaning": {
+      "english": "Merciful",
+      "urdu": "رحمن"
+    },
+    "theme": {
+      "english": "Allah's countless blessings, creation, balance, accountability and Paradise. Lists the signs and blessings of Allah for humans and jinn and reminds them of the Hereafter.",
+      "urdu": "اللہ کی بے شمار نعمتیں، تخلیق، توازن، جواب دہی اور جنت۔ انسانوں اور جنات کے لیے اللہ کی نشانیوں اور نعمتوں کو بیان کرتی اور آخرت یاد دلاتی ہے۔"
+    }
+  },
+  {
+    "surah_number": 56,
+    "arabic_name": "الواقعة",
+    "english_name": "Al-Waqiah",
+    "urdu_name": "الواقعہ",
+    "revelation_type": "makki",
+    "revelation_place": {
+      "english": "Makki",
+      "urdu": "مکی"
+    },
+    "name_meaning": {
+      "english": "Event",
+      "urdu": "واقعہ"
+    },
+    "theme": {
+      "english": "The Day of Judgement, the three groups of people and the reality of resurrection. Describes the events of the Last Day and the different destinies of humanity.",
+      "urdu": "قیامت، لوگوں کے تین گروہ اور دوبارہ زندہ ہونے کی حقیقت۔ قیامت کے واقعات اور انسانوں کے مختلف انجام بیان کرتی ہے۔"
+    }
+  },
+  {
+    "surah_number": 57,
+    "arabic_name": "الحديد",
+    "english_name": "Al-Hadid",
+    "urdu_name": "الحدید",
+    "revelation_type": "madani",
+    "revelation_place": {
+      "english": "Madani",
+      "urdu": "مدنی"
+    },
+    "name_meaning": {
+      "english": "The Iron",
+      "urdu": "لوہا"
+    },
+    "theme": {
+      "english": "Faith, charity, humility, the temporary world and Allah's power. Encourages believers to give for Allah's cause and remember the Hereafter.",
+      "urdu": "ایمان، صدقہ، عاجزی، دنیا کی عارضی حیثیت اور اللہ کی قدرت۔ مومنوں کو اللہ کی راہ میں خرچ کرنے اور آخرت کو یاد رکھنے کی ترغیب دیتی ہے۔"
+    }
+  },
+  {
+    "surah_number": 58,
+    "arabic_name": "المجادلة",
+    "english_name": "Al-Mujadilah",
+    "urdu_name": "المجادلہ",
+    "revelation_type": "madani",
+    "revelation_place": {
+      "english": "Madani",
+      "urdu": "مدنی"
+    },
+    "name_meaning": {
+      "english": "The Pleading Woman",
+      "urdu": "گفتگو / تکرار کرنے والی عورت"
+    },
+    "theme": {
+      "english": "Justice, family matters, private conversations and loyalty to Allah. Begins with the complaint of a woman about a marital matter and gives related guidance.",
+      "urdu": "انصاف، خاندانی معاملات، سرگوشیاں اور اللہ سے وفاداری۔ ایک عورت کی ازدواجی معاملے سے متعلق فریاد سے آغاز کرتی اور متعلقہ رہنمائی دیتی ہے۔"
+    }
+  },
+  {
+    "surah_number": 59,
+    "arabic_name": "الحشر",
+    "english_name": "Al-Hashr",
+    "urdu_name": "الحشر",
+    "revelation_type": "madani",
+    "revelation_place": {
+      "english": "Madani",
+      "urdu": "مدنی"
+    },
+    "name_meaning": {
+      "english": "The Gathering / The Exile",
+      "urdu": "جمع کرنا یا اکٹھا کرنا / نکال باہر کرنا یا جلاوطنی"
+    },
+    "theme": {
+      "english": "Expulsion, community solidarity, charity and the beautiful names of Allah. Discusses the expulsion of Banu Nadir and lessons about trust and distribution of wealth.",
+      "urdu": "جلاوطنی، اجتماعی اتحاد، صدقہ اور اللہ کے اچھے نام۔ بنو نضیر کی جلاوطنی اور اعتماد اور مال کی تقسیم سے متعلق اسباق بیان کرتی ہے۔"
+    }
+  },
+  {
+    "surah_number": 60,
+    "arabic_name": "الممتحنة",
+    "english_name": "Al-Mumtahanah",
+    "urdu_name": "الممتحنہ",
+    "revelation_type": "madani",
+    "revelation_place": {
+      "english": "Madani",
+      "urdu": "مدنی"
+    },
+    "name_meaning": {
+      "english": "The Examined Woman",
+      "urdu": "وہ عورت جس کا امتحان لیا جائے"
+    },
+    "theme": {
+      "english": "Faith, loyalty, relations with non-Muslims and migration. Provides guidance about believing women who migrated and the nature of relations with hostile opponents.",
+      "urdu": "ایمان، وفاداری، غیر مسلموں سے تعلقات اور ہجرت۔ ہجرت کرنے والی مومن عورتوں اور مخالف دشمنوں سے تعلقات کے بارے میں رہنمائی دیتی ہے۔"
+    }
+  },
+  {
+    "surah_number": 61,
+    "arabic_name": "الصف",
+    "english_name": "As-Saff",
+    "urdu_name": "الصف",
+    "revelation_type": "madani",
+    "revelation_place": {
+      "english": "Madani",
+      "urdu": "مدنی"
+    },
+    "name_meaning": {
+      "english": "Ranks",
+      "urdu": "صف"
+    },
+    "theme": {
+      "english": "Unity, sincerity, striving for Allah and consistency between words and actions. Calls believers to stand together for Allah's cause and recalls Isa's call for helpers.",
+      "urdu": "اتحاد، اخلاص، اللہ کی راہ میں کوشش اور قول و فعل میں یکسانیت۔ مومنوں کو اللہ کی راہ میں متحد ہوکر کھڑے ہونے کی دعوت دیتی اور حضرت عیسیٰ علیہ السلام کے مددگاروں کا ذکر کرتی ہے۔"
+    }
+  },
+  {
+    "surah_number": 62,
+    "arabic_name": "الجمعة",
+    "english_name": "Al-Jumuah",
+    "urdu_name": "الجمعہ",
+    "revelation_type": "madani",
+    "revelation_place": {
+      "english": "Madani",
+      "urdu": "مدنی"
+    },
+    "name_meaning": {
+      "english": "Friday",
+      "urdu": "جمعہ"
+    },
+    "theme": {
+      "english": "Friday prayer, remembrance of Allah, knowledge and responsibility. Explains the importance of the Friday congregational prayer and warns against neglecting remembrance.",
+      "urdu": "نمازِ جمعہ، اللہ کا ذکر، علم اور ذمہ داری۔ نمازِ جمعہ کی اہمیت بیان کرتی اور اللہ کے ذکر سے غفلت پر تنبیہ کرتی ہے۔"
+    }
+  },
+  {
+    "surah_number": 63,
+    "arabic_name": "المنافقون",
+    "english_name": "Al-Munafiqun",
+    "urdu_name": "المنافقون",
+    "revelation_type": "madani",
+    "revelation_place": {
+      "english": "Madani",
+      "urdu": "مدنی"
+    },
+    "name_meaning": {
+      "english": "The Hypocrites",
+      "urdu": "منافق لوگ"
+    },
+    "theme": {
+      "english": "Signs of hypocrisy, sincerity, charity and remembrance of Allah. Describes the behaviour of hypocrites in Madinah and warns believers against their conduct.",
+      "urdu": "منافقت کی نشانیاں، اخلاص، صدقہ اور اللہ کا ذکر۔ مدینہ کے منافقین کے رویے بیان کرتی اور مومنوں کو ان کے طرزِ عمل سے خبردار کرتی ہے۔"
+    }
+  },
+  {
+    "surah_number": 64,
+    "arabic_name": "التغابن",
+    "english_name": "At-Taghabun",
+    "urdu_name": "التغابن",
+    "revelation_type": "madani",
+    "revelation_place": {
+      "english": "Madani",
+      "urdu": "مدنی"
+    },
+    "name_meaning": {
+      "english": "Mutual Loss and Gain",
+      "urdu": "نقصان ظاہر ہونے کا دن / ایک دوسرے کے خسارے کا دن"
+    },
+    "theme": {
+      "english": "Faith, family trials, charity, Allah's knowledge and the Day of Judgement. Reminds people that worldly loss and gain are temporary and that the final gathering is with Allah.",
+      "urdu": "ایمان، خاندانی آزمائشیں، صدقہ، اللہ کا علم اور قیامت۔ یاد دلاتی ہے کہ دنیا کا نفع اور نقصان عارضی ہے اور آخری اجتماع اللہ کے حضور ہوگا۔"
+    }
+  },
+  {
+    "surah_number": 65,
+    "arabic_name": "الطلاق",
+    "english_name": "At-Talaq",
+    "urdu_name": "الطلاق",
+    "revelation_type": "madani",
+    "revelation_place": {
+      "english": "Madani",
+      "urdu": "مدنی"
+    },
+    "name_meaning": {
+      "english": "Divorce",
+      "urdu": "طلاق"
+    },
+    "theme": {
+      "english": "Divorce regulations, waiting periods, responsibility and reliance on Allah. Provides detailed guidance about divorce, maintenance and family responsibilities.",
+      "urdu": "طلاق کے احکام، عدت، ذمہ داری اور اللہ پر بھروسہ۔ طلاق، نان و نفقہ اور خاندانی ذمہ داریوں کے بارے میں تفصیلی رہنمائی دیتی ہے۔"
+    }
+  },
+  {
+    "surah_number": 66,
+    "arabic_name": "التحريم",
+    "english_name": "At-Tahrim",
+    "urdu_name": "التحریم",
+    "revelation_type": "madani",
+    "revelation_place": {
+      "english": "Madani",
+      "urdu": "مدنی"
+    },
+    "name_meaning": {
+      "english": "Prohibition",
+      "urdu": "حرام ٹھہرانا"
+    },
+    "theme": {
+      "english": "Family responsibility, repentance, sincerity and examples of believing women. Addresses a matter within the Prophet's household and teaches believers about repentance and responsibility.",
+      "urdu": "خاندانی ذمہ داری، توبہ، اخلاص اور مومن عورتوں کی مثالیں۔ نبی کریم ﷺ کے گھرانے سے متعلق ایک معاملے کا ذکر کرتی اور توبہ اور ذمہ داری کا درس دیتی ہے۔"
+    }
+  },
+  {
+    "surah_number": 67,
+    "arabic_name": "الملك",
+    "english_name": "Al-Mulk",
+    "urdu_name": "الملک",
+    "revelation_type": "makki",
+    "revelation_place": {
+      "english": "Makki",
+      "urdu": "مکی"
+    },
+    "name_meaning": {
+      "english": "Kingdom",
+      "urdu": "ملک"
+    },
+    "theme": {
+      "english": "Allah's dominion, creation, death, life and accountability. Invites reflection on the heavens and earth and warns of the consequences of disbelief.",
+      "urdu": "اللہ کی بادشاہی، تخلیق، موت، زندگی اور جواب دہی۔ آسمانوں اور زمین میں غور و فکر کی دعوت دیتی اور کفر کے نتائج سے خبردار کرتی ہے۔"
+    }
+  },
+  {
+    "surah_number": 68,
+    "arabic_name": "القلم",
+    "english_name": "Al-Qalam",
+    "urdu_name": "القلم",
+    "revelation_type": "makki",
+    "revelation_place": {
+      "english": "Makki",
+      "urdu": "مکی"
+    },
+    "name_meaning": {
+      "english": "Pen",
+      "urdu": "قلم"
+    },
+    "theme": {
+      "english": "The Prophet's character, patience, accountability and the danger of arrogance. Defends the Prophet against accusations and gives the example of the owners of the garden.",
+      "urdu": "نبی کریم ﷺ کے اخلاق، صبر، جواب دہی اور تکبر کا خطرہ۔ نبی کریم ﷺ پر لگائے گئے الزامات کا جواب دیتی اور باغ والوں کی مثال بیان کرتی ہے۔"
+    }
+  },
+  {
+    "surah_number": 69,
+    "arabic_name": "الحاقة",
+    "english_name": "Al-Haqqah",
+    "urdu_name": "الحاقہ",
+    "revelation_type": "makki",
+    "revelation_place": {
+      "english": "Makki",
+      "urdu": "مکی"
+    },
+    "name_meaning": {
+      "english": "The Inevitable Reality",
+      "urdu": "ہونے والی حقیقت / یقینی واقعہ"
+    },
+    "theme": {
+      "english": "The Day of Judgement, earlier destroyed nations and the truth of revelation. Describes the inevitable judgement and the fate of those who denied the truth.",
+      "urdu": "قیامت، سابقہ ہلاک شدہ قومیں اور وحی کی سچائی۔ یقینی حساب کے دن اور حق کو جھٹلانے والوں کے انجام کا بیان کرتی ہے۔"
+    }
+  },
+  {
+    "surah_number": 70,
+    "arabic_name": "المعارج",
+    "english_name": "Al-Maarij",
+    "urdu_name": "المعارج",
+    "revelation_type": "makki",
+    "revelation_place": {
+      "english": "Makki",
+      "urdu": "مکی"
+    },
+    "name_meaning": {
+      "english": "The Ascending Stairways",
+      "urdu": "عروج کے درجے / زینے"
+    },
+    "theme": {
+      "english": "Judgement, patience, human nature and the qualities of sincere worshippers. Warns of the Day of Judgement and describes the steadfast qualities of believers.",
+      "urdu": "قیامت، صبر، انسانی فطرت اور سچے عبادت گزاروں کی صفات۔ قیامت کے دن سے خبردار کرتی اور مومنوں کی ثابت قدم صفات بیان کرتی ہے۔"
+    }
+  },
+  {
+    "surah_number": 71,
+    "arabic_name": "نوح",
+    "english_name": "Nuh",
+    "urdu_name": "نوح",
+    "revelation_type": "makki",
+    "revelation_place": {
+      "english": "Makki",
+      "urdu": "مکی"
+    },
+    "name_meaning": {
+      "english": "Nuh",
+      "urdu": "نوح"
+    },
+    "theme": {
+      "english": "Prophetic patience, repentance, seeking forgiveness and Allah's signs. Describes Prophet Nuh's long effort to guide his people and their rejection.",
+      "urdu": "رسول کا صبر، توبہ، استغفار اور اللہ کی نشانیاں۔ حضرت نوح علیہ السلام کی اپنی قوم کو ہدایت دینے کی طویل کوشش اور قوم کے انکار کا ذکر کرتی ہے۔"
+    }
+  },
+  {
+    "surah_number": 72,
+    "arabic_name": "الجن",
+    "english_name": "Al-Jinn",
+    "urdu_name": "الجن",
+    "revelation_type": "makki",
+    "revelation_place": {
+      "english": "Makki",
+      "urdu": "مکی"
+    },
+    "name_meaning": {
+      "english": "Jinn",
+      "urdu": "جن"
+    },
+    "theme": {
+      "english": "The jinn listening to the Quran, belief, worship and Allah's knowledge. Describes a group of jinn who heard the Quran and believed in its message.",
+      "urdu": "جنات کا قرآن سننا، ایمان، عبادت اور اللہ کا علم۔ ان جنات کے گروہ کا ذکر کرتی ہے جنہوں نے قرآن سنا اور اس کے پیغام پر ایمان لے آئے۔"
+    }
+  },
+  {
+    "surah_number": 73,
+    "arabic_name": "المزمل",
+    "english_name": "Al-Muzzammil",
+    "urdu_name": "المزمل",
+    "revelation_type": "makki",
+    "revelation_place": {
+      "english": "Makki",
+      "urdu": "مکی"
+    },
+    "name_meaning": {
+      "english": "The One Wrapped in Garments",
+      "urdu": "کپڑوں میں لپٹا ہوا"
+    },
+    "theme": {
+      "english": "Night prayer, recitation, patience and preparation for the mission. Commands the Prophet to stand in prayer at night and prepare spiritually for his responsibility.",
+      "urdu": "رات کی نماز، تلاوت، صبر اور دعوت کی تیاری۔ نبی کریم ﷺ کو رات میں نماز کے لیے کھڑے ہونے اور اپنی ذمہ داری کے لیے روحانی تیاری کا حکم دیتی ہے۔"
+    }
+  },
+  {
+    "surah_number": 74,
+    "arabic_name": "المدثر",
+    "english_name": "Al-Muddaththir",
+    "urdu_name": "المدثر",
+    "revelation_type": "makki",
+    "revelation_place": {
+      "english": "Makki",
+      "urdu": "مکی"
+    },
+    "name_meaning": {
+      "english": "The Cloaked One",
+      "urdu": "چادر اوڑھنے والا"
+    },
+    "theme": {
+      "english": "The beginning of public warning, purification, patience and the Hereafter. Commands the Prophet to rise and warn people and describes the consequences of rejection.",
+      "urdu": "دعوتِ انذار کا آغاز، پاکیزگی، صبر اور آخرت۔ نبی کریم ﷺ کو اٹھ کر لوگوں کو خبردار کرنے کا حکم دیتی اور انکار کے نتائج بیان کرتی ہے۔"
+    }
+  },
+  {
+    "surah_number": 75,
+    "arabic_name": "القيامة",
+    "english_name": "Al-Qiyamah",
+    "urdu_name": "القیامہ",
+    "revelation_type": "makki",
+    "revelation_place": {
+      "english": "Makki",
+      "urdu": "مکی"
+    },
+    "name_meaning": {
+      "english": "Day of Judgment",
+      "urdu": "قیامت"
+    },
+    "theme": {
+      "english": "Resurrection, the human conscience, death and final accountability. Responds to doubts about resurrection and describes the human experience at death.",
+      "urdu": "قیامت، انسانی ضمیر، موت اور آخری جواب دہی۔ دوبارہ زندہ ہونے کے بارے میں شکوک کا جواب دیتی اور موت کے وقت انسان کی کیفیت بیان کرتی ہے۔"
+    }
+  },
+  {
+    "surah_number": 76,
+    "arabic_name": "الإنسان",
+    "english_name": "Al-Insan",
+    "urdu_name": "الدھر",
+    "revelation_type": "madani",
+    "revelation_place": {
+      "english": "Madani",
+      "urdu": "مدنی"
+    },
+    "name_meaning": {
+      "english": "Man",
+      "urdu": "انسان"
+    },
+    "theme": {
+      "english": "Human creation, gratitude, patience, charity and the reward of Paradise. Describes the creation of humanity and the reward of those who serve others sincerely.",
+      "urdu": "انسان کی تخلیق، شکر، صبر، صدقہ اور جنت کا اجر۔ انسان کی تخلیق اور اخلاص کے ساتھ دوسروں کی خدمت کرنے والوں کے اجر کا بیان کرتی ہے۔"
+    }
+  },
+  {
+    "surah_number": 77,
+    "arabic_name": "المرسلات",
+    "english_name": "Al-Mursalat",
+    "urdu_name": "المرسلات",
+    "revelation_type": "makki",
+    "revelation_place": {
+      "english": "Makki",
+      "urdu": "مکی"
+    },
+    "name_meaning": {
+      "english": "Those Sent Forth",
+      "urdu": "لگاتار بھیجی جانے والی چیزیں / ہوائیں"
+    },
+    "theme": {
+      "english": "The Day of Judgement, signs of creation and warnings to those who deny truth. Repeatedly warns that the promised judgement will certainly occur.",
+      "urdu": "قیامت، تخلیق کی نشانیاں اور حق کا انکار کرنے والوں کے لیے تنبیہ۔ بار بار خبردار کرتی ہے کہ وعدہ کیا گیا حساب ضرور واقع ہوگا۔"
+    }
+  },
+  {
+    "surah_number": 78,
+    "arabic_name": "النبأ",
+    "english_name": "An-Naba",
+    "urdu_name": "النبا",
+    "revelation_type": "makki",
+    "revelation_place": {
+      "english": "Makki",
+      "urdu": "مکی"
+    },
+    "name_meaning": {
+      "english": "The News",
+      "urdu": "خبر"
+    },
+    "theme": {
+      "english": "Resurrection, creation, the Day of Decision and the rewards of Paradise. Answers disagreement about the great news of resurrection and judgement.",
+      "urdu": "قیامت، تخلیق، فیصلے کا دن اور جنت کے انعامات۔ قیامت اور حساب کی بڑی خبر کے بارے میں اختلاف کا جواب دیتی ہے۔"
+    }
+  },
+  {
+    "surah_number": 79,
+    "arabic_name": "النازعات",
+    "english_name": "An-Naziat",
+    "urdu_name": "النازعات",
+    "revelation_type": "makki",
+    "revelation_place": {
+      "english": "Makki",
+      "urdu": "مکی"
+    },
+    "name_meaning": {
+      "english": "Those Who Pull Out",
+      "urdu": "سختی سے کھینچنے والے"
+    },
+    "theme": {
+      "english": "Angels, resurrection, the story of Musa and the fate of the arrogant. Describes the events of the Last Day and recalls Musa's encounter with Pharaoh.",
+      "urdu": "فرشتے، قیامت، حضرت موسیٰ علیہ السلام کا واقعہ اور متکبروں کا انجام۔ آخرت کے واقعات اور حضرت موسیٰ علیہ السلام کا فرعون سے مقابلہ بیان کرتی ہے۔"
+    }
+  },
+  {
+    "surah_number": 80,
+    "arabic_name": "عبس",
+    "english_name": "Abasa",
+    "urdu_name": "عبس",
+    "revelation_type": "makki",
+    "revelation_place": {
+      "english": "Makki",
+      "urdu": "مکی"
+    },
+    "name_meaning": {
+      "english": "He Frowned",
+      "urdu": "اس نے تیوری چڑھائی"
+    },
+    "theme": {
+      "english": "Respect, sincere seekers of guidance, revelation and human creation. Reminds the Prophet and believers to value sincere people seeking guidance.",
+      "urdu": "احترام، ہدایت کے سچے طالب، وحی اور انسان کی تخلیق۔ نبی کریم ﷺ اور اہلِ ایمان کو ہدایت کے سچے طالب افراد کی قدر کرنے کی یاد دہانی کراتی ہے۔"
+    }
+  },
+  {
+    "surah_number": 81,
+    "arabic_name": "التكوير",
+    "english_name": "At-Takwir",
+    "urdu_name": "التکویر",
+    "revelation_type": "makki",
+    "revelation_place": {
+      "english": "Makki",
+      "urdu": "مکی"
+    },
+    "name_meaning": {
+      "english": "The Overthrowing",
+      "urdu": "لپیٹنا"
+    },
+    "theme": {
+      "english": "Cosmic changes at the end of the world and the truth of revelation. Describes signs of the Last Day and confirms the reliability of the revelation.",
+      "urdu": "دنیا کے اختتام پر کائناتی تبدیلیاں اور وحی کی سچائی۔ قیامت کی نشانیاں بیان کرتی اور وحی کی سچائی کی تصدیق کرتی ہے۔"
+    }
+  },
+  {
+    "surah_number": 82,
+    "arabic_name": "الانفطار",
+    "english_name": "Al-Infitar",
+    "urdu_name": "الانفطار",
+    "revelation_type": "makki",
+    "revelation_place": {
+      "english": "Makki",
+      "urdu": "مکی"
+    },
+    "name_meaning": {
+      "english": "The Cleaving",
+      "urdu": "پھٹ جانا"
+    },
+    "theme": {
+      "english": "The Day of Judgement, human accountability and Allah's recording angels. Reminds people that their actions are recorded and that they will face judgement.",
+      "urdu": "قیامت، انسان کی جواب دہی اور اللہ کے لکھنے والے فرشتے۔ یاد دلاتی ہے کہ انسان کے اعمال لکھے جا رہے ہیں اور اسے حساب دینا ہوگا۔"
+    }
+  },
+  {
+    "surah_number": 83,
+    "arabic_name": "المطففين",
+    "english_name": "Al-Mutaffifin",
+    "urdu_name": "المطففین",
+    "revelation_type": "makki",
+    "revelation_place": {
+      "english": "Makki",
+      "urdu": "مکی"
+    },
+    "name_meaning": {
+      "english": "The Defrauding",
+      "urdu": "ناپ تول میں کمی کرنے والے"
+    },
+    "theme": {
+      "english": "Honesty in trade, accountability, the record of deeds and the Hereafter. Condemns cheating in weights and measures and contrasts the records of the wicked and righteous.",
+      "urdu": "تجارت میں دیانت داری، جواب دہی، اعمال نامہ اور آخرت۔ ناپ تول میں کمی کرنے کی مذمت کرتی اور بدکاروں اور نیک لوگوں کے اعمال ناموں کا فرق بیان کرتی ہے۔"
+    }
+  },
+  {
+    "surah_number": 84,
+    "arabic_name": "الانشقاق",
+    "english_name": "Al-Inshiqaq",
+    "urdu_name": "الانشقاق",
+    "revelation_type": "makki",
+    "revelation_place": {
+      "english": "Makki",
+      "urdu": "مکی"
+    },
+    "name_meaning": {
+      "english": "The Sundering",
+      "urdu": "شق ہو جانا"
+    },
+    "theme": {
+      "english": "Human effort, the meeting with Allah and the presentation of deeds. Describes the transformation of the universe and the final return of every person to Allah.",
+      "urdu": "انسان کی کوشش، اللہ سے ملاقات اور اعمال کا پیش ہونا۔ کائنات کی تبدیلی اور ہر انسان کی اللہ کی طرف آخری واپسی کا بیان کرتی ہے۔"
+    }
+  },
+  {
+    "surah_number": 85,
+    "arabic_name": "البروج",
+    "english_name": "Al-Buruj",
+    "urdu_name": "البروج",
+    "revelation_type": "makki",
+    "revelation_place": {
+      "english": "Makki",
+      "urdu": "مکی"
+    },
+    "name_meaning": {
+      "english": "The Mansions of the Stars",
+      "urdu": "برجوں والا آسمان"
+    },
+    "theme": {
+      "english": "Faith under persecution, the people of the trench and Allah's justice. Recalls believers who were persecuted for their faith and warns their oppressors.",
+      "urdu": "ظلم کے باوجود ایمان، اصحاب الاخدود اور اللہ کا انصاف۔ ان اہلِ ایمان کا ذکر کرتی ہے جنہیں ایمان کی وجہ سے ظلم کا نشانہ بنایا گیا اور ظالموں کو خبردار کرتی ہے۔"
+    }
+  },
+  {
+    "surah_number": 86,
+    "arabic_name": "الطارق",
+    "english_name": "At-Tariq",
+    "urdu_name": "الطارق",
+    "revelation_type": "makki",
+    "revelation_place": {
+      "english": "Makki",
+      "urdu": "مکی"
+    },
+    "name_meaning": {
+      "english": "The Nightcomer",
+      "urdu": "رات کو آنے والا"
+    },
+    "theme": {
+      "english": "Human creation, Allah's watchfulness and the power of the Quran. Reminds people of their creation and that Allah knows and watches over them.",
+      "urdu": "انسان کی تخلیق، اللہ کی نگرانی اور قرآن کی قوت۔ انسان کو اس کی تخلیق اور اللہ کے علم اور نگرانی کی یاد دلاتی ہے۔"
+    }
+  },
+  {
+    "surah_number": 87,
+    "arabic_name": "الأعلى",
+    "english_name": "Al-Ala",
+    "urdu_name": "الاعلی",
+    "revelation_type": "makki",
+    "revelation_place": {
+      "english": "Makki",
+      "urdu": "مکی"
+    },
+    "name_meaning": {
+      "english": "The Most High",
+      "urdu": "سب سے بلند"
+    },
+    "theme": {
+      "english": "Glorifying Allah, purification, revelation and success in the Hereafter. Calls people to glorify Allah and remember the message of earlier scriptures.",
+      "urdu": "اللہ کی تسبیح، پاکیزگی، وحی اور آخرت میں کامیابی۔ اللہ کی تسبیح اور سابقہ آسمانی صحیفوں کی تعلیمات یاد رکھنے کی دعوت دیتی ہے۔"
+    }
+  },
+  {
+    "surah_number": 88,
+    "arabic_name": "الغاشية",
+    "english_name": "Al-Ghashiyah",
+    "urdu_name": "الغاشیہ",
+    "revelation_type": "makki",
+    "revelation_place": {
+      "english": "Makki",
+      "urdu": "مکی"
+    },
+    "name_meaning": {
+      "english": "The Overwhelming",
+      "urdu": "چھا جانے والی مصیبت"
+    },
+    "theme": {
+      "english": "The Day of Judgement, Paradise, Hell and reflection on creation. Describes the conditions of people on the Last Day and invites reflection on Allah's creation.",
+      "urdu": "قیامت، جنت، جہنم اور تخلیق میں غور و فکر۔ قیامت کے دن لوگوں کی حالت بیان کرتی اور اللہ کی تخلیق میں غور و فکر کی دعوت دیتی ہے۔"
+    }
+  },
+  {
+    "surah_number": 89,
+    "arabic_name": "الفجر",
+    "english_name": "Al-Fajr",
+    "urdu_name": "الفجر",
+    "revelation_type": "makki",
+    "revelation_place": {
+      "english": "Makki",
+      "urdu": "مکی"
+    },
+    "name_meaning": {
+      "english": "The Dawn",
+      "urdu": "فجر"
+    },
+    "theme": {
+      "english": "Past nations, wealth, trials, care for the vulnerable and accountability. Recalls the destruction of arrogant nations and condemns neglect of orphans and the needy.",
+      "urdu": "سابقہ قومیں، مال، آزمائشیں، کمزوروں کی دیکھ بھال اور جواب دہی۔ متکبر قوموں کی ہلاکت یاد دلاتی اور یتیموں اور محتاجوں کی حق تلفی کی مذمت کرتی ہے۔"
+    }
+  },
+  {
+    "surah_number": 90,
+    "arabic_name": "البلد",
+    "english_name": "Al-Balad",
+    "urdu_name": "البلد",
+    "revelation_type": "makki",
+    "revelation_place": {
+      "english": "Makki",
+      "urdu": "مکی"
+    },
+    "name_meaning": {
+      "english": "The City",
+      "urdu": "شہر"
+    },
+    "theme": {
+      "english": "Human struggle, moral responsibility, freeing slaves and helping the needy. Explains that human life involves struggle and calls people to acts of compassion.",
+      "urdu": "انسانی جدوجہد، اخلاقی ذمہ داری، غلام آزاد کرنا اور محتاجوں کی مدد۔ بیان کرتی ہے کہ انسانی زندگی جدوجہد پر مشتمل ہے اور رحم دلی کے کاموں کی دعوت دیتی ہے۔"
+    }
+  },
+  {
+    "surah_number": 91,
+    "arabic_name": "الشمس",
+    "english_name": "Ash-Shams",
+    "urdu_name": "الشمس",
+    "revelation_type": "makki",
+    "revelation_place": {
+      "english": "Makki",
+      "urdu": "مکی"
+    },
+    "name_meaning": {
+      "english": "The Sun",
+      "urdu": "سورج"
+    },
+    "theme": {
+      "english": "The human soul, moral purification and the fate of Thamud. Emphasises that success lies in purifying the soul and recalls the destruction of Thamud.",
+      "urdu": "انسانی نفس، اخلاقی پاکیزگی اور قومِ ثمود کا انجام۔ اس بات پر زور دیتی ہے کہ کامیابی نفس کو پاک کرنے میں ہے اور قومِ ثمود کی ہلاکت یاد دلاتی ہے۔"
+    }
+  },
+  {
+    "surah_number": 92,
+    "arabic_name": "الليل",
+    "english_name": "Al-Layl",
+    "urdu_name": "اللیل",
+    "revelation_type": "makki",
+    "revelation_place": {
+      "english": "Makki",
+      "urdu": "مکی"
+    },
+    "name_meaning": {
+      "english": "The Night",
+      "urdu": "رات"
+    },
+    "theme": {
+      "english": "Generosity, righteousness, miserliness and the different paths of human beings. Contrasts those who give and seek righteousness with those who are miserly and reject guidance.",
+      "urdu": "سخاوت، نیکی، بخل اور انسانوں کے مختلف راستے۔ انفاق اور نیکی کا راستہ اختیار کرنے والوں کا موازنہ بخل اور ہدایت سے انکار کرنے والوں سے کرتی ہے۔"
+    }
+  },
+  {
+    "surah_number": 93,
+    "arabic_name": "الضحى",
+    "english_name": "Ad-Duha",
+    "urdu_name": "الضحیٰ",
+    "revelation_type": "makki",
+    "revelation_place": {
+      "english": "Makki",
+      "urdu": "مکی"
+    },
+    "name_meaning": {
+      "english": "The Morning Hours",
+      "urdu": "چاشت کا وقت"
+    },
+    "theme": {
+      "english": "Allah's care for the Prophet, gratitude and kindness to vulnerable people. Comforts the Prophet and reminds him of Allah's blessings and the duty to care for orphans and those in need.",
+      "urdu": "نبی کریم ﷺ کے لیے اللہ کی عنایت، شکر اور کمزور لوگوں سے حسنِ سلوک۔ نبی کریم ﷺ کو تسلی دیتی اور اللہ کی نعمتوں اور یتیموں اور ضرورت مندوں کی دیکھ بھال کی ذمہ داری یاد دلاتی ہے۔"
+    }
+  },
+  {
+    "surah_number": 94,
+    "arabic_name": "الشرح",
+    "english_name": "Ash-Sharh",
+    "urdu_name": "الشرح",
+    "revelation_type": "makki",
+    "revelation_place": {
+      "english": "Makki",
+      "urdu": "مکی"
+    },
+    "name_meaning": {
+      "english": "The Relief",
+      "urdu": "سینہ کھول دینا"
+    },
+    "theme": {
+      "english": "Relief after hardship, the Prophet's mission and devotion to Allah. Reminds the Prophet that Allah has eased his burden and promises that hardship is accompanied by ease.",
+      "urdu": "مشکل کے بعد آسانی، نبی کریم ﷺ کی ذمہ داری اور اللہ کی عبادت۔ نبی کریم ﷺ کو یاد دلاتی ہے کہ اللہ نے ان کا بوجھ ہلکا کیا اور مشکل کے ساتھ آسانی کی بشارت دیتی ہے۔"
+    }
+  },
+  {
+    "surah_number": 95,
+    "arabic_name": "التين",
+    "english_name": "At-Tin",
+    "urdu_name": "التین",
+    "revelation_type": "makki",
+    "revelation_place": {
+      "english": "Makki",
+      "urdu": "مکی"
+    },
+    "name_meaning": {
+      "english": "The Fig",
+      "urdu": "انجیر"
+    },
+    "theme": {
+      "english": "Human dignity, the best form of creation and final judgement. Reminds people of their creation in the best form and their responsibility before Allah.",
+      "urdu": "انسان کی عزت، بہترین ساخت اور آخری فیصلہ۔ انسان کو بہترین ساخت میں پیدا کیے جانے اور اللہ کے سامنے جواب دہی کی یاد دلاتی ہے۔"
+    }
+  },
+  {
+    "surah_number": 96,
+    "arabic_name": "العلق",
+    "english_name": "Al-Alaq",
+    "urdu_name": "العلق",
+    "revelation_type": "makki",
+    "revelation_place": {
+      "english": "Makki",
+      "urdu": "مکی"
+    },
+    "name_meaning": {
+      "english": "The Clot",
+      "urdu": "جما ہوا خون"
+    },
+    "theme": {
+      "english": "Reading, knowledge, human creation and the danger of arrogance. Contains the first revealed verses and commands reading in the name of Allah.",
+      "urdu": "پڑھنا، علم، انسان کی تخلیق اور تکبر کا خطرہ۔ اس میں پہلی نازل ہونے والی آیات شامل ہیں اور اللہ کے نام سے پڑھنے کا حکم دیا گیا ہے۔"
+    }
+  },
+  {
+    "surah_number": 97,
+    "arabic_name": "القدر",
+    "english_name": "Al-Qadr",
+    "urdu_name": "القدر",
+    "revelation_type": "makki",
+    "revelation_place": {
+      "english": "Makki",
+      "urdu": "مکی"
+    },
+    "name_meaning": {
+      "english": "The Power",
+      "urdu": "قدر والی رات"
+    },
+    "theme": {
+      "english": "The Night of Decree, revelation of the Quran and the blessings of worship. Describes the special night on which the Quran was sent down and the great value of that night.",
+      "urdu": "شبِ قدر، قرآن کا نزول اور عبادت کی برکتیں۔ اس خاص رات کا بیان کرتی ہے جس میں قرآن نازل ہوا اور اس رات کی عظمت بیان کرتی ہے۔"
+    }
+  },
+  {
+    "surah_number": 98,
+    "arabic_name": "البينة",
+    "english_name": "Al-Bayyinah",
+    "urdu_name": "البینہ",
+    "revelation_type": "madani",
+    "revelation_place": {
+      "english": "Madani",
+      "urdu": "مدنی"
+    },
+    "name_meaning": {
+      "english": "The Clear Proof",
+      "urdu": "روشن دلیل"
+    },
+    "theme": {
+      "english": "The clear evidence of revelation, sincere worship and the distinction between believers and rejecters. Discusses the arrival of clear evidence and the responses of the People of the Book and idol worshippers.",
+      "urdu": "وحی کی روشن دلیل، خالص عبادت اور مومنوں اور منکرین کا فرق۔ روشن دلیل کے آنے اور اہلِ کتاب اور مشرکین کے ردِعمل کا ذکر کرتی ہے۔"
+    }
+  },
+  {
+    "surah_number": 99,
+    "arabic_name": "الزلزلة",
+    "english_name": "Az-Zalzalah",
+    "urdu_name": "الزلزال",
+    "revelation_type": "madani",
+    "revelation_place": {
+      "english": "Madani",
+      "urdu": "مدنی"
+    },
+    "name_meaning": {
+      "english": "The Earthquake",
+      "urdu": "زلزلہ"
+    },
+    "theme": {
+      "english": "The final earthquake, the presentation of deeds and complete accountability. Describes the earth's final shaking and how every person's smallest deed will be shown.",
+      "urdu": "آخری زلزلہ، اعمال کا سامنے آنا اور مکمل جواب دہی۔ زمین کے آخری زلزلے اور ہر انسان کے چھوٹے سے چھوٹے عمل کے سامنے آنے کا بیان کرتی ہے۔"
+    }
+  },
+  {
+    "surah_number": 100,
+    "arabic_name": "العاديات",
+    "english_name": "Al-Adiyat",
+    "urdu_name": "العادیات",
+    "revelation_type": "makki",
+    "revelation_place": {
+      "english": "Makki",
+      "urdu": "مکی"
+    },
+    "name_meaning": {
+      "english": "The Courser",
+      "urdu": "دوڑنے والے گھوڑے"
+    },
+    "theme": {
+      "english": "Human ingratitude, love of wealth and the exposure of hidden intentions. Uses the image of charging horses to remind people of their ingratitude and accountability.",
+      "urdu": "انسان کی ناشکری، مال کی محبت اور پوشیدہ نیتوں کا ظاہر ہونا۔ دوڑتے ہوئے گھوڑوں کی مثال کے ذریعے انسان کی ناشکری اور جواب دہی یاد دلاتی ہے۔"
+    }
+  },
+  {
+    "surah_number": 101,
+    "arabic_name": "القارعة",
+    "english_name": "Al-Qariah",
+    "urdu_name": "القارعہ",
+    "revelation_type": "makki",
+    "revelation_place": {
+      "english": "Makki",
+      "urdu": "مکی"
+    },
+    "name_meaning": {
+      "english": "The Calamity",
+      "urdu": "کھڑکھڑانے والی"
+    },
+    "theme": {
+      "english": "The Day of Judgement, the weighing of deeds and the final destination. Describes the overwhelming event and explains that deeds will be weighed.",
+      "urdu": "قیامت، اعمال کا وزن اور آخری ٹھکانا۔ قیامت کے ہولناک واقعے اور اعمال کے وزن کیے جانے کا بیان کرتی ہے۔"
+    }
+  },
+  {
+    "surah_number": 102,
+    "arabic_name": "التكاثر",
+    "english_name": "At-Takathur",
+    "urdu_name": "التکاثر",
+    "revelation_type": "makki",
+    "revelation_place": {
+      "english": "Makki",
+      "urdu": "مکی"
+    },
+    "name_meaning": {
+      "english": "The Rivalry in World Increase",
+      "urdu": "کثرت کی خواہش"
+    },
+    "theme": {
+      "english": "Competition for wealth and status, heedlessness and accountability. Warns people that competition for worldly increase distracts them from their true purpose.",
+      "urdu": "مال اور مرتبے کی دوڑ، غفلت اور جواب دہی۔ خبردار کرتی ہے کہ دنیاوی زیادتی کی دوڑ انسان کو اس کے اصل مقصد سے غافل کردیتی ہے۔"
+    }
+  },
+  {
+    "surah_number": 103,
+    "arabic_name": "العصر",
+    "english_name": "Al-Asr",
+    "urdu_name": "العصر",
+    "revelation_type": "makki",
+    "revelation_place": {
+      "english": "Makki",
+      "urdu": "مکی"
+    },
+    "name_meaning": {
+      "english": "The Declining Day",
+      "urdu": "زمانہ"
+    },
+    "theme": {
+      "english": "Faith, righteous deeds, truth and patience. Explains that humanity is in loss except those who believe, do good and encourage truth and patience.",
+      "urdu": "ایمان، نیک اعمال، حق اور صبر۔ بیان کرتی ہے کہ انسان خسارے میں ہے سوائے ان لوگوں کے جو ایمان لائیں، نیک عمل کریں اور حق اور صبر کی تلقین کریں۔"
+    }
+  },
+  {
+    "surah_number": 104,
+    "arabic_name": "الهمزة",
+    "english_name": "Al-Humazah",
+    "urdu_name": "الہمزہ",
+    "revelation_type": "makki",
+    "revelation_place": {
+      "english": "Makki",
+      "urdu": "مکی"
+    },
+    "name_meaning": {
+      "english": "The Traducer",
+      "urdu": "عیب جوئی کرنے والا"
+    },
+    "theme": {
+      "english": "Slander, backbiting, arrogance and the consequences of hoarding wealth. Condemns those who mock others, spread slander and believe wealth makes them secure.",
+      "urdu": "غیبت، عیب جوئی، تکبر اور مال جمع کرنے کے نتائج۔ ان لوگوں کی مذمت کرتی ہے جو دوسروں کا مذاق اڑاتے، عیب جوئی کرتے اور مال کو دائمی تحفظ سمجھتے ہیں۔"
+    }
+  },
+  {
+    "surah_number": 105,
+    "arabic_name": "الفيل",
+    "english_name": "Al-Fil",
+    "urdu_name": "الفیل",
+    "revelation_type": "makki",
+    "revelation_place": {
+      "english": "Makki",
+      "urdu": "مکی"
+    },
+    "name_meaning": {
+      "english": "The Elephant",
+      "urdu": "ہاتھی"
+    },
+    "theme": {
+      "english": "Allah's protection of the Ka'bah and the defeat of the army of the elephant. Recalls the event in which Allah protected the Ka'bah from the army led by the people of the elephant.",
+      "urdu": "اللہ کی طرف سے خانہ کعبہ کی حفاظت اور ہاتھیوں والے لشکر کی شکست۔ اس واقعے کی یاد دلاتی ہے جس میں اللہ نے ہاتھی والوں کے لشکر سے خانہ کعبہ کی حفاظت فرمائی۔"
+    }
+  },
+  {
+    "surah_number": 106,
+    "arabic_name": "قريش",
+    "english_name": "Quraysh",
+    "urdu_name": "قریش",
+    "revelation_type": "makki",
+    "revelation_place": {
+      "english": "Makki",
+      "urdu": "مکی"
+    },
+    "name_meaning": {
+      "english": "Quraysh",
+      "urdu": "قریش"
+    },
+    "theme": {
+      "english": "Allah's blessings, security, provision and worship of the Lord of the Ka'bah. Reminds Quraysh of their security and provision and calls them to worship Allah.",
+      "urdu": "اللہ کی نعمتیں، امن، رزق اور ربِ کعبہ کی عبادت۔ قریش کو ان کے امن اور رزق کی نعمتیں یاد دلاتی اور اللہ کی عبادت کی دعوت دیتی ہے۔"
+    }
+  },
+  {
+    "surah_number": 107,
+    "arabic_name": "الماعون",
+    "english_name": "Al-Maun",
+    "urdu_name": "الماعون",
+    "revelation_type": "makki",
+    "revelation_place": {
+      "english": "Makki",
+      "urdu": "مکی"
+    },
+    "name_meaning": {
+      "english": "The Small Kindnesses",
+      "urdu": "برتنے کی چیزیں"
+    },
+    "theme": {
+      "english": "Care for orphans, feeding the poor, sincerity in prayer and helping others. Condemns those who deny accountability and neglect the needy and the spirit of prayer.",
+      "urdu": "یتیموں کی دیکھ بھال، مسکینوں کو کھانا کھلانا، نماز میں اخلاص اور دوسروں کی مدد۔ جواب دہی کا انکار کرنے اور محتاجوں کو نظر انداز کرنے اور نماز کی روح سے غافل رہنے والوں کی مذمت کرتی ہے۔"
+    }
+  },
+  {
+    "surah_number": 108,
+    "arabic_name": "الكوثر",
+    "english_name": "Al-Kawthar",
+    "urdu_name": "الکوثر",
+    "revelation_type": "makki",
+    "revelation_place": {
+      "english": "Makki",
+      "urdu": "مکی"
+    },
+    "name_meaning": {
+      "english": "The Abundance",
+      "urdu": "بہت زیادہ بھلائی"
+    },
+    "theme": {
+      "english": "Allah's abundant blessing to the Prophet, prayer and sacrifice. Comforts the Prophet by announcing abundant goodness and instructing him to pray and sacrifice.",
+      "urdu": "نبی کریم ﷺ کو اللہ کی عطا کردہ خیرِ کثیر، نماز اور قربانی۔ نبی کریم ﷺ کو خیرِ کثیر کی بشارت دیتی اور نماز اور قربانی کا حکم دیتی ہے۔"
+    }
+  },
+  {
+    "surah_number": 109,
+    "arabic_name": "الكافرون",
+    "english_name": "Al-Kafirun",
+    "urdu_name": "الکافرون",
+    "revelation_type": "makki",
+    "revelation_place": {
+      "english": "Makki",
+      "urdu": "مکی"
+    },
+    "name_meaning": {
+      "english": "The Disbelievers",
+      "urdu": "کافر لوگ"
+    },
+    "theme": {
+      "english": "Freedom from associating partners with Allah and clarity in worship. Declares the distinction between the worship of believers and the practices of disbelievers.",
+      "urdu": "شرک سے بیزاری اور عبادت میں وضاحت۔ مومنوں کی عبادت اور کافروں کے طریقے کے درمیان فرق واضح کرتی ہے۔"
+    }
+  },
+  {
+    "surah_number": 110,
+    "arabic_name": "النصر",
+    "english_name": "An-Nasr",
+    "urdu_name": "النصر",
+    "revelation_type": "madani",
+    "revelation_place": {
+      "english": "Madani",
+      "urdu": "مدنی"
+    },
+    "name_meaning": {
+      "english": "The Divine Support",
+      "urdu": "مدد"
+    },
+    "theme": {
+      "english": "Allah's help, victory, the completion of the mission and glorification of Allah. Announces Allah's help and the entry of people into Islam in large numbers, and instructs glorification and repentance.",
+      "urdu": "اللہ کی مدد، فتح، دعوت کی تکمیل اور اللہ کی تسبیح۔ اللہ کی مدد اور لوگوں کے بڑی تعداد میں اسلام میں داخل ہونے کی خبر دیتی اور تسبیح اور استغفار کا حکم دیتی ہے۔"
+    }
+  },
+  {
+    "surah_number": 111,
+    "arabic_name": "المسد",
+    "english_name": "Al-Masad",
+    "urdu_name": "اللہب",
+    "revelation_type": "makki",
+    "revelation_place": {
+      "english": "Makki",
+      "urdu": "مکی"
+    },
+    "name_meaning": {
+      "english": "The Palm Fiber",
+      "urdu": "بٹی ہوئی رسی"
+    },
+    "theme": {
+      "english": "The rejection of the Prophet's message and the fate of Abu Lahab and his wife. Condemns Abu Lahab and describes the consequences of his hostility.",
+      "urdu": "نبی کریم ﷺ کی دعوت کا انکار اور ابو لہب اور اس کی بیوی کا انجام۔ ابو لہب کی مذمت کرتی اور نبی کریم ﷺ سے دشمنی کے نتائج بیان کرتی ہے۔"
+    }
+  },
+  {
+    "surah_number": 112,
+    "arabic_name": "الإخلاص",
+    "english_name": "Al-Ikhlas",
+    "urdu_name": "الاخلاص",
+    "revelation_type": "makki",
+    "revelation_place": {
+      "english": "Makki",
+      "urdu": "مکی"
+    },
+    "name_meaning": {
+      "english": "The Sincerity",
+      "urdu": "خالص توحید"
+    },
+    "theme": {
+      "english": "The absolute oneness, uniqueness and self-sufficiency of Allah. Defines the pure belief in Allah's oneness and rejects every form of association with Him.",
+      "urdu": "اللہ کی کامل وحدانیت، یکتائی اور بے نیازی۔ اللہ کی خالص وحدانیت بیان کرتی اور اس کے ساتھ ہر قسم کے شرک کی نفی کرتی ہے۔"
+    }
+  },
+  {
+    "surah_number": 113,
+    "arabic_name": "الفلق",
+    "english_name": "Al-Falaq",
+    "urdu_name": "الفلق",
+    "revelation_type": "makki",
+    "revelation_place": {
+      "english": "Makki",
+      "urdu": "مکی"
+    },
+    "name_meaning": {
+      "english": "The Daybreak",
+      "urdu": "صبح"
+    },
+    "theme": {
+      "english": "Seeking Allah's protection from evil, darkness, envy and harmful influences. Teaches believers to seek refuge in Allah from different forms of external harm.",
+      "urdu": "شر، اندھیرے، حسد اور نقصان دہ اثرات سے اللہ کی پناہ مانگنا۔ مومنوں کو مختلف بیرونی نقصانات اور شر سے اللہ کی پناہ مانگنا سکھاتی ہے۔"
+    }
+  },
+  {
+    "surah_number": 114,
+    "arabic_name": "الناس",
+    "english_name": "An-Nas",
+    "urdu_name": "الناس",
+    "revelation_type": "makki",
+    "revelation_place": {
+      "english": "Makki",
+      "urdu": "مکی"
+    },
+    "name_meaning": {
+      "english": "Mankind",
+      "urdu": "انسان"
+    },
+    "theme": {
+      "english": "Seeking Allah's protection from whispering, temptation and evil influences. Teaches people to seek protection from the whispers of Satan and harmful influences.",
+      "urdu": "وسوسوں، بہکاوے اور برے اثرات سے اللہ کی پناہ مانگنا۔ لوگوں کو شیطان کے وسوسوں اور نقصان دہ اثرات سے اللہ کی پناہ مانگنا سکھاتی ہے۔"
+    }
+  }
+]

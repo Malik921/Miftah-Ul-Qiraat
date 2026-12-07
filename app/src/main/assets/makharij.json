@@ -1,0 +1,575 @@
+{
+  "units": [
+    {
+      "id": 1,
+      "arabic_name": "الجوف",
+      "title": {
+        "english": "Al-Jawf",
+        "urdu": "الجوف"
+      },
+      "subtitle": {
+        "english": "The open space of the mouth and throat",
+        "urdu": "منہ اور حلق کا خالی حصہ"
+      },
+      "lessons": [
+        {
+          "title": {
+            "english": "What is Al-Jawf?",
+            "urdu": "الجوف کیا ہے؟"
+          },
+          "letters": "ا و ي",
+          "body": {
+            "english": "Al-Jawf is the empty space inside the mouth and throat. Three letters come out from here without touching any part of the tongue, lips, or throat. Your voice simply flows out and stretches.",
+            "urdu": "الجوف منہ اور حلق کے اندر خالی جگہ کو کہتے ہیں۔ تین حروف یہاں سے ادا ہوتے ہیں اور ان کی ادائیگی میں زبان، ہونٹ یا حلق کا کوئی خاص حصہ نہیں لگتا۔ آواز بس سیدھی نکلتی اور کھنچتی ہے۔"
+          },
+          "tip": {
+            "english": "Say a slow “aaa” and feel the air flowing freely.",
+            "urdu": "آہستہ سے ‘آآآ’ کہیں اور محسوس کریں کہ ہوا آزادی سے نکل رہی ہے۔"
+          },
+          "examples": []
+        },
+        {
+          "title": {
+            "english": "The three letters of Al-Jawf",
+            "urdu": "الجوف کے تین حروف"
+          },
+          "letters": "ا و ي",
+          "body": {
+            "english": "These are the long (madd) letters: Alif after a fatha, Waw with sukoon after a damma, and Yaa with sukoon after a kasra. Each one is stretched with the voice.",
+            "urdu": "یہ مد کے حروف ہیں: فتحہ کے بعد الف، ضمہ کے بعد ساکن واؤ اور کسرہ کے بعد ساکن یاء۔ ہر ایک کو آواز کے ساتھ کھینچ کر پڑھا جاتا ہے۔"
+          },
+          "tip": {
+            "english": "Match the vowel: fatha gives Alif, damma gives Waw, kasra gives Yaa.",
+            "urdu": "حرکت کے مطابق پہچانیں: فتحہ کے ساتھ الف، ضمہ کے ساتھ واؤ، کسرہ کے ساتھ یاء۔"
+          },
+          "examples": [
+            {
+              "arabic": "قَالَ",
+              "transliteration": "qaala"
+            },
+            {
+              "arabic": "يَقُولُ",
+              "transliteration": "yaqoolu"
+            },
+            {
+              "arabic": "قِيلَ",
+              "transliteration": "qeela"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "arabic_name": "الحلق",
+      "title": {
+        "english": "Al-Halq",
+        "urdu": "الحلق"
+      },
+      "subtitle": {
+        "english": "The throat",
+        "urdu": "حلق"
+      },
+      "lessons": [
+        {
+          "title": {
+            "english": "What is Al-Halq?",
+            "urdu": "الحلق کیا ہے؟"
+          },
+          "letters": "ء ه ع ح غ خ",
+          "body": {
+            "english": "Al-Halq means the throat. Six letters come from here, from three different places: the deepest part, the middle, and the part closest to the mouth.",
+            "urdu": "الحلق کا مطلب گلا ہے۔ چھ حروف یہاں سے ادا ہوتے ہیں، جو تین مختلف جگہوں سے نکلتے ہیں: حلق کا سب سے گہرا حصہ، درمیانی حصہ اور منہ سے قریب والا حصہ۔"
+          },
+          "tip": {
+            "english": "Put your hand gently on your throat and feel the sound.",
+            "urdu": "اپنا ہاتھ ہلکے سے گلے پر رکھیں اور آواز کو محسوس کریں۔"
+          },
+          "examples": []
+        },
+        {
+          "title": {
+            "english": "Deepest part of the throat",
+            "urdu": "حلق کا سب سے گہرا حصہ"
+          },
+          "letters": "ء ه",
+          "body": {
+            "english": "Hamza and Haa come from the deepest part of the throat, the part farthest from the mouth.",
+            "urdu": "ہمزہ اور ہا حلق کے سب سے گہرے حصے سے نکلتے ہیں، جو منہ سے سب سے دور ہوتا ہے۔"
+          },
+          "tip": {
+            "english": "Hamza is a firm stop of the voice. Haa is a soft breath.",
+            "urdu": "ہمزہ میں آواز مضبوطی سے رکتی ہے اور ہا میں ہلکی سانس نکلتی ہے۔"
+          },
+          "examples": [
+            {
+              "arabic": "أَحَدٌ",
+              "transliteration": "ahadun"
+            },
+            {
+              "arabic": "هُوَ",
+              "transliteration": "huwa"
+            }
+          ]
+        },
+        {
+          "title": {
+            "english": "Middle of the throat",
+            "urdu": "حلق کا درمیانی حصہ"
+          },
+          "letters": "ع ح",
+          "body": {
+            "english": "Ayn and Haa (ح) come from the middle of the throat.",
+            "urdu": "عین اور حا (ح) حلق کے درمیانی حصے سے نکلتے ہیں۔"
+          },
+          "tip": {
+            "english": "Ayn uses your voice. Haa (ح) is only air, like gently fogging a mirror.",
+            "urdu": "عین میں آواز کے ساتھ ادائیگی ہوتی ہے جبکہ حا میں صرف ہوا نکلتی ہے، جیسے شیشے پر ہلکی سی بھاپ ڈالنا۔"
+          },
+          "examples": [
+            {
+              "arabic": "عَبَسَ",
+              "transliteration": "abasa"
+            },
+            {
+              "arabic": "الْحَمْدُ",
+              "transliteration": "al-hamdu"
+            }
+          ]
+        },
+        {
+          "title": {
+            "english": "The part of the throat closest to the mouth",
+            "urdu": "حلق کا منہ کے قریب والا حصہ"
+          },
+          "letters": "غ خ",
+          "body": {
+            "english": "Ghayn and Khaa come from the part of the throat that is closest to the mouth.",
+            "urdu": "غین اور خا حلق کے اس حصے سے نکلتے ہیں جو منہ کے سب سے قریب ہے۔"
+          },
+          "tip": {
+            "english": "Both have a light rubbing sound at the back of the mouth. Ghayn has voice, Khaa is only air.",
+            "urdu": "دونوں میں گلے کے اوپری حصے میں ہلکی سی رگڑ محسوس ہوتی ہے۔ غین آواز کے ساتھ اور خا صرف ہوا سے ادا ہوتا ہے۔"
+          },
+          "examples": [
+            {
+              "arabic": "غَفُورٌ",
+              "transliteration": "ghafoorun"
+            },
+            {
+              "arabic": "خَلَقَ",
+              "transliteration": "khalaqa"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "arabic_name": "اللسان",
+      "title": {
+        "english": "Al-Lisan",
+        "urdu": "اللسان"
+      },
+      "subtitle": {
+        "english": "The tongue",
+        "urdu": "زبان"
+      },
+      "lessons": [
+        {
+          "title": {
+            "english": "What is Al-Lisan?",
+            "urdu": "اللسان کیا ہے؟"
+          },
+          "letters": "ق ك ج ش ي ض ل ن ر ط د ت ص س ز ظ ذ ث",
+          "body": {
+            "english": "Al-Lisan means the tongue. It is the biggest group: 18 letters from 10 different places on the tongue. We will learn one place at a time, from the back of the tongue to the tip.",
+            "urdu": "اللسان کا مطلب زبان ہے۔ یہ سب سے بڑا گروہ ہے: 18 حروف زبان کی 10 مختلف جگہوں سے نکلتے ہیں۔ ہم ایک ایک جگہ سیکھیں گے، زبان کے پچھلے حصے سے لے کر نوک تک۔"
+          },
+          "tip": {
+            "english": "Take your time. This is the longest unit.",
+            "urdu": "جلدی نہ کریں، یہ سب سے لمبا حصہ ہے۔"
+          },
+          "examples": []
+        },
+        {
+          "title": {
+            "english": "1. The very back of the tongue",
+            "urdu": "۱۔ زبان کا سب سے پچھلا حصہ"
+          },
+          "letters": "ق",
+          "body": {
+            "english": "Qaf comes from the very back of the tongue, touching the soft roof of the mouth above it. The sound is deep and heavy.",
+            "urdu": "قاف زبان کے بالکل پچھلے حصے سے ادا ہوتا ہے، جب وہ اوپر کے نرم تالو سے لگتا ہے۔ اس کی آواز گہری اور بھاری ہوتی ہے۔"
+          },
+          "tip": {
+            "english": "Qaf is a heavy letter: lift the back of your tongue and fill your mouth with the sound.",
+            "urdu": "قاف ایک بھاری حرف ہے: زبان کا پچھلا حصہ اوپر اٹھائیں اور آواز کو منہ میں بھر کر پڑھیں۔"
+          },
+          "examples": [
+            {
+              "arabic": "قُلْ",
+              "transliteration": "qul"
+            }
+          ]
+        },
+        {
+          "title": {
+            "english": "2. Just ahead of Qaf",
+            "urdu": "۲۔ قاف سے تھوڑا آگے"
+          },
+          "letters": "ك",
+          "body": {
+            "english": "Kaf also comes from the back of the tongue, but a little closer to the front than Qaf, touching the roof of the mouth.",
+            "urdu": "کاف بھی زبان کے پچھلے حصے سے نکلتا ہے مگر قاف سے تھوڑا آگے کی طرف، اور منہ کی چھت کو چھوتا ہے۔"
+          },
+          "tip": {
+            "english": "Kaf is light and thin. Qaf is deep and heavy.",
+            "urdu": "کاف ہلکا اور باریک ہے جبکہ قاف گہرا اور بھاری۔"
+          },
+          "examples": [
+            {
+              "arabic": "الْكَوْثَرَ",
+              "transliteration": "al-kawthara"
+            }
+          ]
+        },
+        {
+          "title": {
+            "english": "3. The middle of the tongue",
+            "urdu": "۳۔ زبان کا درمیانی حصہ"
+          },
+          "letters": "ج ش ي",
+          "body": {
+            "english": "Jeem, Sheen, and Yaa (when it is a real letter, not a madd) come from the middle of the tongue touching the roof of the mouth above it.",
+            "urdu": "جیم، شین اور یاء (جب وہ مد کی نہ ہو) زبان کے درمیانی حصے سے نکلتے ہیں، جو اوپر منہ کی چھت سے لگتا ہے۔"
+          },
+          "tip": {
+            "english": "A Yaa that stretches the voice (madd) belongs to Al-Jawf, not here.",
+            "urdu": "یاد رکھیں: آواز کو کھینچنے والی یاء (مد) الجوف سے ہے، یہاں سے نہیں۔"
+          },
+          "examples": [
+            {
+              "arabic": "جَاءَ",
+              "transliteration": "jaa-a"
+            },
+            {
+              "arabic": "الشَّمْسِ",
+              "transliteration": "ash-shamsi"
+            },
+            {
+              "arabic": "يَوْمِ",
+              "transliteration": "yawmi"
+            }
+          ]
+        },
+        {
+          "title": {
+            "english": "4. The side of the tongue",
+            "urdu": "۴۔ زبان کا کنارہ"
+          },
+          "letters": "ض",
+          "body": {
+            "english": "Daad comes from the side of the tongue, where it touches the upper back teeth (molars). It can come from the left side, the right side, or both.",
+            "urdu": "ضاد زبان کے کنارے سے نکلتا ہے، جہاں وہ اوپر کی پچھلی داڑھوں کو چھوتا ہے۔ یہ بائیں، دائیں یا دونوں طرف سے ادا ہو سکتا ہے۔"
+          },
+          "tip": {
+            "english": "Daad is a special Arabic letter. Practise it slowly.",
+            "urdu": "ضاد عربی کا خاص حرف ہے، اسے آہستہ آہستہ مشق کریں۔"
+          },
+          "examples": [
+            {
+              "arabic": "الضَّالِّينَ",
+              "transliteration": "ad-daalleena"
+            }
+          ]
+        },
+        {
+          "title": {
+            "english": "5. The edge of the tongue",
+            "urdu": "۵۔ زبان کا کنارہ، نوک کی طرف"
+          },
+          "letters": "ل",
+          "body": {
+            "english": "Laam comes from the edge of the tongue, near the tip, touching the gums above the upper front teeth. This place comes after the place of Daad.",
+            "urdu": "لام زبان کے کنارے سے، نوک کے قریب، اوپر کے سامنے کے دانتوں کے مسوڑھوں کو چھوتے ہوئے ادا ہوتا ہے۔ یہ ضاد کی جگہ کے بعد آتا ہے۔"
+          },
+          "tip": {
+            "english": "Laam is smooth. The sound flows along the sides of the tongue.",
+            "urdu": "لام نرم ہے؛ آواز زبان کے کناروں سے بہتی ہے۔"
+          },
+          "examples": [
+            {
+              "arabic": "لَمْ",
+              "transliteration": "lam"
+            }
+          ]
+        },
+        {
+          "title": {
+            "english": "6. The tip of the tongue",
+            "urdu": "۶۔ زبان کی نوک"
+          },
+          "letters": "ن",
+          "body": {
+            "english": "Noon comes from the tip of the tongue touching the gums of the upper front teeth, a little lower than Laam.",
+            "urdu": "نون زبان کی نوک سے ادا ہوتا ہے، جب وہ اوپر کے سامنے کے دانتوں کے مسوڑھوں کو چھوتی ہے، لام سے تھوڑا نیچے۔"
+          },
+          "tip": {
+            "english": "Noon also has a nasal hum. We will meet it again in Al-Khayshum.",
+            "urdu": "نون میں ناک کی گونج بھی ہوتی ہے، جسے ہم الخیشوم میں دوبارہ دیکھیں گے۔"
+          },
+          "examples": [
+            {
+              "arabic": "نُورٌ",
+              "transliteration": "noorun"
+            }
+          ]
+        },
+        {
+          "title": {
+            "english": "7. The tip of the tongue, a little further back",
+            "urdu": "۷۔ زبان کی نوک، تھوڑا پیچھے"
+          },
+          "letters": "ر",
+          "body": {
+            "english": "Raa comes from the tip of the tongue, a little behind the place of Noon, touching the gums above it. The tongue taps lightly.",
+            "urdu": "را زبان کی نوک سے، نون کی جگہ سے تھوڑا پیچھے، اوپر کے مسوڑھوں کو چھوتے ہوئے ادا ہوتا ہے۔ زبان ہلکی سی ٹکراتی ہے۔"
+          },
+          "tip": {
+            "english": "Raa is one gentle tap, not a long rolling sound.",
+            "urdu": "را میں ہلکی سی ضرب ہوتی ہے، لمبی لرزش نہیں۔"
+          },
+          "examples": [
+            {
+              "arabic": "رَبِّ",
+              "transliteration": "rabbi"
+            }
+          ]
+        },
+        {
+          "title": {
+            "english": "8. The tip of the tongue and the base of the upper front teeth",
+            "urdu": "۸۔ زبان کی نوک اور اوپر کے سامنے کے دانتوں کی جڑیں"
+          },
+          "letters": "ط د ت",
+          "body": {
+            "english": "Taa (ط), Daal (د), and Taa (ت) come from the tip of the tongue touching the base of the two upper front teeth.",
+            "urdu": "طا (ط)، دال (د) اور تا (ت) زبان کی نوک سے ادا ہوتے ہیں، جو اوپر کے دو سامنے کے دانتوں کی جڑوں سے لگتی ہے۔"
+          },
+          "tip": {
+            "english": "Taa (ط) is heavy and full. Daal and Taa (ت) are light.",
+            "urdu": "طا بھاری اور بھرپور ہے جبکہ دال اور تا ہلکے ہیں۔"
+          },
+          "examples": [
+            {
+              "arabic": "الطَّارِقُ",
+              "transliteration": "at-taariqu"
+            },
+            {
+              "arabic": "الدِّينِ",
+              "transliteration": "ad-deeni"
+            },
+            {
+              "arabic": "تَبَّتْ",
+              "transliteration": "tabbat"
+            }
+          ]
+        },
+        {
+          "title": {
+            "english": "9. The tip of the tongue near the lower front teeth",
+            "urdu": "۹۔ زبان کی نوک، نیچے کے سامنے کے دانتوں کے قریب"
+          },
+          "letters": "ص س ز",
+          "body": {
+            "english": "Saad, Seen, and Zay come from the tip of the tongue, close to the edges of the lower front teeth. A narrow gap is left, which makes a whistling sound.",
+            "urdu": "صاد، سین اور زا زبان کی نوک سے، نیچے کے سامنے کے دانتوں کے کناروں کے قریب، ادا ہوتے ہیں۔ یہاں ایک باریک سا راستہ بنتا ہے جس سے سیٹی جیسی آواز نکلتی ہے۔"
+          },
+          "tip": {
+            "english": "Saad is heavy. Seen and Zay are light. Zay has voice, Seen is only air.",
+            "urdu": "صاد بھاری ہے؛ سین اور زا ہلکے ہیں۔ زا میں آواز ہے جبکہ سین میں صرف ہوا۔"
+          },
+          "examples": [
+            {
+              "arabic": "الصَّمَدُ",
+              "transliteration": "as-samadu"
+            },
+            {
+              "arabic": "سَلَامٌ",
+              "transliteration": "salaamun"
+            },
+            {
+              "arabic": "زُلْزِلَتِ",
+              "transliteration": "zulzilat"
+            }
+          ]
+        },
+        {
+          "title": {
+            "english": "10. The tip of the tongue and the edges of the upper front teeth",
+            "urdu": "۱۰۔ زبان کی نوک اور اوپر کے سامنے کے دانتوں کے کنارے"
+          },
+          "letters": "ظ ذ ث",
+          "body": {
+            "english": "Zaa (ظ), Dhaal, and Thaa come from the tip of the tongue touching the edges of the upper front teeth.",
+            "urdu": "ظا (ظ)، ذال اور ثا زبان کی نوک سے ادا ہوتے ہیں، جو اوپر کے سامنے کے دانتوں کے کناروں سے لگتی ہے۔"
+          },
+          "tip": {
+            "english": "Zaa (ظ) is heavy. Dhaal and Thaa are light. Zaa and Dhaal have voice, Thaa is only air.",
+            "urdu": "ظا بھاری ہے؛ ذال اور ثا ہلکے ہیں۔ ظا اور ذال میں آواز ہے جبکہ ثا میں صرف ہوا۔"
+          },
+          "examples": [
+            {
+              "arabic": "ظَلَمُوا",
+              "transliteration": "zalamoo"
+            },
+            {
+              "arabic": "ذَلِكَ",
+              "transliteration": "dhaalika"
+            },
+            {
+              "arabic": "ثُمَّ",
+              "transliteration": "thumma"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "arabic_name": "الشفتان",
+      "title": {
+        "english": "Ash-Shafatan",
+        "urdu": "الشفتان"
+      },
+      "subtitle": {
+        "english": "The two lips",
+        "urdu": "دونوں ہونٹ"
+      },
+      "lessons": [
+        {
+          "title": {
+            "english": "What is Ash-Shafatan?",
+            "urdu": "الشفتان کیا ہے؟"
+          },
+          "letters": "ف ب م و",
+          "body": {
+            "english": "Ash-Shafatan means the two lips. Four letters come from here, from two places.",
+            "urdu": "الشفتان کا مطلب دونوں ہونٹ ہیں۔ یہاں سے چار حروف دو جگہوں سے نکلتے ہیں۔"
+          },
+          "tip": {
+            "english": "Look in a mirror and watch your lips move.",
+            "urdu": "آئینے میں دیکھیں اور ہونٹوں کی حرکت پر غور کریں۔"
+          },
+          "examples": []
+        },
+        {
+          "title": {
+            "english": "The inside of the lower lip",
+            "urdu": "نچلے ہونٹ کا اندرونی حصہ"
+          },
+          "letters": "ف",
+          "body": {
+            "english": "Faa comes from the inner part of the lower lip touching the tips of the upper front teeth.",
+            "urdu": "فا نچلے ہونٹ کے اندرونی حصے سے ادا ہوتا ہے، جو اوپر کے سامنے کے دانتوں کی نوکوں سے لگتا ہے۔"
+          },
+          "tip": {
+            "english": "Do not bite your lip. Just touch it gently.",
+            "urdu": "ہونٹ کو دانتوں سے دبائیں نہیں، بس ہلکا سا لگائیں۔"
+          },
+          "examples": [
+            {
+              "arabic": "الْفِيلِ",
+              "transliteration": "al-feeli"
+            }
+          ]
+        },
+        {
+          "title": {
+            "english": "Both lips",
+            "urdu": "دونوں ہونٹ"
+          },
+          "letters": "ب م و",
+          "body": {
+            "english": "Baa and Meem come from closing both lips together. Waw also comes from both lips, but they are rounded with a small opening and do not close.",
+            "urdu": "باء اور میم دونوں ہونٹ ملنے سے ادا ہوتے ہیں۔ واؤ بھی دونوں ہونٹوں سے نکلتا ہے مگر ہونٹ گول ہوتے ہیں، ان میں چھوٹا سا راستہ کھلا رہتا ہے اور وہ ملتے نہیں۔"
+          },
+          "tip": {
+            "english": "Baa and Meem: lips close. Waw: lips round and stay open.",
+            "urdu": "باء اور میم: ہونٹ بند۔ واؤ: ہونٹ گول اور کھلے۔"
+          },
+          "examples": [
+            {
+              "arabic": "بِسْمِ",
+              "transliteration": "bismi"
+            },
+            {
+              "arabic": "مَالِكِ",
+              "transliteration": "maaliki"
+            },
+            {
+              "arabic": "وَالْعَصْرِ",
+              "transliteration": "wal-asri"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "arabic_name": "الخيشوم",
+      "title": {
+        "english": "Al-Khayshum",
+        "urdu": "الخیشوم"
+      },
+      "subtitle": {
+        "english": "The nasal passage",
+        "urdu": "ناک کا اندرونی راستہ"
+      },
+      "lessons": [
+        {
+          "title": {
+            "english": "What is Al-Khayshum?",
+            "urdu": "الخیشوم کیا ہے؟"
+          },
+          "letters": "ن م",
+          "body": {
+            "english": "Al-Khayshum is the empty nasal passage inside the nose. It does not make a letter by itself. It makes the humming sound called ghunnah.",
+            "urdu": "الخیشوم ناک کے اندر کا خالی راستہ ہے۔ اس سے کوئی الگ حرف نہیں نکلتا، بلکہ غنہ کی گونج پیدا ہوتی ہے۔"
+          },
+          "tip": {
+            "english": "Hum “mmm” and gently pinch your nose. The sound stops, because it comes from the nose.",
+            "urdu": "‘مم’ کی گونج نکالتے ہوئے ہلکا سا ناک بند کریں، آواز رک جائے گی کیونکہ وہ ناک سے آتی ہے۔"
+          },
+          "examples": []
+        },
+        {
+          "title": {
+            "english": "Ghunnah",
+            "urdu": "غنہ"
+          },
+          "letters": "نّ مّ",
+          "body": {
+            "english": "Ghunnah is the nasal sound that stays with Noon and Meem when they have a shaddah. Hold it for about two counts.",
+            "urdu": "غنہ وہ ناک کی گونج ہے جو شدّت والے نون اور میم میں ہوتی ہے۔ اسے تقریباً دو حرکات کے برابر روکیں۔"
+          },
+          "tip": {
+            "english": "Two counts is about the time it takes to close and open one finger.",
+            "urdu": "دو حرکات اتنا وقت ہے جتنا ایک انگلی بند کرنے اور کھولنے میں لگتا ہے۔"
+          },
+          "examples": [
+            {
+              "arabic": "إِنَّ",
+              "transliteration": "inna"
+            },
+            {
+              "arabic": "ثُمَّ",
+              "transliteration": "thumma"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

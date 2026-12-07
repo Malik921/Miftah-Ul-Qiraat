@@ -1,0 +1,108 @@
+<resources>
+    <string name="welcome_subtitle">تجوید اور قرآن پڑھنا سیکھیں، ایک ایک قدم کر کے۔</string>
+    <string name="welcome_start">سیکھنا شروع کریں</string>
+    <string name="welcome_card">میرے پاس لرنر کارڈ ہے</string>
+    <string name="coming_soon">یہ اگلے مرحلے میں آئے گا</string>
+
+    <string name="intro_greeting">السلام علیکم!</string>
+    <string name="intro_message">مفتاح القراءات میں خوش آمدید۔ آئیے قرآن سیکھنے کا سفر شروع کریں۔</string>
+    <string name="intro_question">ہم آپ کو کس نام سے پکاریں؟</string>
+    <string name="intro_hint">آپ کا نام</string>
+    <string name="intro_continue">آگے بڑھیں</string>
+    <string name="error_name_empty">آگے بڑھنے کے لیے اپنا نام لکھیں۔</string>
+    <string name="error_name_short">نام میں کم از کم 2 حروف ہونے چاہییں۔</string>
+    <string name="error_name_invalid">براہِ کرم صرف حروف استعمال کریں، اعداد یا علامات نہیں۔</string>
+
+    <string name="dashboard_greeting">السلام علیکم، %1$s!</string>
+    <string name="dashboard_subtitle">آج آپ کیا سیکھنا چاہیں گے؟</string>
+    <string name="dashboard_progress_title">آپ کی پیش رفت</string>
+    <string name="dashboard_progress_hint">ہمت رکھیں، ہر سبق اہم ہے!</string>
+    <string name="dashboard_section_title">آپ کی تعلیم</string>
+
+    <string name="module_makharij_title">مخارج</string>
+    <string name="module_makharij_desc">جانیں کہ ہر عربی حرف کہاں سے ادا ہوتا ہے</string>
+    <string name="module_tajweed_title">تجوید</string>
+    <string name="module_tajweed_desc">خوبصورت تلاوت کے اصول سیکھیں</string>
+    <string name="module_surah_memorization_title">سورتوں کا حفظ</string>
+    <string name="module_surah_memorization_desc">چھوٹی سورتیں قدم بہ قدم یاد کریں</string>
+    <string name="module_surah_info_title">سورت کی معلومات</string>
+    <string name="module_surah_info_desc">ہر سورت کا پس منظر، موضوع اور پیغام جانیں</string>
+    <string name="module_progress_percent">%1$d%% مکمل</string>
+
+    <string name="back_description">واپس</string>
+    <string name="surah_search_hint">نام یا نمبر سے تلاش کریں</string>
+    <string name="filter_all">تمام</string>
+    <string name="filter_makki">مکی</string>
+    <string name="filter_madani">مدنی</string>
+    <string name="filter_disputed">اختلافِ رائے</string>
+    <string name="surah_empty">کوئی سورت نہیں ملی</string>
+    <string name="surah_number_label">سورت نمبر %1$d</string>
+    <string name="section_meaning">نام کا مطلب</string>
+    <string name="section_theme">بنیادی موضوع</string>
+    <string name="section_significance">اہمیت</string>
+
+    <string name="makharij_units_subtitle">ایک ایک مخرج سیکھیں۔ اگلا حصہ کھولنے کے لیے ہر کوئز پاس کریں۔</string>
+    <string name="unit_lessons_count">%1$d اسباق</string>
+    <string name="unit_status_locked">مقفل</string>
+    <string name="unit_status_ready">شروع کرنے کے لیے تیار</string>
+    <string name="unit_status_lessons_done">اسباق مکمل، اب کوئز</string>
+    <string name="unit_status_passed">کامیاب • %1$d%%</string>
+    <string name="unit_locked_message">اسے کھولنے کے لیے پچھلے حصے کا کوئز پاس کریں۔</string>
+    <string name="unit_choice_review">اسباق دیکھیں</string>
+    <string name="unit_choice_quiz">کوئز دیں</string>
+    <string name="lesson_previous">پچھلا</string>
+    <string name="lesson_next">اگلا</string>
+    <string name="lesson_finish">مکمل کریں</string>
+    <string name="lesson_tip_label">نکتہ</string>
+    <string name="lesson_examples_label">مثالیں</string>
+    <string name="lesson_done_title">اسباق مکمل!</string>
+    <string name="lesson_done_message">شاباش! کیا آپ کوئز کے لیے تیار ہیں؟</string>
+    <string name="lesson_done_start">کوئز شروع کریں</string>
+    <string name="lesson_done_later">بعد میں</string>
+
+    <string name="quiz_title">کوئز</string>
+    <string name="quiz_correct">درست!</string>
+    <string name="quiz_wrong">درست نہیں</string>
+    <string name="quiz_see_results">نتیجہ دیکھیں</string>
+    <string name="quiz_leave_title">کوئز چھوڑنا چاہتے ہیں؟</string>
+    <string name="quiz_leave_message">اب تک کے آپ کے جوابات ضائع ہو جائیں گے۔</string>
+    <string name="quiz_leave_stay">رک جائیں</string>
+    <string name="quiz_leave_confirm">چھوڑ دیں</string>
+
+    <string name="result_pass_title">شاباش!</string>
+    <string name="result_fail_title">کوشش جاری رکھیں!</string>
+    <string name="result_pass_message">آپ نے %1$d%% نمبر حاصل کیے اور اگلا حصہ کھل گیا۔</string>
+    <string name="result_pass_last_message">آپ نے %1$d%% نمبر حاصل کیے۔ آپ نے مخارج کے تمام حصے مکمل کر لیے ہیں!</string>
+    <string name="result_fail_message">آپ نے %1$d%% نمبر حاصل کیے۔ آگے بڑھنے کے لیے کم از کم %2$d%% ضروری ہیں۔ اسباق دوبارہ دیکھیں اور پھر کوشش کریں۔</string>
+    <string name="result_mistakes_title">اپنی غلطیاں دیکھیں</string>
+    <string name="result_correct_answer">درست جواب</string>
+    <string name="result_back_to_units">واپس حصوں پر</string>
+    <string name="result_try_again">دوبارہ کوشش کریں</string>
+    <string name="result_review_lessons">اسباق دوبارہ دیکھیں</string>
+
+    <string name="mem_subtitle">ہر سورت پڑھیں، اس کا ترجمہ سیکھیں، پھر اگلی سورت کھولنے کے لیے حفظ کا کوئز پاس کریں۔</string>
+    <string name="mem_ayahs_count">سورت %1$d • %2$d آیات</string>
+    <string name="mem_status_read">پڑھ لی • اب کوئز</string>
+    <string name="mem_locked_message">اسے کھولنے کے لیے پچھلی سورت کا کوئز پاس کریں۔</string>
+    <string name="reader_script_label">قرآن کا رسم الخط</string>
+    <string name="reader_script_uthmani">عربی</string>
+    <string name="reader_script_indopak">انڈو پاک</string>
+    <string name="reader_font_uthmani">فونٹ: Amiri Quran</string>
+    <string name="reader_font_indopak">فونٹ: DigitalKhatt IndoPak</string>
+    <string name="reader_mode_page">قرآنی صفحہ</string>
+    <string name="reader_mode_meaning">ترجمہ</string>
+    <string name="reader_text_smaller">چھوٹا متن</string>
+    <string name="reader_text_larger">بڑا متن</string>
+    <string name="reader_bismillah_label">بسم اللہ</string>
+    <string name="reader_ayah_label">آیت %1$d</string>
+    <string name="reader_credit_english">انگریزی ترجمہ: Saheeh International</string>
+    <string name="reader_credit_urdu">اردو ترجمہ: فتح محمد جالندھری</string>
+    <string name="reader_info_description">مآخذ</string>
+    <string name="reader_sources_title">مآخذ</string>
+    <string name="reader_sources_text">قرآنی متن: King Fahd Glorious Quran Printing Complex (حفص)۔\n\nانڈو پاک رسم الخط: DigitalKhatt IndoPak (Tarteel QUL)۔\n\nانگریزی ترجمہ: Saheeh International۔\nاردو ترجمہ: فتح محمد جالندھری۔\nتراجم Tanzil سے لیے گئے ہیں۔\n\nفونٹس: Amiri Quran اور DigitalKhatt IndoPak (SIL Open Font License)۔</string>
+    <string name="reader_sources_close">بند کریں</string>
+    <string name="reader_ready_button">میں کوئز کے لیے تیار ہوں</string>
+    <string name="reader_ready_title">شاباش!</string>
+    <string name="reader_ready_message">اس سورت کا حفظ کا کوئز اگلے مرحلے میں آئے گا۔</string>
+    <string name="reader_ok">ٹھیک ہے</string>
+</resources>

@@ -1,0 +1,1384 @@
+{
+  "units": [
+    {
+      "unit_id": 1,
+      "quiz_size": 5,
+      "questions": [
+        {
+          "id": "j1",
+          "question": {
+            "english": "What does Al-Jawf mean?",
+            "urdu": "الجوف کا کیا مطلب ہے؟"
+          },
+          "options": [
+            {
+              "english": "The empty space of the mouth and throat",
+              "urdu": "منہ اور حلق کا خالی حصہ"
+            },
+            {
+              "english": "The tip of the tongue",
+              "urdu": "زبان کی نوک"
+            },
+            {
+              "english": "The two lips",
+              "urdu": "دونوں ہونٹ"
+            },
+            {
+              "english": "The nasal passage",
+              "urdu": "ناک کا اندرونی راستہ"
+            }
+          ],
+          "correct": 0,
+          "explanation": {
+            "english": "Al-Jawf is the empty space inside the mouth and throat.",
+            "urdu": "الجوف منہ اور حلق کے اندر کی خالی جگہ ہے۔"
+          }
+        },
+        {
+          "id": "j2",
+          "question": {
+            "english": "How many letters come from Al-Jawf?",
+            "urdu": "الجوف سے کتنے حروف نکلتے ہیں؟"
+          },
+          "options": [
+            {
+              "english": "2",
+              "urdu": "2"
+            },
+            {
+              "english": "3",
+              "urdu": "3"
+            },
+            {
+              "english": "4",
+              "urdu": "4"
+            },
+            {
+              "english": "6",
+              "urdu": "6"
+            }
+          ],
+          "correct": 1,
+          "explanation": {
+            "english": "Three letters: Alif, Waw, and Yaa (the madd letters).",
+            "urdu": "تین حروف: الف، واؤ اور یاء (مد کے حروف)۔"
+          }
+        },
+        {
+          "id": "j3",
+          "question": {
+            "english": "Which letters come from Al-Jawf?",
+            "urdu": "الجوف سے کون سے حروف نکلتے ہیں؟"
+          },
+          "options": [
+            "ا و ي",
+            "ب م و",
+            "ء ه ع",
+            "ق ك ج"
+          ],
+          "correct": 0,
+          "explanation": {
+            "english": "Alif, Waw, and Yaa are the madd letters of Al-Jawf.",
+            "urdu": "الف، واؤ اور یاء الجوف کے مد کے حروف ہیں۔"
+          }
+        },
+        {
+          "id": "j4",
+          "question": {
+            "english": "A madd Alif comes after which vowel?",
+            "urdu": "مد والا الف کس حرکت کے بعد آتا ہے؟"
+          },
+          "options": [
+            {
+              "english": "Fatha",
+              "urdu": "فتحہ"
+            },
+            {
+              "english": "Damma",
+              "urdu": "ضمہ"
+            },
+            {
+              "english": "Kasra",
+              "urdu": "کسرہ"
+            },
+            {
+              "english": "Sukoon",
+              "urdu": "سکون"
+            }
+          ],
+          "correct": 0,
+          "explanation": {
+            "english": "Alif is stretched after a fatha, like in قَالَ.",
+            "urdu": "الف فتحہ کے بعد کھنچتا ہے، جیسے قَالَ میں۔"
+          }
+        },
+        {
+          "id": "j5",
+          "question": {
+            "english": "A madd Waw (with sukoon) comes after which vowel?",
+            "urdu": "مد والا ساکن واؤ کس حرکت کے بعد آتا ہے؟"
+          },
+          "options": [
+            {
+              "english": "Fatha",
+              "urdu": "فتحہ"
+            },
+            {
+              "english": "Damma",
+              "urdu": "ضمہ"
+            },
+            {
+              "english": "Kasra",
+              "urdu": "کسرہ"
+            },
+            {
+              "english": "Sukoon",
+              "urdu": "سکون"
+            }
+          ],
+          "correct": 1,
+          "explanation": {
+            "english": "Waw with sukoon is stretched after a damma, like in يَقُولُ.",
+            "urdu": "ساکن واؤ ضمہ کے بعد کھنچتا ہے، جیسے يَقُولُ میں۔"
+          }
+        },
+        {
+          "id": "j6",
+          "question": {
+            "english": "A madd Yaa (with sukoon) comes after which vowel?",
+            "urdu": "مد والی ساکن یاء کس حرکت کے بعد آتی ہے؟"
+          },
+          "options": [
+            {
+              "english": "Fatha",
+              "urdu": "فتحہ"
+            },
+            {
+              "english": "Damma",
+              "urdu": "ضمہ"
+            },
+            {
+              "english": "Kasra",
+              "urdu": "کسرہ"
+            },
+            {
+              "english": "Sukoon",
+              "urdu": "سکون"
+            }
+          ],
+          "correct": 2,
+          "explanation": {
+            "english": "Yaa with sukoon is stretched after a kasra, like in قِيلَ.",
+            "urdu": "ساکن یاء کسرہ کے بعد کھنچتی ہے، جیسے قِيلَ میں۔"
+          }
+        },
+        {
+          "id": "j7",
+          "question": {
+            "english": "Which word has a letter that comes from Al-Jawf?",
+            "urdu": "کس لفظ میں ایسا حرف ہے جو الجوف سے نکلتا ہے؟"
+          },
+          "options": [
+            "قَالَ",
+            "قُلْ",
+            "بِسْمِ",
+            "لَمْ"
+          ],
+          "correct": 0,
+          "explanation": {
+            "english": "قَالَ has an Alif after a fatha, so the voice stretches from Al-Jawf.",
+            "urdu": "قَالَ میں فتحہ کے بعد الف ہے، اس لیے آواز الجوف سے کھنچتی ہے۔"
+          }
+        },
+        {
+          "id": "j8",
+          "question": {
+            "english": "What is true about the letters of Al-Jawf?",
+            "urdu": "الجوف کے حروف کے بارے میں کیا درست ہے؟"
+          },
+          "options": [
+            {
+              "english": "The voice stretches without touching the tongue, lips, or throat",
+              "urdu": "آواز زبان، ہونٹ یا حلق کو لگے بغیر کھنچتی ہے"
+            },
+            {
+              "english": "The tongue touches the upper teeth",
+              "urdu": "زبان اوپر کے دانتوں کو چھوتی ہے"
+            },
+            {
+              "english": "The lips close together",
+              "urdu": "دونوں ہونٹ آپس میں مل جاتے ہیں"
+            },
+            {
+              "english": "The sound comes only from the nose",
+              "urdu": "آواز صرف ناک سے آتی ہے"
+            }
+          ],
+          "correct": 0,
+          "explanation": {
+            "english": "In Al-Jawf the voice flows freely through the open space.",
+            "urdu": "الجوف میں آواز کھلی جگہ سے آزادی کے ساتھ نکلتی ہے۔"
+          }
+        }
+      ]
+    },
+    {
+      "unit_id": 2,
+      "quiz_size": 5,
+      "questions": [
+        {
+          "id": "h1",
+          "question": {
+            "english": "What does Al-Halq mean?",
+            "urdu": "الحلق کا کیا مطلب ہے؟"
+          },
+          "options": [
+            {
+              "english": "The throat",
+              "urdu": "حلق (گلا)"
+            },
+            {
+              "english": "The tongue",
+              "urdu": "زبان"
+            },
+            {
+              "english": "The lips",
+              "urdu": "ہونٹ"
+            },
+            {
+              "english": "The nose",
+              "urdu": "ناک"
+            }
+          ],
+          "correct": 0,
+          "explanation": {
+            "english": "Al-Halq means the throat.",
+            "urdu": "الحلق کا مطلب گلا ہے۔"
+          }
+        },
+        {
+          "id": "h2",
+          "question": {
+            "english": "How many letters come from Al-Halq?",
+            "urdu": "الحلق سے کتنے حروف نکلتے ہیں؟"
+          },
+          "options": [
+            {
+              "english": "3",
+              "urdu": "3"
+            },
+            {
+              "english": "4",
+              "urdu": "4"
+            },
+            {
+              "english": "6",
+              "urdu": "6"
+            },
+            {
+              "english": "8",
+              "urdu": "8"
+            }
+          ],
+          "correct": 2,
+          "explanation": {
+            "english": "Six letters: ء ه ع ح غ خ.",
+            "urdu": "چھ حروف: ء ه ع ح غ خ۔"
+          }
+        },
+        {
+          "id": "h3",
+          "question": {
+            "english": "How many places in the throat do these letters come from?",
+            "urdu": "یہ حروف حلق کی کتنی جگہوں سے نکلتے ہیں؟"
+          },
+          "options": [
+            {
+              "english": "2",
+              "urdu": "2"
+            },
+            {
+              "english": "3",
+              "urdu": "3"
+            },
+            {
+              "english": "4",
+              "urdu": "4"
+            },
+            {
+              "english": "5",
+              "urdu": "5"
+            }
+          ],
+          "correct": 1,
+          "explanation": {
+            "english": "Three places: the deepest part, the middle, and the part closest to the mouth.",
+            "urdu": "تین جگہوں سے: سب سے گہرا حصہ، درمیانی حصہ اور منہ کے قریب والا حصہ۔"
+          }
+        },
+        {
+          "id": "h4",
+          "question": {
+            "english": "Hamza and Haa (ه) come from which part of the throat?",
+            "urdu": "ہمزہ اور ہا (ه) حلق کے کس حصے سے نکلتے ہیں؟"
+          },
+          "options": [
+            {
+              "english": "The deepest part",
+              "urdu": "سب سے گہرا حصہ"
+            },
+            {
+              "english": "The middle",
+              "urdu": "درمیانی حصہ"
+            },
+            {
+              "english": "The part closest to the mouth",
+              "urdu": "منہ کے قریب والا حصہ"
+            },
+            {
+              "english": "The lips",
+              "urdu": "ہونٹ"
+            }
+          ],
+          "correct": 0,
+          "explanation": {
+            "english": "Hamza and Haa (ه) come from the deepest part of the throat.",
+            "urdu": "ہمزہ اور ہا (ه) حلق کے سب سے گہرے حصے سے نکلتے ہیں۔"
+          }
+        },
+        {
+          "id": "h5",
+          "question": {
+            "english": "Ayn and Haa (ح) come from which part of the throat?",
+            "urdu": "عین اور حا (ح) حلق کے کس حصے سے نکلتے ہیں؟"
+          },
+          "options": [
+            {
+              "english": "The deepest part",
+              "urdu": "سب سے گہرا حصہ"
+            },
+            {
+              "english": "The middle",
+              "urdu": "درمیانی حصہ"
+            },
+            {
+              "english": "The part closest to the mouth",
+              "urdu": "منہ کے قریب والا حصہ"
+            },
+            {
+              "english": "The lips",
+              "urdu": "ہونٹ"
+            }
+          ],
+          "correct": 1,
+          "explanation": {
+            "english": "Ayn and Haa (ح) come from the middle of the throat.",
+            "urdu": "عین اور حا (ح) حلق کے درمیانی حصے سے نکلتے ہیں۔"
+          }
+        },
+        {
+          "id": "h6",
+          "question": {
+            "english": "Ghayn and Khaa come from which part of the throat?",
+            "urdu": "غین اور خا حلق کے کس حصے سے نکلتے ہیں؟"
+          },
+          "options": [
+            {
+              "english": "The deepest part",
+              "urdu": "سب سے گہرا حصہ"
+            },
+            {
+              "english": "The middle",
+              "urdu": "درمیانی حصہ"
+            },
+            {
+              "english": "The part closest to the mouth",
+              "urdu": "منہ کے قریب والا حصہ"
+            },
+            {
+              "english": "The lips",
+              "urdu": "ہونٹ"
+            }
+          ],
+          "correct": 2,
+          "explanation": {
+            "english": "Ghayn and Khaa come from the part of the throat closest to the mouth.",
+            "urdu": "غین اور خا حلق کے اس حصے سے نکلتے ہیں جو منہ کے سب سے قریب ہے۔"
+          }
+        },
+        {
+          "id": "h7",
+          "question": {
+            "english": "Which pair comes from the deepest part of the throat?",
+            "urdu": "کون سی جوڑی حلق کے سب سے گہرے حصے سے نکلتی ہے؟"
+          },
+          "options": [
+            "ء ه",
+            "ع ح",
+            "غ خ",
+            "ق ك"
+          ],
+          "correct": 0,
+          "explanation": {
+            "english": "Hamza and Haa (ه) come from the deepest part.",
+            "urdu": "ہمزہ اور ہا (ه) سب سے گہرے حصے سے نکلتے ہیں۔"
+          }
+        },
+        {
+          "id": "h8",
+          "question": {
+            "english": "Which pair comes from the middle of the throat?",
+            "urdu": "کون سی جوڑی حلق کے درمیانی حصے سے نکلتی ہے؟"
+          },
+          "options": [
+            "غ خ",
+            "ع ح",
+            "ء ه",
+            "ق ك"
+          ],
+          "correct": 1,
+          "explanation": {
+            "english": "Ayn and Haa (ح) come from the middle of the throat.",
+            "urdu": "عین اور حا (ح) حلق کے درمیانی حصے سے نکلتے ہیں۔"
+          }
+        },
+        {
+          "id": "h9",
+          "question": {
+            "english": "Which pair comes from the part of the throat closest to the mouth?",
+            "urdu": "کون سی جوڑی حلق کے منہ کے قریب والے حصے سے نکلتی ہے؟"
+          },
+          "options": [
+            "ء ه",
+            "ع ح",
+            "غ خ",
+            "ب م"
+          ],
+          "correct": 2,
+          "explanation": {
+            "english": "Ghayn and Khaa are the closest to the mouth.",
+            "urdu": "غین اور خا منہ کے سب سے قریب ہیں۔"
+          }
+        },
+        {
+          "id": "h10",
+          "question": {
+            "english": "Which letter is only air, with no voice, from the middle of the throat?",
+            "urdu": "حلق کے درمیان سے کون سا حرف صرف ہوا سے ادا ہوتا ہے، آواز کے بغیر؟"
+          },
+          "options": [
+            "ع",
+            "ح",
+            "غ",
+            "ء"
+          ],
+          "correct": 1,
+          "explanation": {
+            "english": "Haa (ح) is only air, like gently fogging a mirror. Ayn uses the voice.",
+            "urdu": "حا (ح) میں صرف ہوا نکلتی ہے، جیسے شیشے پر ہلکی سی بھاپ ڈالنا۔ عین میں آواز ہوتی ہے۔"
+          }
+        },
+        {
+          "id": "h11",
+          "question": {
+            "english": "Which word starts with a letter from the deepest part of the throat?",
+            "urdu": "کون سا لفظ حلق کے سب سے گہرے حصے کے حرف سے شروع ہوتا ہے؟"
+          },
+          "options": [
+            "أَحَدٌ",
+            "غَفُورٌ",
+            "عَبَسَ",
+            "خَلَقَ"
+          ],
+          "correct": 0,
+          "explanation": {
+            "english": "Hamza (أ) comes from the deepest part of the throat.",
+            "urdu": "ہمزہ (أ) حلق کے سب سے گہرے حصے سے نکلتا ہے۔"
+          }
+        },
+        {
+          "id": "h12",
+          "question": {
+            "english": "Which word starts with a letter from the part of the throat closest to the mouth?",
+            "urdu": "کون سا لفظ حلق کے منہ کے قریب والے حصے کے حرف سے شروع ہوتا ہے؟"
+          },
+          "options": [
+            "عَبَسَ",
+            "أَحَدٌ",
+            "غَفُورٌ",
+            "هُوَ"
+          ],
+          "correct": 2,
+          "explanation": {
+            "english": "Ghayn (غ) comes from the part of the throat closest to the mouth.",
+            "urdu": "غین (غ) حلق کے منہ کے قریب والے حصے سے نکلتا ہے۔"
+          }
+        }
+      ]
+    },
+    {
+      "unit_id": 3,
+      "quiz_size": 8,
+      "questions": [
+        {
+          "id": "l1",
+          "question": {
+            "english": "What does Al-Lisan mean?",
+            "urdu": "اللسان کا کیا مطلب ہے؟"
+          },
+          "options": [
+            {
+              "english": "The tongue",
+              "urdu": "زبان"
+            },
+            {
+              "english": "The throat",
+              "urdu": "حلق"
+            },
+            {
+              "english": "The lips",
+              "urdu": "ہونٹ"
+            },
+            {
+              "english": "The nose",
+              "urdu": "ناک"
+            }
+          ],
+          "correct": 0,
+          "explanation": {
+            "english": "Al-Lisan means the tongue.",
+            "urdu": "اللسان کا مطلب زبان ہے۔"
+          }
+        },
+        {
+          "id": "l2",
+          "question": {
+            "english": "How many letters come from Al-Lisan?",
+            "urdu": "اللسان سے کتنے حروف نکلتے ہیں؟"
+          },
+          "options": [
+            {
+              "english": "10",
+              "urdu": "10"
+            },
+            {
+              "english": "14",
+              "urdu": "14"
+            },
+            {
+              "english": "18",
+              "urdu": "18"
+            },
+            {
+              "english": "28",
+              "urdu": "28"
+            }
+          ],
+          "correct": 2,
+          "explanation": {
+            "english": "Al-Lisan has 18 letters, the biggest group.",
+            "urdu": "اللسان کے 18 حروف ہیں، یہ سب سے بڑا گروہ ہے۔"
+          }
+        },
+        {
+          "id": "l3",
+          "question": {
+            "english": "How many places on the tongue do these letters come from?",
+            "urdu": "یہ حروف زبان کی کتنی جگہوں سے نکلتے ہیں؟"
+          },
+          "options": [
+            {
+              "english": "5",
+              "urdu": "5"
+            },
+            {
+              "english": "8",
+              "urdu": "8"
+            },
+            {
+              "english": "10",
+              "urdu": "10"
+            },
+            {
+              "english": "17",
+              "urdu": "17"
+            }
+          ],
+          "correct": 2,
+          "explanation": {
+            "english": "There are 10 places, from the back of the tongue to the tip.",
+            "urdu": "10 جگہیں ہیں، زبان کے پچھلے حصے سے لے کر نوک تک۔"
+          }
+        },
+        {
+          "id": "l4",
+          "question": {
+            "english": "Which letter comes from the very back of the tongue?",
+            "urdu": "زبان کے بالکل پچھلے حصے سے کون سا حرف نکلتا ہے؟"
+          },
+          "options": [
+            "ك",
+            "ق",
+            "ج",
+            "ض"
+          ],
+          "correct": 1,
+          "explanation": {
+            "english": "Qaf comes from the very back of the tongue.",
+            "urdu": "قاف زبان کے بالکل پچھلے حصے سے نکلتا ہے۔"
+          }
+        },
+        {
+          "id": "l5",
+          "question": {
+            "english": "How is Qaf different from Kaf?",
+            "urdu": "قاف اور کاف میں کیا فرق ہے؟"
+          },
+          "options": [
+            {
+              "english": "Qaf is deeper and heavier. Kaf is lighter and a little further forward.",
+              "urdu": "قاف زیادہ گہرا اور بھاری ہے۔ کاف ہلکا اور تھوڑا آگے ہے۔"
+            },
+            {
+              "english": "They come from exactly the same place",
+              "urdu": "دونوں بالکل ایک ہی جگہ سے نکلتے ہیں"
+            },
+            {
+              "english": "Qaf comes from the lips",
+              "urdu": "قاف ہونٹوں سے نکلتا ہے"
+            },
+            {
+              "english": "Kaf comes from the throat",
+              "urdu": "کاف حلق سے نکلتا ہے"
+            }
+          ],
+          "correct": 0,
+          "explanation": {
+            "english": "Qaf is deep and heavy. Kaf is light and thin.",
+            "urdu": "قاف گہرا اور بھاری ہے جبکہ کاف ہلکا اور باریک۔"
+          }
+        },
+        {
+          "id": "l6",
+          "question": {
+            "english": "Which letters come from the middle of the tongue?",
+            "urdu": "زبان کے درمیانی حصے سے کون سے حروف نکلتے ہیں؟"
+          },
+          "options": [
+            "ط د ت",
+            "ج ش ي",
+            "ظ ذ ث",
+            "ص س ز"
+          ],
+          "correct": 1,
+          "explanation": {
+            "english": "Jeem, Sheen, and Yaa come from the middle of the tongue.",
+            "urdu": "جیم، شین اور یاء زبان کے درمیانی حصے سے نکلتے ہیں۔"
+          }
+        },
+        {
+          "id": "l7",
+          "question": {
+            "english": "Which letter comes from the side of the tongue, touching the upper back teeth?",
+            "urdu": "زبان کے کنارے سے، اوپر کی پچھلی داڑھوں کو چھو کر، کون سا حرف نکلتا ہے؟"
+          },
+          "options": [
+            "ل",
+            "ن",
+            "ض",
+            "ر"
+          ],
+          "correct": 2,
+          "explanation": {
+            "english": "Daad comes from the side of the tongue.",
+            "urdu": "ضاد زبان کے کنارے سے نکلتا ہے۔"
+          }
+        },
+        {
+          "id": "l8",
+          "question": {
+            "english": "Where does Noon come from?",
+            "urdu": "نون کہاں سے نکلتا ہے؟"
+          },
+          "options": [
+            {
+              "english": "The tip of the tongue touching the gums of the upper front teeth, a little lower than Laam",
+              "urdu": "زبان کی نوک اوپر کے سامنے کے دانتوں کے مسوڑھوں سے لگ کر، لام سے تھوڑا نیچے"
+            },
+            {
+              "english": "The very back of the tongue",
+              "urdu": "زبان کا بالکل پچھلا حصہ"
+            },
+            {
+              "english": "The side of the tongue",
+              "urdu": "زبان کا کنارہ"
+            },
+            {
+              "english": "Both lips",
+              "urdu": "دونوں ہونٹ"
+            }
+          ],
+          "correct": 0,
+          "explanation": {
+            "english": "Noon comes from the tip of the tongue, a little lower than Laam.",
+            "urdu": "نون زبان کی نوک سے نکلتا ہے، لام سے تھوڑا نیچے۔"
+          }
+        },
+        {
+          "id": "l9",
+          "question": {
+            "english": "How is Raa pronounced?",
+            "urdu": "را کیسے ادا ہوتا ہے؟"
+          },
+          "options": [
+            {
+              "english": "One gentle tap of the tongue tip",
+              "urdu": "زبان کی نوک کی ایک ہلکی سی ضرب"
+            },
+            {
+              "english": "A long rolling sound",
+              "urdu": "لمبی لرزتی ہوئی آواز"
+            },
+            {
+              "english": "By closing the lips",
+              "urdu": "ہونٹ بند کر کے"
+            },
+            {
+              "english": "From the back of the tongue",
+              "urdu": "زبان کے پچھلے حصے سے"
+            }
+          ],
+          "correct": 0,
+          "explanation": {
+            "english": "Raa is one gentle tap, not a long rolling sound.",
+            "urdu": "را میں ہلکی سی ضرب ہوتی ہے، لمبی لرزش نہیں۔"
+          }
+        },
+        {
+          "id": "l10",
+          "question": {
+            "english": "Which three letters come from the tip of the tongue and the base of the upper front teeth?",
+            "urdu": "کون سے تین حروف زبان کی نوک اور اوپر کے سامنے کے دانتوں کی جڑوں سے نکلتے ہیں؟"
+          },
+          "options": [
+            "ظ ذ ث",
+            "ص س ز",
+            "ط د ت",
+            "ج ش ي"
+          ],
+          "correct": 2,
+          "explanation": {
+            "english": "Taa (ط), Daal, and Taa (ت) come from the base of the upper front teeth.",
+            "urdu": "طا، دال اور تا اوپر کے سامنے کے دانتوں کی جڑوں سے نکلتے ہیں۔"
+          }
+        },
+        {
+          "id": "l11",
+          "question": {
+            "english": "Which three letters come from the tip of the tongue near the lower front teeth, with a whistling sound?",
+            "urdu": "کون سے تین حروف زبان کی نوک سے، نیچے کے سامنے کے دانتوں کے قریب، سیٹی جیسی آواز کے ساتھ نکلتے ہیں؟"
+          },
+          "options": [
+            "ط د ت",
+            "ظ ذ ث",
+            "ج ش ي",
+            "ص س ز"
+          ],
+          "correct": 3,
+          "explanation": {
+            "english": "Saad, Seen, and Zay leave a narrow gap that makes a whistling sound.",
+            "urdu": "صاد، سین اور زا میں ایک باریک راستہ بنتا ہے جس سے سیٹی جیسی آواز نکلتی ہے۔"
+          }
+        },
+        {
+          "id": "l12",
+          "question": {
+            "english": "Which three letters come from the tip of the tongue and the edges of the upper front teeth?",
+            "urdu": "کون سے تین حروف زبان کی نوک اور اوپر کے سامنے کے دانتوں کے کناروں سے نکلتے ہیں؟"
+          },
+          "options": [
+            "ص س ز",
+            "ظ ذ ث",
+            "ط د ت",
+            "ق ك ج"
+          ],
+          "correct": 1,
+          "explanation": {
+            "english": "Zaa (ظ), Dhaal, and Thaa touch the edges of the upper front teeth.",
+            "urdu": "ظا، ذال اور ثا اوپر کے سامنے کے دانتوں کے کناروں سے لگتے ہیں۔"
+          }
+        },
+        {
+          "id": "l13",
+          "question": {
+            "english": "Among ط د ت, which one is the heavy letter?",
+            "urdu": "ط د ت میں سے کون سا حرف بھاری ہے؟"
+          },
+          "options": [
+            "ط",
+            "د",
+            "ت",
+            {
+              "english": "All three are heavy",
+              "urdu": "تینوں بھاری ہیں"
+            }
+          ],
+          "correct": 0,
+          "explanation": {
+            "english": "Taa (ط) is heavy and full. Daal and Taa (ت) are light.",
+            "urdu": "طا بھاری اور بھرپور ہے جبکہ دال اور تا ہلکے ہیں۔"
+          }
+        },
+        {
+          "id": "l14",
+          "question": {
+            "english": "Which of ص س ز is a light letter with voice?",
+            "urdu": "ص س ز میں سے کون سا حرف ہلکا ہے اور آواز کے ساتھ ادا ہوتا ہے؟"
+          },
+          "options": [
+            "ص",
+            "س",
+            "ز",
+            {
+              "english": "None of them",
+              "urdu": "ان میں سے کوئی نہیں"
+            }
+          ],
+          "correct": 2,
+          "explanation": {
+            "english": "Zay has voice. Seen is only air. Saad is heavy.",
+            "urdu": "زا میں آواز ہے۔ سین میں صرف ہوا ہے۔ صاد بھاری ہے۔"
+          }
+        },
+        {
+          "id": "l15",
+          "question": {
+            "english": "Which word starts with a letter from the very back of the tongue?",
+            "urdu": "کون سا لفظ زبان کے بالکل پچھلے حصے کے حرف سے شروع ہوتا ہے؟"
+          },
+          "options": [
+            "لَمْ",
+            "نُورٌ",
+            "قُلْ",
+            "رَبِّ"
+          ],
+          "correct": 2,
+          "explanation": {
+            "english": "Qaf (ق) comes from the very back of the tongue.",
+            "urdu": "قاف (ق) زبان کے بالکل پچھلے حصے سے نکلتا ہے۔"
+          }
+        },
+        {
+          "id": "l16",
+          "question": {
+            "english": "Which word starts with a letter from the middle of the tongue?",
+            "urdu": "کون سا لفظ زبان کے درمیانی حصے کے حرف سے شروع ہوتا ہے؟"
+          },
+          "options": [
+            "جَاءَ",
+            "قُلْ",
+            "رَبِّ",
+            "تَبَّتْ"
+          ],
+          "correct": 0,
+          "explanation": {
+            "english": "Jeem (ج) comes from the middle of the tongue.",
+            "urdu": "جیم (ج) زبان کے درمیانی حصے سے نکلتا ہے۔"
+          }
+        },
+        {
+          "id": "l17",
+          "question": {
+            "english": "Which word starts with a letter from the tip of the tongue and the edges of the upper front teeth?",
+            "urdu": "کون سا لفظ زبان کی نوک اور اوپر کے سامنے کے دانتوں کے کناروں والے حرف سے شروع ہوتا ہے؟"
+          },
+          "options": [
+            "سَلَامٌ",
+            "تَبَّتْ",
+            "ثُمَّ",
+            "الصَّمَدُ"
+          ],
+          "correct": 2,
+          "explanation": {
+            "english": "Thaa (ث) touches the edges of the upper front teeth.",
+            "urdu": "ثا (ث) اوپر کے سامنے کے دانتوں کے کناروں سے لگتا ہے۔"
+          }
+        },
+        {
+          "id": "l18",
+          "question": {
+            "english": "A Yaa that stretches the voice (madd) belongs to which makhraj?",
+            "urdu": "آواز کھینچنے والی یاء (مد) کس مخرج سے ہے؟"
+          },
+          "options": [
+            {
+              "english": "Al-Jawf",
+              "urdu": "الجوف"
+            },
+            {
+              "english": "The middle of the tongue",
+              "urdu": "زبان کا درمیانی حصہ"
+            },
+            {
+              "english": "The lips",
+              "urdu": "ہونٹ"
+            },
+            {
+              "english": "The throat",
+              "urdu": "حلق"
+            }
+          ],
+          "correct": 0,
+          "explanation": {
+            "english": "A madd Yaa belongs to Al-Jawf, not to the middle of the tongue.",
+            "urdu": "مد والی یاء الجوف سے ہے، زبان کے درمیانی حصے سے نہیں۔"
+          }
+        },
+        {
+          "id": "l19",
+          "question": {
+            "english": "Which word has the letter Daad?",
+            "urdu": "کس لفظ میں حرف ضاد ہے؟"
+          },
+          "options": [
+            "الطَّارِقُ",
+            "الصَّمَدُ",
+            "الضَّالِّينَ",
+            "الدِّينِ"
+          ],
+          "correct": 2,
+          "explanation": {
+            "english": "الضَّالِّينَ has Daad (ض), which comes from the side of the tongue.",
+            "urdu": "الضَّالِّينَ میں ضاد (ض) ہے جو زبان کے کنارے سے نکلتا ہے۔"
+          }
+        },
+        {
+          "id": "l20",
+          "question": {
+            "english": "Which word contains Daal (د)?",
+            "urdu": "کس لفظ میں دال (د) ہے؟"
+          },
+          "options": [
+            "الدِّينِ",
+            "قُلْ",
+            "جَاءَ",
+            "رَبِّ"
+          ],
+          "correct": 0,
+          "explanation": {
+            "english": "Daal comes from the tip of the tongue and the base of the upper front teeth.",
+            "urdu": "دال زبان کی نوک اور اوپر کے سامنے کے دانتوں کی جڑوں سے نکلتا ہے۔"
+          }
+        }
+      ]
+    },
+    {
+      "unit_id": 4,
+      "quiz_size": 5,
+      "questions": [
+        {
+          "id": "s1",
+          "question": {
+            "english": "What does Ash-Shafatan mean?",
+            "urdu": "الشفتان کا کیا مطلب ہے؟"
+          },
+          "options": [
+            {
+              "english": "The two lips",
+              "urdu": "دونوں ہونٹ"
+            },
+            {
+              "english": "The throat",
+              "urdu": "حلق"
+            },
+            {
+              "english": "The tongue",
+              "urdu": "زبان"
+            },
+            {
+              "english": "The nasal passage",
+              "urdu": "ناک کا اندرونی راستہ"
+            }
+          ],
+          "correct": 0,
+          "explanation": {
+            "english": "Ash-Shafatan means the two lips.",
+            "urdu": "الشفتان کا مطلب دونوں ہونٹ ہیں۔"
+          }
+        },
+        {
+          "id": "s2",
+          "question": {
+            "english": "How many letters come from Ash-Shafatan?",
+            "urdu": "الشفتان سے کتنے حروف نکلتے ہیں؟"
+          },
+          "options": [
+            {
+              "english": "2",
+              "urdu": "2"
+            },
+            {
+              "english": "3",
+              "urdu": "3"
+            },
+            {
+              "english": "4",
+              "urdu": "4"
+            },
+            {
+              "english": "6",
+              "urdu": "6"
+            }
+          ],
+          "correct": 2,
+          "explanation": {
+            "english": "Four letters: ف ب م و.",
+            "urdu": "چار حروف: ف ب م و۔"
+          }
+        },
+        {
+          "id": "s3",
+          "question": {
+            "english": "Where does Faa come from?",
+            "urdu": "فا کہاں سے نکلتا ہے؟"
+          },
+          "options": [
+            {
+              "english": "The inner part of the lower lip touching the tips of the upper front teeth",
+              "urdu": "نچلے ہونٹ کا اندرونی حصہ اوپر کے سامنے کے دانتوں کی نوکوں سے لگ کر"
+            },
+            {
+              "english": "Both lips closing together",
+              "urdu": "دونوں ہونٹ آپس میں مل کر"
+            },
+            {
+              "english": "The tip of the tongue",
+              "urdu": "زبان کی نوک"
+            },
+            {
+              "english": "The back of the throat",
+              "urdu": "حلق کا پچھلا حصہ"
+            }
+          ],
+          "correct": 0,
+          "explanation": {
+            "english": "Faa comes from the inner part of the lower lip and the upper front teeth.",
+            "urdu": "فا نچلے ہونٹ کے اندرونی حصے اور اوپر کے سامنے کے دانتوں سے نکلتا ہے۔"
+          }
+        },
+        {
+          "id": "s4",
+          "question": {
+            "english": "Which two letters are made by closing both lips together?",
+            "urdu": "کون سے دو حروف دونوں ہونٹ ملانے سے ادا ہوتے ہیں؟"
+          },
+          "options": [
+            "ب م",
+            "ب و",
+            "ف م",
+            "ف و"
+          ],
+          "correct": 0,
+          "explanation": {
+            "english": "Baa and Meem are made by closing both lips.",
+            "urdu": "باء اور میم دونوں ہونٹ ملانے سے ادا ہوتے ہیں۔"
+          }
+        },
+        {
+          "id": "s5",
+          "question": {
+            "english": "How is Waw different from Baa and Meem?",
+            "urdu": "واؤ باء اور میم سے کیسے مختلف ہے؟"
+          },
+          "options": [
+            {
+              "english": "The lips are rounded and stay slightly open",
+              "urdu": "ہونٹ گول رہتے ہیں اور تھوڑے کھلے رہتے ہیں"
+            },
+            {
+              "english": "The lips close tightly",
+              "urdu": "ہونٹ مضبوطی سے بند ہوتے ہیں"
+            },
+            {
+              "english": "The tongue touches the teeth",
+              "urdu": "زبان دانتوں کو چھوتی ہے"
+            },
+            {
+              "english": "The sound comes from the nose",
+              "urdu": "آواز ناک سے آتی ہے"
+            }
+          ],
+          "correct": 0,
+          "explanation": {
+            "english": "For Waw the lips are round with a small opening and do not close.",
+            "urdu": "واؤ میں ہونٹ گول ہوتے ہیں، ان میں چھوٹا سا راستہ کھلا رہتا ہے اور وہ ملتے نہیں۔"
+          }
+        },
+        {
+          "id": "s6",
+          "question": {
+            "english": "Which letter comes from the lips but does not close them?",
+            "urdu": "کون سا حرف ہونٹوں سے نکلتا ہے مگر ہونٹ بند نہیں ہوتے؟"
+          },
+          "options": [
+            "ب",
+            "م",
+            "و",
+            "ف"
+          ],
+          "correct": 2,
+          "explanation": {
+            "english": "Waw keeps the lips rounded and slightly open.",
+            "urdu": "واؤ میں ہونٹ گول اور تھوڑے کھلے رہتے ہیں۔"
+          }
+        },
+        {
+          "id": "s7",
+          "question": {
+            "english": "Which word has the letter Faa?",
+            "urdu": "کس لفظ میں حرف فا ہے؟"
+          },
+          "options": [
+            "بِسْمِ",
+            "مَالِكِ",
+            "الْفِيلِ",
+            "وَالْعَصْرِ"
+          ],
+          "correct": 2,
+          "explanation": {
+            "english": "الْفِيلِ has Faa (ف), which comes from the lower lip and upper teeth.",
+            "urdu": "الْفِيلِ میں فا (ف) ہے جو نچلے ہونٹ اور اوپر کے دانتوں سے نکلتا ہے۔"
+          }
+        },
+        {
+          "id": "s8",
+          "question": {
+            "english": "Which word starts with Meem?",
+            "urdu": "کون سا لفظ میم سے شروع ہوتا ہے؟"
+          },
+          "options": [
+            "بِسْمِ",
+            "الْفِيلِ",
+            "وَالْعَصْرِ",
+            "مَالِكِ"
+          ],
+          "correct": 3,
+          "explanation": {
+            "english": "Meem is made by closing both lips.",
+            "urdu": "میم دونوں ہونٹ ملانے سے ادا ہوتا ہے۔"
+          }
+        }
+      ]
+    },
+    {
+      "unit_id": 5,
+      "quiz_size": 5,
+      "questions": [
+        {
+          "id": "k1",
+          "question": {
+            "english": "What is Al-Khayshum?",
+            "urdu": "الخیشوم کیا ہے؟"
+          },
+          "options": [
+            {
+              "english": "The empty nasal passage inside the nose",
+              "urdu": "ناک کے اندر کا خالی راستہ"
+            },
+            {
+              "english": "The tip of the tongue",
+              "urdu": "زبان کی نوک"
+            },
+            {
+              "english": "The two lips",
+              "urdu": "دونوں ہونٹ"
+            },
+            {
+              "english": "The deepest part of the throat",
+              "urdu": "حلق کا سب سے گہرا حصہ"
+            }
+          ],
+          "correct": 0,
+          "explanation": {
+            "english": "Al-Khayshum is the empty nasal passage inside the nose.",
+            "urdu": "الخیشوم ناک کے اندر کا خالی راستہ ہے۔"
+          }
+        },
+        {
+          "id": "k2",
+          "question": {
+            "english": "What sound comes from Al-Khayshum?",
+            "urdu": "الخیشوم سے کون سی آواز نکلتی ہے؟"
+          },
+          "options": [
+            {
+              "english": "Ghunnah, the nasal humming sound",
+              "urdu": "غنہ، ناک کی گونج"
+            },
+            {
+              "english": "A whistling sound",
+              "urdu": "سیٹی جیسی آواز"
+            },
+            {
+              "english": "A rolling sound",
+              "urdu": "لرزتی ہوئی آواز"
+            },
+            {
+              "english": "A breath of air from the throat",
+              "urdu": "حلق سے ہوا کی سانس"
+            }
+          ],
+          "correct": 0,
+          "explanation": {
+            "english": "Al-Khayshum makes the humming sound called ghunnah.",
+            "urdu": "الخیشوم سے غنہ کی گونج پیدا ہوتی ہے۔"
+          }
+        },
+        {
+          "id": "k3",
+          "question": {
+            "english": "Does Al-Khayshum make a letter by itself?",
+            "urdu": "کیا الخیشوم سے کوئی الگ حرف نکلتا ہے؟"
+          },
+          "options": [
+            {
+              "english": "No, it makes the humming sound called ghunnah",
+              "urdu": "نہیں، اس سے غنہ کی گونج پیدا ہوتی ہے"
+            },
+            {
+              "english": "Yes, it makes the letter Qaf",
+              "urdu": "ہاں، اس سے قاف نکلتا ہے"
+            },
+            {
+              "english": "Yes, it makes the letter Baa",
+              "urdu": "ہاں، اس سے باء نکلتا ہے"
+            },
+            {
+              "english": "Yes, it makes the letter Raa",
+              "urdu": "ہاں، اس سے را نکلتا ہے"
+            }
+          ],
+          "correct": 0,
+          "explanation": {
+            "english": "It does not make a letter by itself. It makes ghunnah.",
+            "urdu": "اس سے کوئی الگ حرف نہیں نکلتا، بلکہ غنہ پیدا ہوتا ہے۔"
+          }
+        },
+        {
+          "id": "k4",
+          "question": {
+            "english": "Ghunnah stays with which letters when they have a shaddah?",
+            "urdu": "شدّت والے کن حروف میں غنہ ہوتا ہے؟"
+          },
+          "options": [
+            "ن م",
+            "ب م",
+            "ل ر",
+            "ق ك"
+          ],
+          "correct": 0,
+          "explanation": {
+            "english": "Noon and Meem with a shaddah keep the ghunnah.",
+            "urdu": "شدّت والے نون اور میم میں غنہ ہوتا ہے۔"
+          }
+        },
+        {
+          "id": "k5",
+          "question": {
+            "english": "How long should ghunnah be held?",
+            "urdu": "غنہ کو کتنی دیر روکنا چاہیے؟"
+          },
+          "options": [
+            {
+              "english": "One count",
+              "urdu": "ایک حرکت"
+            },
+            {
+              "english": "Two counts",
+              "urdu": "دو حرکات"
+            },
+            {
+              "english": "Four counts",
+              "urdu": "چار حرکات"
+            },
+            {
+              "english": "Six counts",
+              "urdu": "چھ حرکات"
+            }
+          ],
+          "correct": 1,
+          "explanation": {
+            "english": "Hold ghunnah for about two counts.",
+            "urdu": "غنہ کو تقریباً دو حرکات کے برابر روکیں۔"
+          }
+        },
+        {
+          "id": "k6",
+          "question": {
+            "english": "Which word has a Noon with a shaddah (ghunnah)?",
+            "urdu": "کس لفظ میں شدّت والا نون (غنہ) ہے؟"
+          },
+          "options": [
+            "قُلْ",
+            "إِنَّ",
+            "لَمْ",
+            "رَبِّ"
+          ],
+          "correct": 1,
+          "explanation": {
+            "english": "إِنَّ has a Noon with a shaddah, so we hold the ghunnah.",
+            "urdu": "إِنَّ میں شدّت والا نون ہے، اس لیے غنہ روکا جاتا ہے۔"
+          }
+        },
+        {
+          "id": "k7",
+          "question": {
+            "english": "Which word has a Meem with a shaddah (ghunnah)?",
+            "urdu": "کس لفظ میں شدّت والی میم (غنہ) ہے؟"
+          },
+          "options": [
+            "رَبِّ",
+            "قُلْ",
+            "ثُمَّ",
+            "لَمْ"
+          ],
+          "correct": 2,
+          "explanation": {
+            "english": "ثُمَّ has a Meem with a shaddah, so we hold the ghunnah.",
+            "urdu": "ثُمَّ میں شدّت والی میم ہے، اس لیے غنہ روکا جاتا ہے۔"
+          }
+        },
+        {
+          "id": "k8",
+          "question": {
+            "english": "If you hum “mmm” and gently pinch your nose, what happens?",
+            "urdu": "اگر آپ ‘مم’ کی گونج نکالیں اور ہلکا سا ناک بند کریں تو کیا ہوتا ہے؟"
+          },
+          "options": [
+            {
+              "english": "The sound stops, because it comes from the nose",
+              "urdu": "آواز رک جاتی ہے کیونکہ وہ ناک سے آتی ہے"
+            },
+            {
+              "english": "The sound gets louder",
+              "urdu": "آواز اونچی ہو جاتی ہے"
+            },
+            {
+              "english": "Nothing changes",
+              "urdu": "کچھ نہیں بدلتا"
+            },
+            {
+              "english": "The letter changes to Qaf",
+              "urdu": "حرف قاف بن جاتا ہے"
+            }
+          ],
+          "correct": 0,
+          "explanation": {
+            "english": "The humming sound comes from the nose, so closing it stops the sound.",
+            "urdu": "گونج ناک سے آتی ہے، اس لیے ناک بند کرنے سے آواز رک جاتی ہے۔"
+          }
+        }
+      ]
+    }
+  ]
+}

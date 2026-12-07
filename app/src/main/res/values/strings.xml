@@ -1,0 +1,133 @@
+<resources>
+    <string name="app_name">Miftah-ul-Qiraat</string>
+
+    <!-- Welcome -->
+    <string name="welcome_title">Miftah-ul-Qiraat</string>
+    <string name="welcome_subtitle">Learn Tajweed and Quran reading, one small step at a time.</string>
+    <string name="welcome_bismillah">بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</string>
+    <string name="welcome_start">Start Learning</string>
+    <string name="welcome_card">I have a Learner Card</string>
+    <string name="coming_soon">Coming in the next step</string>
+
+    <!-- New learner introduction -->
+    <string name="intro_greeting">Assalamu Alaikum!</string>
+    <string name="intro_message">Welcome to Miftah-ul-Qiraat. Let’s begin your Quran learning journey.</string>
+    <string name="intro_question">What should we call you?</string>
+    <string name="intro_hint">Your name</string>
+    <string name="intro_continue">Continue</string>
+    <string name="error_name_empty">Please type your name to continue.</string>
+    <string name="error_name_short">Your name needs at least 2 letters.</string>
+    <string name="error_name_invalid">Please use letters only, no numbers or symbols.</string>
+
+    <!-- Language names (shown the same in every language) -->
+    <string name="lang_english">English</string>
+    <string name="lang_urdu">اردو</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_greeting">Assalamu Alaikum, %1$s!</string>
+    <string name="dashboard_subtitle">What would you like to learn today?</string>
+    <string name="dashboard_progress_title">Your progress</string>
+    <string name="dashboard_progress_percent">%1$d%%</string>
+    <string name="dashboard_progress_hint">Keep going, every lesson counts!</string>
+    <string name="dashboard_section_title">Your learning</string>
+
+    <string name="module_makharij_title">Makharij</string>
+    <string name="module_makharij_desc">Learn where each Arabic letter comes from</string>
+    <string name="module_tajweed_title">Tajweed</string>
+    <string name="module_tajweed_desc">Learn the rules of beautiful recitation</string>
+    <string name="module_surah_memorization_title">Surah Memorization</string>
+    <string name="module_surah_memorization_desc">Memorize short surahs step by step</string>
+    <string name="module_surah_info_title">Surah Information</string>
+    <string name="module_surah_info_desc">Discover each surah’s story, theme, and meaning</string>
+    <string name="module_progress_percent">%1$d%% complete</string>
+
+    <!-- Card letters (same in every language) -->
+    <string name="badge_makharij">م</string>
+    <string name="badge_tajweed">ت</string>
+    <string name="badge_surah_memorization">ح</string>
+    <string name="badge_surah_info">س</string>
+
+    <!-- Surah information -->
+    <string name="back_description">Back</string>
+    <string name="surah_search_hint">Search by name or number</string>
+    <string name="filter_all">All</string>
+    <string name="filter_makki">Makki</string>
+    <string name="filter_madani">Madani</string>
+    <string name="filter_disputed">Differing opinion</string>
+    <string name="surah_empty">No surah found</string>
+    <string name="surah_number_label">Surah %1$d</string>
+    <string name="surah_subtitle">%1$s • %2$s</string>
+    <string name="section_meaning">Meaning of the name</string>
+    <string name="section_theme">Main theme</string>
+    <string name="section_significance">Significance</string>
+
+    <!-- Makharij units and lessons -->
+    <string name="makharij_units_subtitle">Learn one makhraj at a time. Pass each quiz to unlock the next unit.</string>
+    <string name="unit_lessons_count">%1$d lessons</string>
+    <string name="unit_status_locked">Locked</string>
+    <string name="unit_status_ready">Ready to start</string>
+    <string name="unit_status_lessons_done">Lessons done, quiz next</string>
+    <string name="unit_status_passed">Passed • %1$d%%</string>
+    <string name="unit_locked_message">Pass the previous unit’s quiz to unlock this one.</string>
+    <string name="unit_choice_review">Review lessons</string>
+    <string name="unit_choice_quiz">Take the quiz</string>
+    <string name="lesson_counter">%1$d / %2$d</string>
+    <string name="lesson_previous">Previous</string>
+    <string name="lesson_next">Next</string>
+    <string name="lesson_finish">Finish</string>
+    <string name="lesson_tip_label">Tip</string>
+    <string name="lesson_examples_label">Examples</string>
+    <string name="lesson_done_title">Lessons complete!</string>
+    <string name="lesson_done_message">Great work! Are you ready for the quiz?</string>
+    <string name="lesson_done_start">Start quiz</string>
+    <string name="lesson_done_later">Later</string>
+
+    <!-- Makharij quiz -->
+    <string name="quiz_title">Quiz</string>
+    <string name="quiz_correct">Correct!</string>
+    <string name="quiz_wrong">Not quite</string>
+    <string name="quiz_see_results">See results</string>
+    <string name="quiz_leave_title">Leave the quiz?</string>
+    <string name="quiz_leave_message">Your answers so far will be lost.</string>
+    <string name="quiz_leave_stay">Stay</string>
+    <string name="quiz_leave_confirm">Leave</string>
+
+    <!-- Quiz results -->
+    <string name="result_pass_title">Excellent work!</string>
+    <string name="result_fail_title">Keep practising!</string>
+    <string name="result_pass_message">You scored %1$d%% and unlocked the next unit.</string>
+    <string name="result_pass_last_message">You scored %1$d%%. You have completed all the Makharij units!</string>
+    <string name="result_fail_message">You scored %1$d%%. You need at least %2$d%% to move on. Review the lessons and try again.</string>
+    <string name="result_mistakes_title">Review your mistakes</string>
+    <string name="result_correct_answer">Correct answer</string>
+    <string name="result_back_to_units">Back to units</string>
+    <string name="result_try_again">Try again</string>
+    <string name="result_review_lessons">Review lessons</string>
+
+    <!-- Surah memorization -->
+    <string name="mem_subtitle">Read each surah, learn its meaning, then pass the memorization quiz to unlock the next one.</string>
+    <string name="mem_ayahs_count">Surah %1$d • %2$d ayahs</string>
+    <string name="mem_status_read">Read • quiz next</string>
+    <string name="mem_locked_message">Pass the previous surah’s quiz to unlock this one.</string>
+    <string name="reader_script_label">Quran script</string>
+    <string name="reader_script_uthmani">Arabic</string>
+    <string name="reader_script_indopak">Indo-Pak</string>
+    <string name="reader_font_uthmani">Font: Amiri Quran</string>
+    <string name="reader_font_indopak">Font: DigitalKhatt IndoPak</string>
+    <string name="reader_mode_page">Quran page</string>
+    <string name="reader_mode_meaning">Meaning</string>
+    <string name="reader_text_smaller">Smaller text</string>
+    <string name="reader_text_larger">Larger text</string>
+    <string name="reader_bismillah_label">Bismillah</string>
+    <string name="reader_ayah_label">Ayah %1$d</string>
+    <string name="reader_credit_english">English translation: Saheeh International</string>
+    <string name="reader_credit_urdu">Urdu translation: Fateh Muhammad Jalandhari</string>
+    <string name="reader_info_description">Sources</string>
+    <string name="reader_sources_title">Sources</string>
+    <string name="reader_sources_text">Quran text: King Fahd Glorious Quran Printing Complex (Hafs).\n\nIndo-Pak script: DigitalKhatt IndoPak by Amine Anane (Tarteel QUL).\n\nEnglish translation: Saheeh International.\nUrdu translation: Fateh Muhammad Jalandhari.\nTranslations from Tanzil.\n\nFonts: Amiri Quran and DigitalKhatt IndoPak, under the SIL Open Font License.</string>
+    <string name="reader_sources_close">Close</string>
+    <string name="reader_ready_button">I’m ready for the quiz</string>
+    <string name="reader_ready_title">Well done!</string>
+    <string name="reader_ready_message">The memorization quiz for this surah comes in the next step.</string>
+    <string name="reader_ok">OK</string>
+</resources>
