@@ -4,7 +4,6 @@ import android.os.Bundle
 import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
-import android.widget.Toast
 import androidx.fragment.app.Fragment
 import androidx.navigation.fragment.findNavController
 import com.miftahulqiraat.app.R
@@ -29,11 +28,6 @@ class WelcomeFragment : Fragment() {
 
         binding.startButton.setOnClickListener {
             findNavController().navigate(R.id.action_welcomeFragment_to_introFragment)
-        }
-
-        // Learner Card recovery is built in a later stage
-        binding.cardButton.setOnClickListener {
-            Toast.makeText(requireContext(), R.string.coming_soon, Toast.LENGTH_SHORT).show()
         }
     }
 
