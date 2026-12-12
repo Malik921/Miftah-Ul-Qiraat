@@ -1,0 +1,264 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/ivory">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:paddingTop="12dp"
+        android:paddingBottom="12dp">
+
+        <ImageButton
+            android:id="@+id/back_button"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="@string/tajweed_back_description"
+            android:src="@drawable/ic_arrow_back"
+            app:tint="@color/charcoal" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:fontFamily="@font/manrope_bold"
+            android:gravity="center"
+            android:text="@string/tajweed_lesson_title"
+            android:textColor="@color/charcoal"
+            android:textSize="22sp" />
+
+        <View
+            android:layout_width="48dp"
+            android:layout_height="48dp" />
+
+    </LinearLayout>
+
+    <ScrollView
+        android:id="@+id/lesson_scroll_view"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true"
+        android:visibility="gone">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:cardBackgroundColor="@color/emerald_light"
+                app:cardCornerRadius="20dp"
+                app:cardElevation="0dp"
+                app:strokeWidth="0dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:orientation="vertical"
+                    android:padding="24dp">
+
+                    <TextView
+                        android:id="@+id/rule_arabic_name"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/amiri_bold"
+                        android:gravity="center"
+                        android:textColor="@color/gold_dark"
+                        android:textSize="42sp" />
+
+                    <TextView
+                        android:id="@+id/rule_name"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:fontFamily="@font/manrope_bold"
+                        android:gravity="center"
+                        android:textColor="@color/emerald"
+                        android:textSize="26sp" />
+
+                    <TextView
+                        android:id="@+id/rule_transliteration"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        android:fontFamily="@font/inter_medium"
+                        android:gravity="center"
+                        android:textColor="@color/muted_grey"
+                        android:textSize="15sp" />
+
+                </LinearLayout>
+
+            </com.google.android.material.card.MaterialCardView>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:fontFamily="@font/manrope_bold"
+                android:text="@string/tajweed_definition_heading"
+                android:textColor="@color/emerald"
+                android:textSize="22sp" />
+
+            <TextView
+                android:id="@+id/definition_text"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:fontFamily="@font/inter_regular"
+                android:lineSpacingMultiplier="1.3"
+                android:textColor="@color/charcoal"
+                android:textSize="17sp" />
+
+            <TextView
+                android:id="@+id/urdu_definition_text"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:fontFamily="@font/inter_regular"
+                android:gravity="end"
+                android:lineSpacingMultiplier="1.4"
+                android:textDirection="rtl"
+                android:textColor="@color/muted_grey"
+                android:textSize="19sp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:fontFamily="@font/manrope_bold"
+                android:text="@string/tajweed_when_heading"
+                android:textColor="@color/emerald"
+                android:textSize="22sp" />
+
+            <TextView
+                android:id="@+id/when_to_apply_text"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:fontFamily="@font/inter_regular"
+                android:lineSpacingMultiplier="1.3"
+                android:textColor="@color/charcoal"
+                android:textSize="17sp" />
+
+            <TextView
+                android:id="@+id/urdu_when_to_apply_text"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:fontFamily="@font/inter_regular"
+                android:gravity="end"
+                android:lineSpacingMultiplier="1.4"
+                android:textDirection="rtl"
+                android:textColor="@color/muted_grey"
+                android:textSize="19sp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:fontFamily="@font/manrope_bold"
+                android:text="@string/tajweed_letters_heading"
+                android:textColor="@color/emerald"
+                android:textSize="22sp" />
+
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                app:cardBackgroundColor="@color/gold_light"
+                app:cardCornerRadius="16dp"
+                app:cardElevation="0dp"
+                app:strokeWidth="0dp">
+
+                <TextView
+                    android:id="@+id/letters_text"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/amiri_bold"
+                    android:gravity="center"
+                    android:padding="18dp"
+                    android:textColor="@color/charcoal"
+                    android:textSize="30sp" />
+
+            </com.google.android.material.card.MaterialCardView>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:fontFamily="@font/manrope_bold"
+                android:text="@string/tajweed_examples_heading"
+                android:textColor="@color/emerald"
+                android:textSize="22sp" />
+
+            <LinearLayout
+                android:id="@+id/examples_container"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:orientation="vertical" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:fontFamily="@font/manrope_bold"
+                android:text="@string/tajweed_tip_heading"
+                android:textColor="@color/emerald"
+                android:textSize="22sp" />
+
+            <TextView
+                android:id="@+id/reading_tip_text"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:fontFamily="@font/inter_regular"
+                android:lineSpacingMultiplier="1.3"
+                android:textColor="@color/charcoal"
+                android:textSize="17sp" />
+
+            <TextView
+                android:id="@+id/urdu_reading_tip_text"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:fontFamily="@font/inter_regular"
+                android:gravity="end"
+                android:lineSpacingMultiplier="1.4"
+                android:textDirection="rtl"
+                android:textColor="@color/muted_grey"
+                android:textSize="19sp" />
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/start_chapter_quiz_button"
+                style="@style/Widget.Material3.Button"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="28dp"
+                android:layout_marginBottom="12dp"
+                android:fontFamily="@font/inter_semibold"
+                android:minHeight="56dp"
+                android:text="Take Chapter Quiz"
+                android:textColor="@color/white"
+                android:textSize="16sp"
+                app:backgroundTint="@color/emerald"
+                app:cornerRadius="16dp" />
+
+        </LinearLayout>
+
+    </ScrollView>
+
+</LinearLayout>

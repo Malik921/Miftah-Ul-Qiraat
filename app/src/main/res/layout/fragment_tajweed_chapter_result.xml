@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFDF7"
+    android:fillViewport="true"
+    android:clipToPadding="false">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:gravity="center_horizontal">
+
+        <!-- Back button -->
+        <ImageButton
+            android:id="@+id/back_button"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:layout_gravity="start"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="Go back"
+            android:src="@drawable/ic_arrow_back"
+            app:tint="#234B3B" />
+
+        <!-- Screen heading -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="28dp"
+            android:fontFamily="@font/inter_semibold"
+            android:text="Chapter Quiz Result"
+            android:textColor="#234B3B"
+            android:textSize="24sp" />
+
+        <!-- Result summary -->
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/result_card"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="28dp"
+            app:cardBackgroundColor="#FFFFFF"
+            app:cardCornerRadius="22dp"
+            app:cardElevation="2dp"
+            app:strokeColor="#E7EDE8"
+            app:strokeWidth="1dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:orientation="vertical"
+                android:padding="28dp">
+
+                <TextView
+                    android:id="@+id/title_text"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:fontFamily="@font/inter_semibold"
+                    android:text="Chapter Completed!"
+                    android:textColor="#234B3B"
+                    android:textSize="23sp" />
+
+                <TextView
+                    android:id="@+id/score_text"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="18dp"
+                    android:gravity="center"
+                    android:fontFamily="@font/inter_bold"
+                    android:text="8 / 10"
+                    android:textColor="#27845D"
+                    android:textSize="42sp" />
+
+                <TextView
+                    android:id="@+id/message_text"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:gravity="center"
+                    android:fontFamily="@font/inter_regular"
+                    android:text="You passed this chapter quiz!"
+                    android:textColor="#52645A"
+                    android:textSize="15sp"
+                    android:lineSpacingExtra="4dp" />
+
+            </LinearLayout>
+
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Mistakes heading -->
+        <TextView
+            android:id="@+id/mistakes_title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="28dp"
+            android:fontFamily="@font/inter_semibold"
+            android:text="Review Your Answers"
+            android:textColor="#234B3B"
+            android:textSize="18sp" />
+
+        <!-- Mistakes list: remains a TextView to match Kotlin -->
+        <TextView
+            android:id="@+id/mistakes_list"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:padding="16dp"
+            android:background="#F2F5F0"
+            android:fontFamily="@font/inter_regular"
+            android:textColor="#52645A"
+            android:textSize="14sp"
+            android:lineSpacingExtra="6dp" />
+
+        <!-- Continue -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/primary_button"
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:layout_marginTop="28dp"
+            android:fontFamily="@font/inter_semibold"
+            android:text="Continue"
+            android:textColor="@android:color/white"
+            android:textSize="16sp"
+            app:backgroundTint="#27845D"
+            app:cornerRadius="16dp" />
+
+        <!-- Retry -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/secondary_button"
+            style="@style/Widget.Material3.Button.OutlinedButton"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="12dp"
+            android:layout_marginBottom="16dp"
+            android:text="Retry Quiz"
+            android:fontFamily="@font/inter_semibold"
+            android:textColor="#234B3B"
+            android:textSize="15sp"
+            app:cornerRadius="16dp"
+            app:strokeColor="#D8E3DA" />
+
+    </LinearLayout>
+
+</androidx.core.widget.NestedScrollView>

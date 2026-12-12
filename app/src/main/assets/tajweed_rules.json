@@ -1,0 +1,310 @@
+{
+  "schema_version": 1,
+  "title": "Miftah-ul-Qiraat Tajweed Rules",
+  "language_support": [
+    "english",
+    "urdu"
+  ],
+  "description": "Learning definitions and examples for the eight Tajweed rules included in the Miftah-ul-Qiraat project.",
+  "notes": [
+    "This file contains lesson/reference content only; it is not the Tajweed quiz question bank.",
+    "Ghunnah duration is described as approximately two counts, according to common beginner-level teaching.",
+    "For final instructional use, have the Arabic examples and recitation details reviewed by a qualified Tajweed teacher."
+  ],
+  "rules": [
+    {
+      "id": "ghunnah",
+      "order": 1,
+      "name": {
+        "english": "Ghunnah",
+        "urdu": "غنہ"
+      },
+      "arabic_name": "الغنة",
+      "transliteration": "Ghun-nah",
+      "definition": {
+        "english": "Ghunnah is a nasal sound produced through the nose. It is most clearly required for Noon Mushaddadah (نّ) and Meem Mushaddadah (مّ), and is held for approximately two counts.",
+        "urdu": "غنہ ناک کے راستے ادا ہونے والی آواز ہے۔ نون مشدد (نّ) اور میم مشدد (مّ) میں غنہ واضح طور پر لازم ہوتا ہے اور اسے تقریباً دو حرکات تک کھینچا جاتا ہے۔"
+      },
+      "when_to_apply": {
+        "english": "When reciting Noon Mushaddadah (نّ) or Meem Mushaddadah (مّ). Ghunnah also occurs in other rules where it is specified.",
+        "urdu": "نون مشدد (نّ) یا میم مشدد (مّ) پڑھتے وقت۔ دیگر قواعد میں بھی جہاں غنہ مقرر ہو، وہاں غنہ کیا جاتا ہے۔"
+      },
+      "reading_tip": {
+        "english": "Let the sound resonate through the nasal passage for about two counts without adding an extra vowel.",
+        "urdu": "آواز کو ناک کے راستے تقریباً دو حرکات تک ادا کریں اور اضافی حرکت شامل نہ کریں۔"
+      },
+      "letters": [
+        "نّ",
+        "مّ"
+      ],
+      "examples": [
+        {
+          "arabic": "إِنَّ",
+          "focus": "نّ",
+          "english": "The Noon has a Shaddah, so it is recited with ghunnah.",
+          "urdu": "نون پر تشدید ہے، اس لیے اسے غنہ کے ساتھ پڑھا جائے گا۔"
+        },
+        {
+          "arabic": "ثُمَّ",
+          "focus": "مّ",
+          "english": "The Meem has a Shaddah, so it is recited with ghunnah.",
+          "urdu": "میم پر تشدید ہے، اس لیے اسے غنہ کے ساتھ پڑھا جائے گا۔"
+        }
+      ]
+    },
+    {
+      "id": "ikhfa",
+      "order": 2,
+      "name": {
+        "english": "Ikhfa (Ikhfa Haqiqi)",
+        "urdu": "اخفاء حقیقی"
+      },
+      "arabic_name": "الإخفاء",
+      "transliteration": "Ikh-faa",
+      "definition": {
+        "english": "Ikhfa means to conceal the sound. It occurs when Noon Sakinah (نْ) or Tanween is followed by one of these 15 letters: ت ث ج د ذ ز س ش ص ض ط ظ ف ق ك. The Noon or Tanween is pronounced between clear Izhar and complete Idgham, with a nasal sound (ghunnah) held for approximately two counts.",
+        "urdu": "اخفاء کے معنی چھپانے کے ہیں۔ جب نون ساکن (نْ) یا تنوین کے بعد ان پندرہ حروف میں سے کوئی حرف آئے: ت ث ج د ذ ز س ش ص ض ط ظ ف ق ك، تو نون یا تنوین کو مکمل ظاہر یا مکمل ادغام کیے بغیر غنہ کے ساتھ تقریباً دو حرکات تک پڑھا جاتا ہے۔"
+      },
+      "when_to_apply": {
+        "english": "When Noon Sakinah or Tanween is immediately followed by one of the 15 Ikhfa letters.",
+        "urdu": "جب نون ساکن یا تنوین کے فوراً بعد اخفاء کے پندرہ حروف میں سے کوئی حرف آئے۔"
+      },
+      "reading_tip": {
+        "english": "Keep the nasal sound for about two counts. Do not pronounce a fully clear ن sound and do not merge it completely into the next letter.",
+        "urdu": "تقریباً دو حرکات غنہ کریں۔ نون کو نہ مکمل واضح پڑھیں اور نہ اگلے حرف میں مکمل ملائیں۔"
+      },
+      "letters": [
+        "ت",
+        "ث",
+        "ج",
+        "د",
+        "ذ",
+        "ز",
+        "س",
+        "ش",
+        "ص",
+        "ض",
+        "ط",
+        "ظ",
+        "ف",
+        "ق",
+        "ك"
+      ],
+      "examples": [
+        {
+          "arabic": "مِنْ قَبْلُ",
+          "focus": "نْ ق",
+          "english": "Noon Sakinah is followed by ق, so Ikhfa is applied.",
+          "urdu": "نون ساکن کے بعد ق آنے کی وجہ سے اخفاء ہوگا۔"
+        }
+      ]
+    },
+    {
+      "id": "iqlab",
+      "order": 3,
+      "name": {
+        "english": "Iqlab",
+        "urdu": "اقلاب"
+      },
+      "arabic_name": "الإقلاب",
+      "transliteration": "Iq-laab",
+      "definition": {
+        "english": "Iqlab means to change or convert. When Noon Sakinah (نْ) or Tanween is followed by ب, its sound is changed into a hidden م sound, accompanied by ghunnah for approximately two counts.",
+        "urdu": "اقلاب کے معنی بدلنے کے ہیں۔ جب نون ساکن (نْ) یا تنوین کے بعد ب آئے تو نون کی آواز کو مخفی میم کی آواز میں بدل کر تقریباً دو حرکات غنہ کے ساتھ پڑھا جاتا ہے۔"
+      },
+      "when_to_apply": {
+        "english": "When Noon Sakinah or Tanween is immediately followed by ب.",
+        "urdu": "جب نون ساکن یا تنوین کے فوراً بعد ب آئے۔"
+      },
+      "reading_tip": {
+        "english": "Change the Noon/Tanween sound into a concealed م sound and hold the nasal sound for about two counts.",
+        "urdu": "نون یا تنوین کو مخفی میم کی آواز میں بدلیں اور تقریباً دو حرکات غنہ کریں۔"
+      },
+      "letters": [
+        "ب"
+      ],
+      "examples": [
+        {
+          "arabic": "مِنْ بَعْدِ",
+          "focus": "نْ ب",
+          "english": "Noon Sakinah is followed by ب, so its sound changes to a concealed م with ghunnah.",
+          "urdu": "نون ساکن کے بعد ب آنے پر نون کی آواز مخفی میم میں بدل جائے گی اور غنہ ہوگا۔"
+        }
+      ]
+    },
+    {
+      "id": "idghaam_no_ghunnah",
+      "order": 4,
+      "name": {
+        "english": "Idgham without Ghunnah",
+        "urdu": "ادغام بغیر غنہ"
+      },
+      "arabic_name": "إدغام بغير غنة",
+      "transliteration": "Id-ghaam bi-ghayri ghunnah",
+      "definition": {
+        "english": "Idgham means to merge. When Noon Sakinah (نْ) or Tanween is followed by ل or ر, the Noon/Tanween sound is merged into the next letter without ghunnah.",
+        "urdu": "ادغام کے معنی ملانے کے ہیں۔ جب نون ساکن (نْ) یا تنوین کے بعد ل یا ر آئے تو نون یا تنوین کی آواز کو اگلے حرف میں ملا کر بغیر غنہ پڑھا جاتا ہے۔"
+      },
+      "when_to_apply": {
+        "english": "When Noon Sakinah or Tanween is immediately followed by ل or ر.",
+        "urdu": "جب نون ساکن یا تنوین کے فوراً بعد ل یا ر آئے۔"
+      },
+      "reading_tip": {
+        "english": "Merge the Noon/Tanween sound into ل or ر. Do not add a nasal hold.",
+        "urdu": "نون یا تنوین کی آواز کو ل یا ر میں ملا دیں۔ غنہ نہ کریں۔"
+      },
+      "letters": [
+        "ل",
+        "ر"
+      ],
+      "examples": [
+        {
+          "arabic": "مِنْ رَبِّهِمْ",
+          "focus": "نْ ر",
+          "english": "Noon Sakinah is followed by ر, so it merges into ر without ghunnah.",
+          "urdu": "نون ساکن کے بعد ر آنے پر نون ر میں مل جائے گا اور غنہ نہیں ہوگا۔"
+        }
+      ]
+    },
+    {
+      "id": "idghaam_ghunnah",
+      "order": 5,
+      "name": {
+        "english": "Idgham with Ghunnah",
+        "urdu": "ادغام مع الغنہ"
+      },
+      "arabic_name": "إدغام بغنة",
+      "transliteration": "Id-ghaam bi-ghunnah",
+      "definition": {
+        "english": "When Noon Sakinah (نْ) or Tanween is followed by one of the four letters ي ن م و (remembered as يَنْمُو), the Noon/Tanween sound merges into the next letter with ghunnah for approximately two counts.",
+        "urdu": "جب نون ساکن (نْ) یا تنوین کے بعد چار حروف ي ن م و میں سے کوئی حرف آئے تو نون یا تنوین کی آواز اگلے حرف میں مل جاتی ہے اور تقریباً دو حرکات غنہ کیا جاتا ہے۔ ان حروف کو يَنْمُو سے یاد رکھا جا سکتا ہے۔"
+      },
+      "when_to_apply": {
+        "english": "When Noon Sakinah or Tanween is immediately followed by ي, ن, م, or و, subject to the usual word-boundary conditions taught in Tajweed.",
+        "urdu": "جب نون ساکن یا تنوین کے فوراً بعد ي، ن، م یا و آئے؛ اس قاعدے کی عام لفظی حدود اور مستثنیات کا خیال رکھا جاتا ہے۔"
+      },
+      "reading_tip": {
+        "english": "Merge the sound into the next letter and maintain ghunnah for about two counts.",
+        "urdu": "آواز کو اگلے حرف میں ملائیں اور تقریباً دو حرکات غنہ کریں۔"
+      },
+      "letters": [
+        "ي",
+        "ن",
+        "م",
+        "و"
+      ],
+      "examples": [
+        {
+          "arabic": "مَنْ يَعْمَلْ",
+          "focus": "نْ ي",
+          "english": "Noon Sakinah is followed by ي, so Idgham with ghunnah is applied.",
+          "urdu": "نون ساکن کے بعد ي آنے کی وجہ سے ادغام مع الغنہ ہوگا۔"
+        }
+      ]
+    },
+    {
+      "id": "ikhfa_shafawi",
+      "order": 6,
+      "name": {
+        "english": "Ikhfa Shafawi",
+        "urdu": "اخفاء شفوی"
+      },
+      "arabic_name": "الإخفاء الشفوي",
+      "transliteration": "Ikh-faa shafa-wi",
+      "definition": {
+        "english": "Ikhfa Shafawi occurs when Meem Sakinah (مْ) is followed by ب. The Meem is pronounced with a concealed lip sound and ghunnah for approximately two counts.",
+        "urdu": "اخفاء شفوی اس وقت ہوتا ہے جب میم ساکن (مْ) کے بعد ب آئے۔ میم کو ہونٹوں سے مخفی انداز میں تقریباً دو حرکات غنہ کے ساتھ پڑھا جاتا ہے۔"
+      },
+      "when_to_apply": {
+        "english": "When Meem Sakinah is immediately followed by ب.",
+        "urdu": "جب میم ساکن کے فوراً بعد ب آئے۔"
+      },
+      "reading_tip": {
+        "english": "Bring the lips close gently without pressing them into a complete, forceful closure; maintain the nasal sound.",
+        "urdu": "ہونٹوں کو نرمی سے قریب لائیں، سختی سے نہ دبائیں، اور غنہ برقرار رکھیں۔"
+      },
+      "letters": [
+        "ب"
+      ],
+      "examples": [
+        {
+          "arabic": "تَرْمِيهِمْ بِحِجَارَةٍ",
+          "focus": "مْ ب",
+          "english": "Meem Sakinah is followed by ب, so Ikhfa Shafawi is applied.",
+          "urdu": "میم ساکن کے بعد ب آنے کی وجہ سے اخفاء شفوی ہوگا۔"
+        }
+      ]
+    },
+    {
+      "id": "idghaam_shafawi",
+      "order": 7,
+      "name": {
+        "english": "Idgham Shafawi",
+        "urdu": "ادغام شفوی"
+      },
+      "arabic_name": "الإدغام الشفوي",
+      "transliteration": "Id-ghaam shafa-wi",
+      "definition": {
+        "english": "Idgham Shafawi occurs when Meem Sakinah (مْ) is followed by another م. The two Meem sounds merge into one strengthened مّ sound with ghunnah for approximately two counts.",
+        "urdu": "ادغام شفوی اس وقت ہوتا ہے جب میم ساکن (مْ) کے بعد دوسرا میم (م) آئے۔ دونوں میم مل کر مشدد میم (مّ) بن جاتے ہیں جسے تقریباً دو حرکات غنہ کے ساتھ پڑھا جاتا ہے۔"
+      },
+      "when_to_apply": {
+        "english": "When Meem Sakinah is immediately followed by م.",
+        "urdu": "جب میم ساکن کے فوراً بعد میم آئے۔"
+      },
+      "reading_tip": {
+        "english": "Merge the two Meem sounds and hold the ghunnah for about two counts.",
+        "urdu": "دونوں میم کو ملا کر تقریباً دو حرکات غنہ کریں۔"
+      },
+      "letters": [
+        "م"
+      ],
+      "examples": [
+        {
+          "arabic": "لَهُمْ مَا",
+          "focus": "مْ م",
+          "english": "The first Meem Sakinah is followed by another Meem, so the sounds merge with ghunnah.",
+          "urdu": "پہلی میم ساکن کے بعد دوسری میم آنے پر دونوں آوازیں غنہ کے ساتھ مل جائیں گی۔"
+        }
+      ]
+    },
+    {
+      "id": "qalqalah",
+      "order": 8,
+      "name": {
+        "english": "Qalqalah",
+        "urdu": "قلقلہ"
+      },
+      "arabic_name": "القلقلة",
+      "transliteration": "Qal-qa-lah",
+      "definition": {
+        "english": "Qalqalah is a controlled echoing or bouncing sound produced when one of the five letters ق ط ب ج د (remembered as قُطْبُ جَدّ) carries sukoon. The sound should be clear and resonant, but no extra vowel should be added.",
+        "urdu": "قلقلہ ایک واضح گونج یا ہلکی اچھال والی آواز ہے جو پانچ حروف ق ط ب ج د (قُطْبُ جَدّ) میں سے کسی حرف پر سکون ہونے کی صورت میں پیدا ہوتی ہے۔ آواز واضح ہو لیکن اس میں اضافی زبر، زیر یا پیش شامل نہ ہو۔"
+      },
+      "when_to_apply": {
+        "english": "When one of the letters ق, ط, ب, ج, د has sukoon, including when stopping on one of these letters at the end of a word.",
+        "urdu": "جب ق، ط، ب، ج، د میں سے کسی حرف پر سکون ہو، یا لفظ کے آخر میں ان حروف پر وقف کیا جائے۔"
+      },
+      "reading_tip": {
+        "english": "Give the sakin letter a light, controlled bounce. Do not turn it into a full vowel sound.",
+        "urdu": "ساکن حرف کو ہلکی اور قابو میں رکھی ہوئی اچھال دیں۔ اسے مکمل زبر، زیر یا پیش کی آواز نہ بنائیں۔"
+      },
+      "letters": [
+        "ق",
+        "ط",
+        "ب",
+        "ج",
+        "د"
+      ],
+      "memory_phrase": "قُطْبُ جَدّ",
+      "examples": [
+        {
+          "arabic": "أَحَدْ",
+          "focus": "دْ",
+          "english": "When stopping on this word, the final د is sakin and is pronounced with Qalqalah.",
+          "urdu": "اس لفظ پر وقف کرتے وقت آخری د ساکن ہو جاتا ہے اور قلقلہ کے ساتھ پڑھا جاتا ہے۔"
+        }
+      ]
+    }
+  ]
+}
