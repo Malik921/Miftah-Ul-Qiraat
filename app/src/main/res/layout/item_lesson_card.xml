@@ -36,10 +36,10 @@
                 android:layout_height="wrap_content"
                 android:fontFamily="@font/amiri_bold"
                 android:gravity="center"
-                android:lineSpacingMultiplier="1.2"
-                android:padding="24dp"
+                android:lineSpacingMultiplier="1.15"
+                android:padding="18dp"
                 android:textColor="@color/emerald"
-                android:textSize="50sp" />
+                android:textSize="38sp" />
         </com.google.android.material.card.MaterialCardView>
 
         <TextView

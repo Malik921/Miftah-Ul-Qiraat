@@ -130,4 +130,42 @@
     <string name="reader_ready_title">Well done!</string>
     <string name="reader_ready_message">The memorization quiz for this surah comes in the next step.</string>
     <string name="reader_ok">OK</string>
+
+    <string name="tajweed_back_description">Go back</string>
+
+    <string name="tajweed_title">Tajweed Learning</string>
+    <string name="tajweed_heading">Learn Tajweed Rules</string>
+    <string name="tajweed_subtitle">Explore the eight essential Tajweed rules and learn how to apply them when reciting the Holy Quran.</string>
+
+    <string name="tajweed_available_rules">Available Tajweed Rules</string>
+    <string name="tajweed_rules_count">%1$d Rules</string>
+
+    <string name="tajweed_empty">No Tajweed rules are available.</string>
+    <string name="tajweed_load_error">Unable to load Tajweed rules. Please check the JSON file.</string>
+    <string name="tajweed_rule_not_found">The selected Tajweed lesson could not be found.</string>
+    <string name="tajweed_no_letters">No specific letters listed.</string>
+
+    <string name="tajweed_lesson_title">Tajweed Lesson</string>
+    <string name="tajweed_definition_heading">Definition</string>
+    <string name="tajweed_when_heading">When to Apply</string>
+    <string name="tajweed_letters_heading">Letters Involved</string>
+    <string name="tajweed_examples_heading">Quranic Examples</string>
+    <string name="tajweed_tip_heading">Reading Tip</string>
+
+    <string name="tajweed_practice_title">Practice Tajweed</string>
+    <string name="tajweed_practice_description">Test your understanding of the eight Tajweed rules.</string>
+    <string name="rule_identification">Rule Identification</string>
+    <string name="tajweed_mcq">Multiple Choice Questions</string>
+    <string name="select_answer">Select your answer:</string>
+    <string name="check_answer">Check Answer</string>
+    <string name="next_question">Next Question</string>
+    <string name="practice_completed">Practice Completed!</string>
+    <string name="back_to_practice_modes">Back to Practice Modes</string>
+    <string name="no_practice_questions">No questions are available for this mode.</string>
+    <string name="question_bank_error">Could not load the question bank: %1$s</string>
+    <string name="question_progress">Question %1$d of %2$d</string>
+    <string name="select_answer_first">Please select an answer first.</string>
+    <string name="correct_answer_message">Correct! Well done.</string>
+    <string name="incorrect_answer_message">Incorrect. Correct answer: %1$s</string>
+    <string name="final_practice_score">Your score: %1$d / %2$d</string>
 </resources>

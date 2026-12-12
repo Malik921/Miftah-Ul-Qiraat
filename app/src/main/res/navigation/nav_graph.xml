@@ -11,6 +11,7 @@
         android:name="com.miftahulqiraat.app.ui.welcome.WelcomeFragment"
         android:label="Welcome"
         tools:layout="@layout/fragment_welcome">
+
         <action
             android:id="@+id/action_welcomeFragment_to_introFragment"
             app:destination="@id/introFragment" />
@@ -21,6 +22,7 @@
         android:name="com.miftahulqiraat.app.ui.onboarding.IntroFragment"
         android:label="Introduction"
         tools:layout="@layout/fragment_intro">
+
         <action
             android:id="@+id/action_introFragment_to_dashboardFragment"
             app:destination="@id/dashboardFragment"
@@ -28,27 +30,43 @@
             app:popUpToInclusive="true" />
     </fragment>
 
+    <!-- Dashboard -->
+
     <fragment
         android:id="@+id/dashboardFragment"
         android:name="com.miftahulqiraat.app.ui.dashboard.DashboardFragment"
         android:label="Dashboard"
         tools:layout="@layout/fragment_dashboard">
+
         <action
             android:id="@+id/action_dashboardFragment_to_surahListFragment"
             app:destination="@id/surahListFragment" />
+
         <action
             android:id="@+id/action_dashboardFragment_to_makharijUnitsFragment"
             app:destination="@id/makharijUnitsFragment" />
+
         <action
             android:id="@+id/action_dashboardFragment_to_memorizationListFragment"
             app:destination="@id/memorizationListFragment" />
+
+        <action
+            android:id="@+id/action_dashboardFragment_to_tajweedRulesFragment"
+            app:destination="@id/tajweedRulesFragment" />
+
+        <action
+            android:id="@+id/action_dashboardFragment_to_aiTajweedLabFragment"
+            app:destination="@id/aiTajweedLabFragment" />
     </fragment>
+
+    <!-- Surah Information -->
 
     <fragment
         android:id="@+id/surahListFragment"
         android:name="com.miftahulqiraat.app.ui.surahinfo.SurahListFragment"
         android:label="Surah Information"
         tools:layout="@layout/fragment_surah_list">
+
         <action
             android:id="@+id/action_surahListFragment_to_surahDetailFragment"
             app:destination="@id/surahDetailFragment" />
@@ -59,19 +77,24 @@
         android:name="com.miftahulqiraat.app.ui.surahinfo.SurahDetailFragment"
         android:label="Surah Detail"
         tools:layout="@layout/fragment_surah_detail">
+
         <argument
             android:name="surahNumber"
             app:argType="integer" />
     </fragment>
+
+    <!-- Makharij -->
 
     <fragment
         android:id="@+id/makharijUnitsFragment"
         android:name="com.miftahulqiraat.app.ui.makharij.MakharijUnitsFragment"
         android:label="Makharij"
         tools:layout="@layout/fragment_makharij_units">
+
         <action
             android:id="@+id/action_makharijUnitsFragment_to_lessonsFragment"
             app:destination="@id/lessonsFragment" />
+
         <action
             android:id="@+id/action_makharijUnitsFragment_to_quizFragment"
             app:destination="@id/quizFragment" />
@@ -82,9 +105,11 @@
         android:name="com.miftahulqiraat.app.ui.makharij.LessonsFragment"
         android:label="Lessons"
         tools:layout="@layout/fragment_lessons">
+
         <argument
             android:name="unitId"
             app:argType="integer" />
+
         <action
             android:id="@+id/action_lessonsFragment_to_quizFragment"
             app:destination="@id/quizFragment"
@@ -97,9 +122,11 @@
         android:name="com.miftahulqiraat.app.ui.makharij.QuizFragment"
         android:label="Quiz"
         tools:layout="@layout/fragment_quiz">
+
         <argument
             android:name="unitId"
             app:argType="integer" />
+
         <action
             android:id="@+id/action_quizFragment_to_quizResultFragment"
             app:destination="@id/quizResultFragment"
@@ -112,24 +139,30 @@
         android:name="com.miftahulqiraat.app.ui.makharij.QuizResultFragment"
         android:label="Quiz Result"
         tools:layout="@layout/fragment_quiz_result">
+
         <argument
             android:name="unitId"
             app:argType="integer" />
+
         <argument
             android:name="correct"
             app:argType="integer" />
+
         <argument
             android:name="total"
             app:argType="integer" />
+
         <argument
             android:name="missedIds"
             android:defaultValue=""
             app:argType="string" />
+
         <action
             android:id="@+id/action_quizResultFragment_to_quizFragment"
             app:destination="@id/quizFragment"
             app:popUpTo="@id/quizResultFragment"
             app:popUpToInclusive="true" />
+
         <action
             android:id="@+id/action_quizResultFragment_to_lessonsFragment"
             app:destination="@id/lessonsFragment"
@@ -137,11 +170,14 @@
             app:popUpToInclusive="true" />
     </fragment>
 
+    <!-- Surah Memorization -->
+
     <fragment
         android:id="@+id/memorizationListFragment"
         android:name="com.miftahulqiraat.app.ui.memorization.MemorizationListFragment"
         android:label="Surah Memorization"
         tools:layout="@layout/fragment_memorization_list">
+
         <action
             android:id="@+id/action_memorizationListFragment_to_readerFragment"
             app:destination="@id/readerFragment" />
@@ -152,9 +188,11 @@
         android:name="com.miftahulqiraat.app.ui.memorization.ReaderFragment"
         android:label="Reader"
         tools:layout="@layout/fragment_reader">
+
         <argument
             android:name="surahNumber"
             app:argType="integer" />
+
         <action
             android:id="@+id/action_readerFragment_to_memQuizFragment"
             app:destination="@id/memQuizFragment"
@@ -167,9 +205,11 @@
         android:name="com.miftahulqiraat.app.ui.memorization.MemQuizFragment"
         android:label="Memorization Quiz"
         tools:layout="@layout/fragment_mem_quiz">
+
         <argument
             android:name="surahNumber"
             app:argType="integer" />
+
         <action
             android:id="@+id/action_memQuizFragment_to_memQuizResultFragment"
             app:destination="@id/memQuizResultFragment"
@@ -182,25 +222,128 @@
         android:name="com.miftahulqiraat.app.ui.memorization.MemQuizResultFragment"
         android:label="Memorization Result"
         tools:layout="@layout/fragment_mem_quiz_result">
+
         <argument
             android:name="surahNumber"
             app:argType="integer" />
+
         <argument
             android:name="correct"
             app:argType="integer" />
+
         <argument
             android:name="total"
             app:argType="integer" />
+
         <action
             android:id="@+id/action_memQuizResultFragment_to_memQuizFragment"
             app:destination="@id/memQuizFragment"
             app:popUpTo="@id/memQuizResultFragment"
             app:popUpToInclusive="true" />
+
         <action
             android:id="@+id/action_memQuizResultFragment_to_readerFragment"
             app:destination="@id/readerFragment"
             app:popUpTo="@id/memQuizResultFragment"
             app:popUpToInclusive="true" />
     </fragment>
+
+    <!-- Tajweed Learning -->
+
+    <fragment
+        android:id="@+id/tajweedRulesFragment"
+        android:name="com.miftahulqiraat.app.ui.tajweed.TajweedRulesFragment"
+        android:label="Tajweed Rules"
+        tools:layout="@layout/fragment_tajweed_rules">
+
+        <action
+            android:id="@+id/action_tajweedRulesFragment_to_tajweedLessonFragment"
+            app:destination="@id/tajweedLessonFragment" />
+
+        <action
+            android:id="@+id/action_tajweedRulesFragment_to_tajweedPracticeFragment"
+            app:destination="@id/tajweedPracticeFragment" />
+
+        <!-- Retained for compatibility -->
+        <action
+            android:id="@+id/action_tajweedRulesFragment_to_aiTajweedLabFragment"
+            app:destination="@id/aiTajweedLabFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/tajweedLessonFragment"
+        android:name="com.miftahulqiraat.app.ui.tajweed.TajweedLessonFragment"
+        android:label="Tajweed Lesson"
+        tools:layout="@layout/fragment_tajweed_lesson">
+
+        <argument
+            android:name="ruleId"
+            app:argType="string" />
+
+        <action
+            android:id="@+id/action_tajweedLessonFragment_to_tajweedChapterQuizFragment"
+            app:destination="@id/tajweedChapterQuizFragment" />
+    </fragment>
+
+    <!-- Tajweed Chapter Quiz -->
+
+    <fragment
+        android:id="@+id/tajweedChapterQuizFragment"
+        android:name="com.miftahulqiraat.app.ui.tajweed.TajweedChapterQuizFragment"
+        android:label="Tajweed Chapter Quiz"
+        tools:layout="@layout/fragment_tajweed_chapter_quiz">
+
+        <argument
+            android:name="ruleId"
+            app:argType="string" />
+
+        <action
+            android:id="@+id/action_tajweedChapterQuizFragment_to_tajweedChapterResultFragment"
+            app:destination="@id/tajweedChapterResultFragment"
+            app:popUpTo="@id/tajweedChapterQuizFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <!-- Tajweed Chapter Quiz Result -->
+
+    <fragment
+        android:id="@+id/tajweedChapterResultFragment"
+        android:name="com.miftahulqiraat.app.ui.tajweed.TajweedChapterResultFragment"
+        android:label="Chapter Quiz Results"
+        tools:layout="@layout/fragment_tajweed_chapter_result">
+
+        <argument
+            android:name="ruleId"
+            app:argType="string" />
+
+        <argument
+            android:name="score"
+            app:argType="integer" />
+
+        <argument
+            android:name="total"
+            app:argType="integer" />
+
+        <argument
+            android:name="mistakes"
+            app:argType="string"
+            android:defaultValue="[]" />
+    </fragment>
+
+    <!-- General Tajweed Practice -->
+
+    <fragment
+        android:id="@+id/tajweedPracticeFragment"
+        android:name="com.miftahulqiraat.app.ui.tajweed.TajweedPracticeFragment"
+        android:label="Tajweed Practice"
+        tools:layout="@layout/fragment_tajweed_practice" />
+
+    <!-- AI Tajweed Lab -->
+
+    <fragment
+        android:id="@+id/aiTajweedLabFragment"
+        android:name="com.miftahulqiraat.app.ui.tajweed.AiTajweedLabFragment"
+        android:label="AI Tajweed Lab"
+        tools:layout="@layout/fragment_ai_tajweed_lab" />
 
 </navigation>

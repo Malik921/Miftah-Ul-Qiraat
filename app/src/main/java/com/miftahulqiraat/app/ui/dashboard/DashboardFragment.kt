@@ -1,3 +1,4 @@
+
 package com.miftahulqiraat.app.ui.dashboard
 
 import android.os.Bundle
@@ -26,14 +27,33 @@ class DashboardFragment : Fragment() {
 
     private val adapter = ModuleAdapter { moduleId ->
         when (moduleId) {
+
             ModuleId.MAKHARIJ ->
-                findNavController().navigate(R.id.action_dashboardFragment_to_makharijUnitsFragment)
+                findNavController().navigate(
+                    R.id.action_dashboardFragment_to_makharijUnitsFragment
+                )
+
+            ModuleId.TAJWEED ->
+                findNavController().navigate(
+                    R.id.action_dashboardFragment_to_tajweedRulesFragment
+                )
+
             ModuleId.SURAH_MEMORIZATION ->
-                findNavController().navigate(R.id.action_dashboardFragment_to_memorizationListFragment)
+                findNavController().navigate(
+                    R.id.action_dashboardFragment_to_memorizationListFragment
+                )
+
             ModuleId.SURAH_INFO ->
-                findNavController().navigate(R.id.action_dashboardFragment_to_surahListFragment)
+                findNavController().navigate(
+                    R.id.action_dashboardFragment_to_surahListFragment
+                )
+
             else ->
-                Toast.makeText(requireContext(), R.string.coming_soon, Toast.LENGTH_SHORT).show()
+                Toast.makeText(
+                    requireContext(),
+                    R.string.coming_soon,
+                    Toast.LENGTH_SHORT
+                ).show()
         }
     }
 
@@ -42,19 +62,36 @@ class DashboardFragment : Fragment() {
         container: ViewGroup?,
         savedInstanceState: Bundle?
     ): View {
-        _binding = FragmentDashboardBinding.inflate(inflater, container, false)
+        _binding = FragmentDashboardBinding.inflate(
+            inflater,
+            container,
+            false
+        )
+
         return binding.root
     }
 
-    override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
+    override fun onViewCreated(
+        view: View,
+        savedInstanceState: Bundle?
+    ) {
         super.onViewCreated(view, savedInstanceState)
 
         binding.modulesList.adapter = adapter
+
+        binding.aiTajweedLabCard.setOnClickListener {
+            findNavController().navigate(
+                R.id.action_dashboardFragment_to_aiTajweedLabFragment
+            )
+        }
+
         setUpLanguageToggle()
 
         viewLifecycleOwner.lifecycleScope.launch {
             viewLifecycleOwner.repeatOnLifecycle(Lifecycle.State.STARTED) {
-                viewModel.state.collect { render(it) }
+                viewModel.state.collect {
+                    render(it)
+                }
             }
         }
     }
@@ -65,12 +102,23 @@ class DashboardFragment : Fragment() {
     }
 
     private fun setUpLanguageToggle() {
+
         val isUrdu = LanguageManager.current() == LanguageManager.URDU
-        binding.languageToggle.check(if (isUrdu) R.id.lang_ur else R.id.lang_en)
+
+        binding.languageToggle.check(
+            if (isUrdu) R.id.lang_ur else R.id.lang_en
+        )
 
         binding.languageToggle.addOnButtonCheckedListener { _, checkedId, isChecked ->
+
             if (!isChecked) return@addOnButtonCheckedListener
-            val tag = if (checkedId == R.id.lang_ur) LanguageManager.URDU else LanguageManager.ENGLISH
+
+            val tag = if (checkedId == R.id.lang_ur) {
+                LanguageManager.URDU
+            } else {
+                LanguageManager.ENGLISH
+            }
+
             if (tag != LanguageManager.current()) {
                 LanguageManager.apply(tag)
             }
@@ -78,14 +126,23 @@ class DashboardFragment : Fragment() {
     }
 
     private fun render(state: DashboardUiState) {
-        binding.greetingText.text = getString(R.string.dashboard_greeting, state.learnerName)
-        binding.overallPercent.text = getString(R.string.dashboard_progress_percent, state.overallPercent)
+
+        binding.greetingText.text =
+            getString(R.string.dashboard_greeting, state.learnerName)
+
+        binding.overallPercent.text =
+            getString(R.string.dashboard_progress_percent, state.overallPercent)
+
         binding.overallBar.setProgressCompat(state.overallPercent, true)
-        adapter.submitList(state.modules.map { it.toCardUi() })
+
+        adapter.submitList(
+            state.modules.map { it.toCardUi() }
+        )
     }
 
     override fun onDestroyView() {
         super.onDestroyView()
+
         binding.modulesList.adapter = null
         _binding = null
     }

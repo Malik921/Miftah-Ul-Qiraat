@@ -1,4 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
+
     <string name="welcome_subtitle">تجوید اور قرآن پڑھنا سیکھیں، ایک ایک قدم کر کے۔</string>
     <string name="welcome_start">سیکھنا شروع کریں</string>
     <string name="welcome_card">میرے پاس لرنر کارڈ ہے</string>
@@ -40,6 +42,26 @@
     <string name="section_meaning">نام کا مطلب</string>
     <string name="section_theme">بنیادی موضوع</string>
     <string name="section_significance">اہمیت</string>
+
+    <!-- Tajweed Rules Screen -->
+    <string name="tajweed_back_description">واپس جائیں</string>
+    <string name="tajweed_title">تجوید سیکھیں</string>
+    <string name="tajweed_heading">تجوید کے قواعد سیکھیں</string>
+    <string name="tajweed_subtitle">قرآن پاک کی تلاوت میں تجوید کے آٹھ اہم قواعد اور ان کے استعمال کا طریقہ سیکھیں۔</string>
+    <string name="tajweed_available_rules">تجوید کے دستیاب قواعد</string>
+    <string name="tajweed_rules_count">%1$d قواعد</string>
+    <string name="tajweed_empty">تجوید کے کوئی قواعد دستیاب نہیں ہیں۔</string>
+    <string name="tajweed_load_error">تجوید کے قواعد لوڈ نہیں ہو سکے۔ براہ کرم JSON فائل چیک کریں۔</string>
+
+    <!-- Tajweed Lesson Screen -->
+    <string name="tajweed_rule_not_found">منتخب کردہ تجوید کا سبق نہیں مل سکا۔</string>
+    <string name="tajweed_no_letters">کوئی مخصوص حروف درج نہیں ہیں۔</string>
+    <string name="tajweed_lesson_title">تجوید کا سبق</string>
+    <string name="tajweed_definition_heading">تعریف</string>
+    <string name="tajweed_when_heading">استعمال کا طریقہ</string>
+    <string name="tajweed_letters_heading">متعلقہ حروف</string>
+    <string name="tajweed_examples_heading">قرآنی مثالیں</string>
+    <string name="tajweed_tip_heading">تلاوت کا طریقہ</string>
 
     <string name="makharij_units_subtitle">ایک ایک مخرج سیکھیں۔ اگلا حصہ کھولنے کے لیے ہر کوئز پاس کریں۔</string>
     <string name="unit_lessons_count">%1$d اسباق</string>
@@ -105,4 +127,22 @@
     <string name="reader_ready_title">شاباش!</string>
     <string name="reader_ready_message">اس سورت کا حفظ کا کوئز اگلے مرحلے میں آئے گا۔</string>
     <string name="reader_ok">ٹھیک ہے</string>
+
+    <string name="tajweed_practice_title">تجوید کی مشق</string>
+    <string name="tajweed_practice_description">تجوید کے آٹھ قواعد کے بارے میں اپنی سمجھ کو جانچیں۔</string>
+    <string name="rule_identification">قاعدے کی شناخت</string>
+    <string name="tajweed_mcq">کثیر الانتخابی سوالات</string>
+    <string name="select_answer">اپنا جواب منتخب کریں:</string>
+    <string name="check_answer">جواب چیک کریں</string>
+    <string name="next_question">اگلا سوال</string>
+    <string name="practice_completed">مشق مکمل ہو گئی!</string>
+    <string name="back_to_practice_modes">مشق کے طریقوں پر واپس جائیں</string>
+    <string name="no_practice_questions">اس طریقے کے لیے کوئی سوال دستیاب نہیں۔</string>
+    <string name="question_bank_error">سوالات لوڈ نہیں ہو سکے: %1$s</string>
+    <string name="question_progress">سوال %1$d از %2$d</string>
+    <string name="select_answer_first">براہ کرم پہلے جواب منتخب کریں۔</string>
+    <string name="correct_answer_message">درست! بہت خوب۔</string>
+    <string name="incorrect_answer_message">غلط۔ درست جواب: %1$s</string>
+    <string name="final_practice_score">آپ کا اسکور: %1$d / %2$d</string>
+
 </resources>

@@ -42,6 +42,7 @@
                     android:text="@string/dashboard_subtitle"
                     android:textColor="@color/charcoal"
                     android:textSize="15sp" />
+
             </LinearLayout>
 
             <com.google.android.material.button.MaterialButtonToggleGroup
@@ -81,7 +82,9 @@
                     android:text="@string/lang_urdu"
                     android:textColor="@color/emerald"
                     android:textSize="14sp" />
+
             </com.google.android.material.button.MaterialButtonToggleGroup>
+
         </LinearLayout>
 
         <!-- Overall progress card -->
@@ -122,6 +125,7 @@
                         android:fontFamily="@font/manrope_bold"
                         android:textColor="@color/white"
                         android:textSize="32sp" />
+
                 </LinearLayout>
 
                 <com.google.android.material.progressindicator.LinearProgressIndicator
@@ -142,9 +146,75 @@
                     android:text="@string/dashboard_progress_hint"
                     android:textColor="@color/ivory"
                     android:textSize="14sp" />
+
             </LinearLayout>
+
         </com.google.android.material.card.MaterialCardView>
 
+        <!-- Prominent AI Tajweed Lab Card -->
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/ai_tajweed_lab_card"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="22dp"
+            android:clickable="true"
+            android:focusable="true"
+            android:foreground="?attr/selectableItemBackground"
+            app:cardBackgroundColor="@color/emerald"
+            app:cardCornerRadius="22dp"
+            app:cardElevation="4dp"
+            app:strokeWidth="0dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="22dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:background="@color/gold"
+                    android:fontFamily="@font/inter_semibold"
+                    android:paddingHorizontal="12dp"
+                    android:paddingVertical="5dp"
+                    android:text="AI POWERED"
+                    android:textColor="@color/emerald"
+                    android:textSize="11sp" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="14dp"
+                    android:fontFamily="@font/manrope_bold"
+                    android:text="AI Tajweed Lab"
+                    android:textColor="@color/white"
+                    android:textSize="23sp" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="7dp"
+                    android:fontFamily="@font/inter_regular"
+                    android:lineSpacingMultiplier="1.2"
+                    android:text="Explore AI-powered Tajweed rule detection. Enter Arabic text and let your trained model analyze it."
+                    android:textColor="@color/ivory"
+                    android:textSize="14sp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:fontFamily="@font/inter_semibold"
+                    android:text="OPEN AI LAB  →"
+                    android:textColor="@color/gold"
+                    android:textSize="14sp" />
+
+            </LinearLayout>
+
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Learning Modules Heading -->
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -155,6 +225,7 @@
             android:textColor="@color/charcoal"
             android:textSize="20sp" />
 
+        <!-- Existing Learning Modules -->
         <androidx.recyclerview.widget.RecyclerView
             android:id="@+id/modules_list"
             android:layout_width="match_parent"
@@ -164,4 +235,5 @@
             app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" />
 
     </LinearLayout>
+
 </androidx.core.widget.NestedScrollView>
