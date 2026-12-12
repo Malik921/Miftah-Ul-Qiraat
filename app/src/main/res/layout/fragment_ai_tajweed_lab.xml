@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/ivory"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- Back Button -->
+        <ImageButton
+            android:id="@+id/back_button"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="Go back"
+            android:src="@drawable/ic_arrow_back"
+            android:scaleType="centerInside"
+            android:tint="@color/charcoal" />
+
+        <!-- Screen Heading -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:fontFamily="@font/manrope_bold"
+            android:text="AI Tajweed Lab"
+            android:textColor="@color/emerald"
+            android:textSize="27sp" />
+
+        <!-- Description -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:fontFamily="@font/inter_regular"
+            android:lineSpacingMultiplier="@dimen/body_line_spacing"
+            android:text="Enter an Arabic Quranic passage and select the text you want the AI to analyze. The Decision Tree model will predict its Tajweed rule."
+            android:textColor="@color/muted_grey"
+            android:textSize="16sp" />
+
+        <!-- Arabic Passage Label -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="26dp"
+            android:fontFamily="@font/inter_semibold"
+            android:text="Arabic passage"
+            android:textColor="@color/charcoal"
+            android:textSize="16sp" />
+
+        <!-- Arabic Passage Input -->
+        <EditText
+            android:id="@+id/passage_input"
+            android:layout_width="match_parent"
+            android:layout_height="150dp"
+            android:layout_marginTop="10dp"
+            android:background="#F2F0E7"
+            android:fontFamily="@font/amiri_regular"
+            android:gravity="top|start"
+            android:hint="Enter the complete Arabic passage"
+            android:inputType="textMultiLine"
+            android:padding="16dp"
+            android:textColor="@color/charcoal"
+            android:textDirection="rtl"
+            android:textSize="23sp"
+            android:lineSpacingExtra="8dp" />
+
+        <!-- Target Text Label -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="22dp"
+            android:fontFamily="@font/inter_semibold"
+            android:text="Target Arabic text"
+            android:textColor="@color/charcoal"
+            android:textSize="16sp" />
+
+        <!-- Target Text Input -->
+        <EditText
+            android:id="@+id/target_input"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:background="#F2F0E7"
+            android:fontFamily="@font/amiri_regular"
+            android:gravity="center"
+            android:hint="Enter the exact text to identify"
+            android:inputType="text"
+            android:padding="16dp"
+            android:textColor="@color/charcoal"
+            android:textDirection="rtl"
+            android:textSize="25sp" />
+
+        <!-- Input Instruction -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:fontFamily="@font/inter_regular"
+            android:text="The target text must appear exactly once in the passage, including its Quranic marks."
+            android:textColor="@color/muted_grey"
+            android:textSize="13sp" />
+
+        <!-- Identify Button -->
+        <Button
+            android:id="@+id/identify_button"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="20dp"
+            android:layout_marginEnd="20dp"
+            android:layout_marginTop="24dp"
+            android:minHeight="52dp"
+            android:fontFamily="@font/manrope_bold"
+            android:textStyle="bold"
+            android:text="Identify Tajweed Rule"
+            android:textAllCaps="false"
+            android:textSize="16sp" />
+
+        <!-- Loading Progress -->
+        <ProgressBar
+            android:id="@+id/loading_progress"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginTop="20dp"
+            android:indeterminateTint="@color/emerald"
+            android:visibility="gone" />
+
+        <!-- Status Message -->
+        <TextView
+            android:id="@+id/status_text"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:fontFamily="@font/inter_regular"
+            android:gravity="center"
+            android:textColor="#B3261E"
+            android:textSize="14sp"
+            android:visibility="gone" />
+
+        <!-- Result Card -->
+        <LinearLayout
+            android:id="@+id/result_card"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:background="@color/emerald_light"
+            android:orientation="vertical"
+            android:padding="20dp"
+            android:visibility="gone">
+
+            <!-- Result Heading -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/inter_semibold"
+                android:text="AI Prediction"
+                android:textColor="@color/muted_grey"
+                android:textSize="14sp" />
+
+            <!-- Predicted Rule -->
+            <TextView
+                android:id="@+id/result_rule_text"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:fontFamily="@font/manrope_bold"
+                android:gravity="center"
+                android:textColor="@color/emerald"
+                android:textSize="24sp" />
+
+            <!-- Rule Explanation -->
+            <TextView
+                android:id="@+id/result_explanation_text"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:fontFamily="@font/inter_regular"
+                android:lineSpacingExtra="5dp"
+                android:textColor="@color/charcoal"
+                android:textSize="15sp" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>
