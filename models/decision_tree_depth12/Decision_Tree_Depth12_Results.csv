@@ -1,0 +1,2 @@
+Model,Max_Depth,Test_Accuracy,Test_Macro_F1,Test_Weighted_F1,Incorrect_Predictions,Training_Examples,Testing_Examples,Input_Features,Number_of_Classes
+Decision Tree,12,1.0,1.0,1.0,0,16894,4045,24,8

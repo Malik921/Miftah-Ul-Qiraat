@@ -1,0 +1,2 @@
+Model,Predicted_Class,Training_Examples,Testing_Examples,Accuracy,Macro_F1,Weighted_F1
+Majority Class Baseline,ikhfa,16894,4045,0.2506798516687268,0.05010871713777426,0.10048996623525953
